@@ -1,0 +1,19 @@
+[2026-12-18T21:41:44.788Z] [INFO] relay.startup port=9001 mcpClientPort=9002 editorPid=2660
+[2026-12-18T21:41:44.790Z] [INFO] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[2026-12-18T21:41:44.807Z] [INFO] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=102 bundledCAs=118
+[2026-12-18T21:41:44.807Z] [INFO] log Starting relay server...
+[2026-12-18T21:41:44.807Z] [INFO] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","2660","--shutdown-delay","180","--log-dir","E:\\Projekty\\Unity\\SCAVE\\Logs"]
+[2026-12-18T21:41:44.808Z] [INFO] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"2660","shutdownDelaySeconds":180}
+[2026-12-18T21:41:44.808Z] [INFO] log Initializing relay components...
+[2026-12-18T21:41:44.808Z] [INFO] log Creating RelayEditor...
+[2026-12-18T21:41:44.819Z] [INFO] log WebSocket server started
+[2026-12-18T21:41:44.819Z] [INFO] log Relay server initialization completed
+[2026-12-18T21:41:44.821Z] [INFO] log MCP Client initialized at port: 9002
+[2026-12-18T21:41:44.826Z] [WARN] log [shell-env] Shell environment did not contain a PATH variable
+[2026-12-18T21:41:44.828Z] [INFO] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+[2026-12-18T21:41:45.240Z] [INFO] log Unity client connected with ID: editor-2660-88q8f6 (relay 1.0.12-build.100)
+[2026-12-18T21:41:45.240Z] [INFO] connection.established clientId=editor-2660-88q8f6 port=9001
+[2026-12-18T21:41:49.141Z] [DEBUG] message.received type=gateway/providers_request
+[2026-12-18T21:41:49.157Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
+[2026-12-18T21:41:49.246Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
+[2026-12-18T21:41:49.246Z] [DEBUG] log Sent provider versions: 2 providers
