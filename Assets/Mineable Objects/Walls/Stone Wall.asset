@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e46f67cf46bebe4893bfdb485354438, type: 3}
   m_Name: Stone Wall
   m_EditorClassIdentifier: 
-  maxHealth: 100
-  pickaxeTierRequired: 1
-  sizeMultiplier: 1
-  material: {fileID: 2100000, guid: 21dddc0de4b4dc74a855779bdeb4af5e, type: 2}
+  _maxHealth: 100
+  _pickaxeTierRequired: 0
+  _material: {fileID: 2100000, guid: 21dddc0de4b4dc74a855779bdeb4af5e, type: 2}
+  _meshes: []

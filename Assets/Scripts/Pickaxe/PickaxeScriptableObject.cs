@@ -6,15 +6,15 @@ using UnityEngine.UI;
 [CreateAssetMenu(fileName = "Pickaxe", menuName = "Player pickaxe", order = 2)]
 public class PickaxeScriptableObject : ScriptableObject
 {
-    [SerializeField] private int tier;
-    [SerializeField] private float damage;
-    [SerializeField] private Sprite icon;
-    [SerializeField] private Mesh mesh;
-    [SerializeField] private Material material;
+    [SerializeField] private int _tier;
+    [SerializeField] private float _damage;
+    [SerializeField] private Sprite _icon;
+    [SerializeField] private Mesh _mesh;
+    [SerializeField] private Material _material;
 
-    public Sprite Icon {get {return icon;}}
-    public int Tier {get {return tier;}}
-    public float Damage {get {return damage;}}
-    public Mesh Mesh {get {return mesh;}}
-    public Material Material {get {return material;}}
+    public Sprite Icon { get { return _icon; } }
+    public int Tier { get { return _tier; } }
+    public float Damage { get { return _damage; } }
+    public Mesh Mesh { get { return _mesh; } }
+    public Material Material { get { return _material; } }
 }

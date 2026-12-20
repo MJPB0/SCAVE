@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1107 &-6343038650346744647
 AnimatorStateMachine:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -36,7 +36,7 @@ AnimatorStateMachine:
   m_StateMachineTransitions: {}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: -170, y: -100, z: 0}
-  m_EntryPosition: {x: -170, y: 0, z: 0}
+  m_EntryPosition: {x: -50, y: 40, z: 0}
   m_ExitPosition: {x: 820, y: -340, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
   m_DefaultState: {fileID: -4531246070291506306}
@@ -74,7 +74,7 @@ AnimatorStateTransition:
     m_ConditionEvent: objectSelected
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: pickaxeSwang
+    m_ConditionEvent: pickaxeSwung
     m_EventTreshold: 0
   - m_ConditionMode: 6
     m_ConditionEvent: swingAnimation
@@ -159,7 +159,7 @@ AnimatorStateTransition:
     m_ConditionEvent: objectSelected
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: pickaxeSwang
+    m_ConditionEvent: pickaxeSwung
     m_EventTreshold: 0
   - m_ConditionMode: 6
     m_ConditionEvent: swingAnimation
@@ -190,7 +190,7 @@ AnimatorStateTransition:
     m_ConditionEvent: objectSelected
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: pickaxeSwang
+    m_ConditionEvent: pickaxeSwung
     m_EventTreshold: 0
   - m_ConditionMode: 6
     m_ConditionEvent: swingAnimation
@@ -243,7 +243,7 @@ AnimatorController:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Pickaxe Animation Controller
-  serializedVersion: 5
+  serializedVersion: 6
   m_AnimatorParameters:
   - m_Name: objectSelected
     m_Type: 4
@@ -251,7 +251,7 @@ AnimatorController:
     m_DefaultInt: 0
     m_DefaultBool: 0
     m_Controller: {fileID: 9100000}
-  - m_Name: pickaxeSwang
+  - m_Name: pickaxeSwung
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
@@ -276,6 +276,7 @@ AnimatorController:
     m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
+  m_EvaluateTransitionsOnStart: 0
 --- !u!1101 &43208799372395899
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -413,7 +414,7 @@ AnimatorStateTransition:
     m_ConditionEvent: objectSelected
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: pickaxeSwang
+    m_ConditionEvent: pickaxeSwung
     m_EventTreshold: 0
   - m_ConditionMode: 6
     m_ConditionEvent: swingAnimation
@@ -444,7 +445,7 @@ AnimatorStateTransition:
     m_ConditionEvent: objectSelected
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: pickaxeSwang
+    m_ConditionEvent: pickaxeSwung
     m_EventTreshold: 0
   - m_ConditionMode: 6
     m_ConditionEvent: swingAnimation
@@ -546,7 +547,7 @@ AnimatorStateTransition:
     m_ConditionEvent: objectSelected
     m_EventTreshold: 0
   - m_ConditionMode: 1
-    m_ConditionEvent: pickaxeSwang
+    m_ConditionEvent: pickaxeSwung
     m_EventTreshold: 0
   - m_ConditionMode: 6
     m_ConditionEvent: swingAnimation

@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e46f67cf46bebe4893bfdb485354438, type: 3}
   m_Name: Large Coal Ore
   m_EditorClassIdentifier: 
-  maxHealth: 30
-  pickaxeTierRequired: 1
-  material: {fileID: 2100000, guid: 8f624d84fcd74694b8b9283a7f6c33fb, type: 2}
-  meshes:
-  - {fileID: 4300002, guid: e46931e5fb541ca4a87fba28db805a06, type: 3}
-  - {fileID: 4300002, guid: 8beff6b3bf60d5940abef1e0eb42fb70, type: 3}
-  - {fileID: 4300002, guid: f5eb667268ae2ed40a94e47752030ce5, type: 3}
+  _maxHealth: 100
+  _pickaxeTierRequired: 0
+  _material: {fileID: 2100000, guid: 8f624d84fcd74694b8b9283a7f6c33fb, type: 2}
+  _meshes:
+  - {fileID: 4300002, guid: 532788c369e551d44a067aa3c8bb182c, type: 3}
+  - {fileID: 4300002, guid: a7d8b4930aed6ec4c9fa956479d8716a, type: 3}
+  - {fileID: 4300000, guid: 27113a7a31e90b44ba19eec790fc2770, type: 3}
+  - {fileID: 4300000, guid: 8edd21f1ee86597408eebe62e143472c, type: 3}

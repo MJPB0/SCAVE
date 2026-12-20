@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e46f67cf46bebe4893bfdb485354438, type: 3}
   m_Name: Large Gold Ore
   m_EditorClassIdentifier: 
-  maxHealth: 100
-  pickaxeTierRequired: 1
-  material: {fileID: 2100000, guid: b2d74bec0e442ff4d991fd5853b45cb3, type: 2}
-  meshes:
-  - {fileID: 4300002, guid: e46931e5fb541ca4a87fba28db805a06, type: 3}
-  - {fileID: 4300002, guid: 8beff6b3bf60d5940abef1e0eb42fb70, type: 3}
-  - {fileID: 4300002, guid: f5eb667268ae2ed40a94e47752030ce5, type: 3}
+  _maxHealth: 100
+  _pickaxeTierRequired: 0
+  _material: {fileID: 2100000, guid: b2d74bec0e442ff4d991fd5853b45cb3, type: 2}
+  _meshes:
+  - {fileID: 4300000, guid: c95a64af40e01a54daf97e9bafc919bc, type: 3}
+  - {fileID: 4300002, guid: 78d8c60f364b56c468c7213af9ceda1e, type: 3}
+  - {fileID: 4300000, guid: c00e191301447e14e8d2081f89deffff, type: 3}

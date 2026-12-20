@@ -4,77 +4,78 @@ using UnityEngine;
 
 public class Player : MonoBehaviour
 {
-    public string MINEABLE_TAG {get;} = "Mineable";
-    public string PICKABLE_TAG {get;} = "Pickable";
-    
-    //ItemId, amount
-    private Dictionary<int, float> inventory;
+    public string MINEABLE_TAG { get; } = "Mineable";
+    public string PICKABLE_TAG { get; } = "Pickable";
+    public string INTERACTABLE_TAG { get; } = "Interactable";
 
-    private Dictionary<string, int> minedTracker;
+    //ItemId, amount
+    private Dictionary<int, float> _inventory;
+
+    private Dictionary<string, int> _minedTracker;
 
     public GameObject SelectedObject;
 
     [Header("Mining")]
     public bool CanSwing = true;
-    [SerializeField] private PlayerPickaxe playerPickaxe;
-    [SerializeField] private PickaxeScriptableObject startingPickaxe;
+    [SerializeField] private PlayerPickaxe _playerPickaxe;
+    [SerializeField] private PickaxeScriptableObject _startingPickaxe;
 
     [Space]
-    [SerializeField] private float timeBetweenSwings = 3f;
-    public float TimeToNextSwing = 3f;
-    [SerializeField] private float timeBetweenSwingsModifier = 0f;
-    
+    [SerializeField] private float _timeBetweenSwings = 1f;
+    public float TimeToNextSwing = 1f;
+    [SerializeField] private float _timeBetweenSwingsModifier = 1f;
+
     [Header("Swing strength")]
-    [SerializeField] private float defaultStrength = 15f;
-    [SerializeField] private float strength = 15f;
-    [SerializeField] private float strengthModifier = 0f;
+    [SerializeField] private float _defaultStrength = 15f;
+    [SerializeField] private float _strength = 15f;
+    [SerializeField] private float _strengthModifier = 1f;
 
     [Header("Pickaxe Swing speed")]
-    [SerializeField] private float defaultSwingSpeed = 2f;
-    [SerializeField] private float swingSpeed = 2f;
-    [SerializeField] private float swingSpeedModifier = 0f;
+    [SerializeField] private float _defaultSwingSpeed = 2f;
+    [SerializeField] private float _swingSpeed = 2f;
+    [SerializeField] private float _swingSpeedModifier = 1f;
 
     [Header("Pickaxe Stamina loss")]
-    [SerializeField] private float defaultSwingStaminaLoss = 10f;
-    [SerializeField] private float swingStaminaLoss = 10f;
-    [SerializeField] private float swingStaminaLossModifier = 0f;
+    [SerializeField] private float _defaultSwingStaminaLoss = 10f;
+    [SerializeField] private float _swingStaminaLoss = 10f;
+    [SerializeField] private float _swingStaminaLossModifier = 1f;
 
     [Header("Score")]
     public float CurrentScore = 0f;
 
     [Header("Player health")]
-    [SerializeField] private float maxHealth = 100f;
-    [SerializeField] private float health = 100f;
-    [SerializeField] private float healthModifier = 0f;
-    
+    [SerializeField] private float _maxHealth = 100f;
+    [SerializeField] private float _health = 100f;
+    [SerializeField] private float _healthModifier = 1f;
+
     [Space]
-    [SerializeField] private float healthRegeneration = 5f;
-    [SerializeField] private float healthRegenerationModifier = 0f;
+    [SerializeField] private float _healthRegeneration = 5f;
+    [SerializeField] private float _healthRegenerationModifier = 1f;
 
     [Header("Player stamina")]
-    [SerializeField] private float maxStamina = 100f;
-    [SerializeField] private float stamina = 100f;
-    [SerializeField] private float staminaModifier = 0f;
+    [SerializeField] private float _maxStamina = 100f;
+    [SerializeField] private float _stamina = 100f;
+    [SerializeField] private float _staminaModifier = 1f;
 
     [Space]
-    [SerializeField] private float staminaRegeneration = 15f;
-    [SerializeField] private float staminaRegenerationModifier = 0f;
+    [SerializeField] private float _staminaRegeneration = 15f;
+    [SerializeField] private float _staminaRegenerationModifier = 1f;
 
     [Header("Perks")]
-    [SerializeField] private int defaultPerksMaxAmount = 5;
-    [SerializeField] private int perksMaxAmount = 5;
-    [SerializeField] private int perksMaxAmountModifier = 0;
+    [SerializeField] private int _defaultPerksMaxAmount = 5;
+    [SerializeField] private int _perksMaxAmount = 5;
+    [SerializeField] private int _perksMaxAmountModifier = 10;
     public List<Perk> PlayerPerks;
 
     [Header("Regeneration")]
     public bool IsRegeneratingStamina;
     public bool IsRegeneratingHealth;
-    
-    
+
+
     [Header("Reach")]
-    [SerializeField] private float defaultReach = 3f;
-    [SerializeField] private float reach = 3f;
-    [SerializeField] private float reachModifier = 0f;
+    [SerializeField] private float _defaultReach = 3f;
+    [SerializeField] private float _reach = 3f;
+    [SerializeField] private float _reachModifier = 1f;
 
     [Header("Movement")]
     public bool IsCrouching;
@@ -82,7 +83,7 @@ public class Player : MonoBehaviour
     public bool IsGrounded;
     public bool IsMoving;
     public bool ChangingPositionInProgress;
-    
+
     [Space]
     public bool CanMove = true;
     public bool CanSprint;
@@ -90,202 +91,235 @@ public class Player : MonoBehaviour
     public bool CanStand;
 
     [Header("Jump")]
-    [SerializeField] private float defaultJumpForce = 450f;
-    [SerializeField] private float jumpForce = 450f;
-    [SerializeField] private float jumpForceModifier = 0f;
+    [SerializeField] private float _defaultJumpForce = 9f;
+    [SerializeField] private float _jumpForce = 9f;
+    [SerializeField] private float _jumpForceModifier = 1f;
+    [SerializeField] private float _jumpHorizontalForce = 3f;
+    [SerializeField] private float _jumpHorizontalForceModifier = 1f;
 
     [Header("Movement speeds")]
-    [SerializeField] private float defaultMovementSpeed = 4f;
-    [SerializeField] private float movementSpeed = 4f;
-    [SerializeField] private float movementSpeedModifier = 0f;
+    [SerializeField] private float _defaultMovementSpeed = 4f;
+    [SerializeField] private float _movementSpeed = 4f;
+    [SerializeField] private float _movementSpeedModifier = 1f;
+    [SerializeField] private float _movementAcceleration = 50f;
+    [SerializeField] private float _movementAccelerationModifier = 1f;
+    [SerializeField] private float _movementDeceleration = 100f;
+    [SerializeField] private float _movementDecelerationModifier = 1f;
 
     [Space]
-    [SerializeField] private float defaultSprintMultiplier = 1.5f;
-    [SerializeField] private float sprintMultiplier = 1.5f;
-    [SerializeField] private float sprintSpeedModifier = 0f;
+    [SerializeField] private float _defaultSprintMultiplier = 1.5f;
+    [SerializeField] private float _sprintMultiplier = 1.5f;
+    [SerializeField] private float _sprintSpeedModifier = 1f;
 
     [Space]
-    [SerializeField] private float defaultCrouchMultiplier = .5f;
-    [SerializeField] private float crouchMultiplier = .5f;
-    [SerializeField] private float crouchSpeedModifier = 0f;
+    [SerializeField] private float _defaultCrouchMultiplier = .5f;
+    [SerializeField] private float _crouchMultiplier = .5f;
+    [SerializeField] private float _crouchSpeedModifier = 1f;
 
     [Header("Change position speed")]
-    [SerializeField] private float defaultChangePositionSpeed = 1f;
-    [SerializeField] private float changePositionSpeed = 1f;
-    [SerializeField] private float changePositionSpeedModifier = 0f;
-    
+    [SerializeField] private float _defaultChangePositionSpeed = 1f;
+    [SerializeField] private float _changePositionSpeed = 1f;
+    [SerializeField] private float _changePositionSpeedModifier = 1f;
+
     [Header("Sprint stamina loss")]
-    [SerializeField] private float defaultSprintStaminaLoss = 10f;
-    [SerializeField] private float sprintStaminaLoss = 10f;
-    [SerializeField] private float sprintStaminaLossModifier = 0f;
-    
+    [SerializeField] private float _defaultSprintStaminaLoss = 10f;
+    [SerializeField] private float _sprintStaminaLoss = 10f;
+    [SerializeField] private float _sprintStaminaLossModifier = 1f;
+
     [Header("Jump stamina loss")]
-    [SerializeField] private float defaultJumpStaminaLoss = 15f;
-    [SerializeField] private float jumpStaminaLoss = 15f;
-    [SerializeField] private float jumpStaminaLossModifier = 0f;
+    [SerializeField] private float _defaultJumpStaminaLoss = 15f;
+    [SerializeField] private float _jumpStaminaLoss = 15f;
+    [SerializeField] private float _jumpStaminaLossModifier = 1f;
 
     [Space]
     public LayerMask WalkableLayerMask;
 
     #region  Getters
-    public float Health {get {return health;}}
-    public float BaseHealth {get {return maxHealth;}}
-    public float MaxHealth {get {return maxHealth + healthModifier;}}
+    public float Health { get { return _health; } }
+    public float BaseHealth { get { return _maxHealth; } }
+    public float MaxHealth { get { return _maxHealth + _healthModifier; } }
 
-    public float Stamina {get {return stamina;}}
-    public float BaseStamina {get {return maxStamina;}}
-    public float MaxStamina {get {return maxStamina + staminaModifier;}}
+    public float Stamina { get { return _stamina; } }
+    public float BaseStamina { get { return _maxStamina; } }
+    public float MaxStamina { get { return _maxStamina + _staminaModifier; } }
 
-    public float BaseStrength {get {return strength;}}
-    public float Strength {get {return strength + strengthModifier;}}
+    public float BaseStrength { get { return _strength; } }
+    public float Strength { get { return _strength + _strengthModifier; } }
 
-    public float BaseSwingSpeed {get {return swingSpeed;}}
-    public float SwingSpeed {get {return swingSpeed + swingSpeedModifier;}}
-    
-    public float BasePerksAmount {get {return perksMaxAmount;}}
-    public int PerksMaxAmount {get {return perksMaxAmount + perksMaxAmountModifier;}}
+    public float BaseSwingSpeed { get { return _swingSpeed; } }
+    public float SwingSpeed { get { return _swingSpeed + _swingSpeedModifier; } }
 
-    public float BaseJumpForce {get {return jumpForce;}}
-    public float JumpForce {get {return jumpForce + jumpForceModifier;}}
+    public float BasePerksAmount { get { return _perksMaxAmount; } }
+    public int PerksMaxAmount { get { return _perksMaxAmount + _perksMaxAmountModifier; } }
 
-    public float BaseMovementSpeed {get {return movementSpeed;}}
-    public float MovementSpeed {get {return movementSpeed + movementSpeedModifier;}}
+    public float BaseJumpForce { get { return _jumpForce; } }
+    public float JumpForce { get { return _jumpForce * _jumpForceModifier; } }
+    public float JumpHorizontalForce { get { return _jumpHorizontalForce * _jumpHorizontalForceModifier; } }
 
-    public float SprintMultiplier {get {return sprintMultiplier + sprintSpeedModifier;}}
-    public float CrouchMultiplier {get {return crouchMultiplier + crouchSpeedModifier;}}
-    public float ChangePositionSpeed {get {return changePositionSpeed + changePositionSpeedModifier;}}
+    public float BaseMovementSpeed { get { return _movementSpeed; } }
+    public float MovementSpeed { get { return _movementSpeed * _movementSpeedModifier; } }
 
-    public float SwingStaminaLoss {get {return swingStaminaLoss + swingStaminaLossModifier;}}
-    public float SprintStaminaLoss {get {return sprintStaminaLoss + sprintStaminaLossModifier;}}
-    public float JumpStaminaLoss {get {return jumpStaminaLoss + jumpStaminaLossModifier;}}
+    public float BaseMovementAcceleration { get { return _movementAcceleration; } }
+    public float MovementAcceleration { get { return _movementAcceleration * _movementAccelerationModifier; } }
+    public float BaseMovementDeceleration { get { return _movementDeceleration; } }
+    public float MovementDeceleration { get { return _movementDeceleration * _movementAccelerationModifier; } }
 
-    public float BaseStaminaRegenerationRate {get {return staminaRegeneration;}}
-    public float StaminaRegenerationRate {get {return staminaRegeneration + staminaRegenerationModifier;}}
+    public float SprintMultiplier { get { return _sprintMultiplier * _sprintSpeedModifier; } }
+    public float CrouchMultiplier { get { return _crouchMultiplier * _crouchSpeedModifier; } }
+    public float ChangePositionSpeed { get { return _changePositionSpeed * _changePositionSpeedModifier; } }
 
-    public float BaseHealthRegenerationRate {get {return healthRegeneration;}}
-    public float HealthRegenerationRate {get {return healthRegeneration + healthRegenerationModifier;}}
+    public float SwingStaminaLoss { get { return _swingStaminaLoss * _swingStaminaLossModifier; } }
+    public float SprintStaminaLoss { get { return _sprintStaminaLoss * _sprintStaminaLossModifier; } }
+    public float JumpStaminaLoss { get { return _jumpStaminaLoss * _jumpStaminaLossModifier; } }
 
-    public float BaseReach {get {return reach;}}
-    public float Reach {get {return reach + reachModifier;}}
+    public float BaseStaminaRegenerationRate { get { return _staminaRegeneration; } }
+    public float StaminaRegenerationRate { get { return _staminaRegeneration * _staminaRegenerationModifier; } }
 
-    public float TimeBetweenSwings {get {return timeBetweenSwings + timeBetweenSwingsModifier;}}
+    public float BaseHealthRegenerationRate { get { return _healthRegeneration; } }
+    public float HealthRegenerationRate { get { return _healthRegeneration * _healthRegenerationModifier; } }
 
-    public PlayerPickaxe Pickaxe {get {return playerPickaxe;}}
-    public Dictionary<int, float> Inventory {get {return inventory;}}
+    public float BaseReach { get { return _reach; } }
+    public float Reach { get { return _reach * _reachModifier; } }
+
+    public float TimeBetweenSwings { get { return _timeBetweenSwings * _timeBetweenSwingsModifier; } }
+
+    public PlayerPickaxe Pickaxe { get { return _playerPickaxe; } }
+    public Dictionary<int, float> Inventory { get { return _inventory; } }
+
+    public bool IsSelectedObjectInteractable() => SelectedObject.CompareTag(INTERACTABLE_TAG);
+    public bool IsSelectedObjectPickable() => SelectedObject.CompareTag(PICKABLE_TAG);
+    public bool IsSelectedObjectMineable() => SelectedObject.CompareTag(MINEABLE_TAG);
     #endregion
 
-    private void Awake() {
+    private void Awake()
+    {
         PlayerPerks = new List<Perk>();
-        inventory = new Dictionary<int, float>();
-        minedTracker = new Dictionary<string, int>();
+        _inventory = new Dictionary<int, float>();
+        _minedTracker = new Dictionary<string, int>();
     }
 
-    private void Start() {
+    private void Start()
+    {
         SetDefaultValues();
 
-        TimeToNextSwing = timeBetweenSwings;
-        playerPickaxe.ChangePickaxe(startingPickaxe);
+        TimeToNextSwing = _timeBetweenSwings;
+        _playerPickaxe.ChangePickaxe(_startingPickaxe);
 
         PlayerController.OnItemPickup += CalculateScore;
     }
 
-    private void Update() {
-        if (!IsSprinting && IsGrounded){
+    private void Update()
+    {
+        if (!IsSprinting)
             RegenerateStamina();
-            RegenerateHealth();
-        }
+
+        // TODO: Regenerate health only if not engaged
+        RegenerateHealth();
+
         ManageCanSprint();
         ManageSwingTime();
     }
 
-    private void SetDefaultValues(){
+    private void SetDefaultValues()
+    {
         ResetModifiers();
         SetMaxValues();
     }
 
-    private void ResetModifiers(){
-        healthModifier = 0f;
-        staminaModifier = 0f;
-        swingSpeedModifier = 0f;
-        swingStaminaLossModifier = 0f;
-        perksMaxAmountModifier = 0;
-        jumpForceModifier = 0f;
-        movementSpeedModifier = 0f;
-        sprintSpeedModifier = 0f;
-        crouchSpeedModifier = 0f;
-        changePositionSpeedModifier = 0f;
-        sprintStaminaLossModifier = 0f;
-        jumpStaminaLossModifier = 0f;
-        staminaRegenerationModifier = 0f;
-        healthRegenerationModifier = 0f;
-        strengthModifier = 0f;
-        reachModifier = 0f;
-        timeBetweenSwingsModifier = 0f;
+    private void ResetModifiers()
+    {
+        _healthModifier = 1f;
+        _staminaModifier = 1f;
+        _swingSpeedModifier = 1f;
+        _swingStaminaLossModifier = 1f;
+        _perksMaxAmountModifier = 10;
+        _jumpForceModifier = 1f;
+        _movementSpeedModifier = 1f;
+        _sprintSpeedModifier = 1f;
+        _crouchSpeedModifier = 1f;
+        _changePositionSpeedModifier = 1f;
+        _sprintStaminaLossModifier = 1f;
+        _jumpStaminaLossModifier = 1f;
+        _staminaRegenerationModifier = 1f;
+        _healthRegenerationModifier = 1f;
+        _strengthModifier = 1f;
+        _reachModifier = 1f;
+        _timeBetweenSwingsModifier = 1f;
     }
 
-    private void SetMaxValues(){
-        health = MaxHealth;
-        stamina = MaxStamina;
-        swingSpeed = SwingSpeed;
-        swingStaminaLoss = SwingStaminaLoss;
-        perksMaxAmount = PerksMaxAmount;
-        jumpForce = JumpForce;
-        movementSpeed = MovementSpeed;
-        sprintMultiplier = SprintMultiplier;
-        crouchMultiplier = CrouchMultiplier;
-        changePositionSpeed = ChangePositionSpeed;
-        sprintStaminaLoss = SprintStaminaLoss;
-        jumpStaminaLoss = JumpStaminaLoss;
-        strength = Strength;
-        reach = Reach;
-        timeBetweenSwings = TimeBetweenSwings;
+    private void SetMaxValues()
+    {
+        _health = MaxHealth;
+        _stamina = MaxStamina;
+        _swingSpeed = SwingSpeed;
+        _swingStaminaLoss = SwingStaminaLoss;
+        _perksMaxAmount = PerksMaxAmount;
+        _jumpForce = JumpForce;
+        _movementSpeed = MovementSpeed;
+        _sprintMultiplier = SprintMultiplier;
+        _crouchMultiplier = CrouchMultiplier;
+        _changePositionSpeed = ChangePositionSpeed;
+        _sprintStaminaLoss = SprintStaminaLoss;
+        _jumpStaminaLoss = JumpStaminaLoss;
+        _strength = Strength;
+        _reach = Reach;
+        _timeBetweenSwings = TimeBetweenSwings;
     }
 
-    private void RegenerateStamina(){
-        if (stamina == MaxStamina) {
+    private void RegenerateStamina()
+    {
+        if (_stamina == MaxStamina)
+        {
             IsRegeneratingStamina = false;
             return;
         }
 
-        if (stamina < MaxStamina){
-            stamina += StaminaRegenerationRate * Time.deltaTime;
+        if (_stamina < MaxStamina)
+        {
+            _stamina += StaminaRegenerationRate * Time.deltaTime;
             IsRegeneratingStamina = true;
         }
         else
-            stamina = MaxStamina;
-            
+            _stamina = MaxStamina;
+
         PlayerController.OnPlayerStaminaRestored?.Invoke();
     }
 
-    private void RegenerateHealth(){
-        if (health == MaxHealth) {
+    private void RegenerateHealth()
+    {
+        if (_health == MaxHealth)
+        {
             IsRegeneratingHealth = false;
             return;
         }
 
-        if (health < MaxHealth){
-            health += HealthRegenerationRate * Time.deltaTime;
+        if (_health < MaxHealth)
+        {
+            _health += HealthRegenerationRate * Time.deltaTime;
             IsRegeneratingHealth = true;
         }
         else
-            health = MaxHealth;
-            
+            _health = MaxHealth;
+
         PlayerController.OnPlayerHealthRestored?.Invoke();
     }
 
-    private void ManageCanSprint(){
-        if (stamina <= .01f * MaxStamina)
+    private void ManageCanSprint()
+    {
+        if (_stamina <= .01f * MaxStamina)
             CanSprint = false;
-        else if (stamina >= .5f * MaxStamina)
+        else if (_stamina >= .5f * MaxStamina)
             CanSprint = true;
     }
 
-    private void ManageSwingTime(){
+    private void ManageSwingTime()
+    {
         if (CanSwing) return;
 
         if (TimeToNextSwing > 0f)
             TimeToNextSwing -= Time.deltaTime;
-        else{
+        else
+        {
             TimeToNextSwing = TimeBetweenSwings;
             CanSwing = true;
         }
@@ -293,61 +327,68 @@ public class Player : MonoBehaviour
         PlayerController.OnSwingTimeChanged?.Invoke();
     }
 
-    public void ReduceStamina(float value){
-        if (value > stamina)
-            stamina = 0f;
+    public void ReduceStamina(float value)
+    {
+        if (value > _stamina)
+            _stamina = 0f;
         else
-            stamina -= value;
-            
+            _stamina -= value;
+
         PlayerController.OnPlayerStaminaLost?.Invoke();
     }
 
-    public void ReduceHealth(float value){
-        if (value > health)
-            health = 0f;
+    public void ReduceHealth(float value)
+    {
+        if (value > _health)
+            _health = 0f;
         else
-            health -= value;
-            
+            _health -= value;
+
         PlayerController.OnPlayerHealthLost?.Invoke();
     }
 
-    public void RestoreStamina(float value){
-        if (stamina + value > MaxStamina)
-            stamina = MaxStamina;
+    public void RestoreStamina(float value)
+    {
+        if (_stamina + value > MaxStamina)
+            _stamina = MaxStamina;
         else
-            stamina += value;
-            
+            _stamina += value;
+
         PlayerController.OnPlayerStaminaRestored?.Invoke();
     }
 
-    public void RestoreHealth(float value){
-        if (health + value > MaxHealth)
-            health = MaxHealth;
+    public void RestoreHealth(float value)
+    {
+        if (_health + value > MaxHealth)
+            _health = MaxHealth;
         else
-            health += value;
-            
+            _health += value;
+
         PlayerController.OnPlayerHealthRestored?.Invoke();
     }
 
-    public void AddItemToInventory(Item item){
-        if (inventory.ContainsKey(item.ItemId))
-            inventory[item.ItemId] += item.Weight;
+    public void AddItemToInventory(Item item)
+    {
+        if (_inventory.ContainsKey(item.ItemId))
+            _inventory[item.ItemId] += item.Weight;
         else
-            inventory.Add(item.ItemId, item.Weight);
+            _inventory.Add(item.ItemId, item.Weight);
 
         //todo delete this code once game manager is implemented
         CurrentScore += item.Weight * item.BaseValue;
     }
 
-    public void CalculateScore(){
+    public void CalculateScore()
+    {
         // todo: calculating score
     }
 
-    public void AddMinedObjectToTracker(){
+    public void AddMinedObjectToTracker()
+    {
         string objName = SelectedObject.gameObject.GetComponent<MineableObject>().Name();
-        if (minedTracker.ContainsKey(objName))
-            minedTracker[objName]++;
+        if (_minedTracker.ContainsKey(objName))
+            _minedTracker[objName]++;
         else
-            minedTracker.Add(objName, 1);
+            _minedTracker.Add(objName, 1);
     }
 }
