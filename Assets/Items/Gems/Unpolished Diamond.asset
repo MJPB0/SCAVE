@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9dea9510832b1224a9bc61448e5e828e, type: 3}
   m_Name: Unpolished Diamond
   m_EditorClassIdentifier: 
-  _id: 11
+  _id: 12
   _itemMeshes:
   - {fileID: 4300000, guid: 973011b81536fe2408cc13aa49700e3b, type: 3}
   - {fileID: 4300000, guid: 6579b708f10e00c448d8ddbc06ba95fe, type: 3}
   - {fileID: 4300000, guid: 486351f15650ce5408452352641fc317, type: 3}
   - {fileID: 4300000, guid: 911b2aca4190de843ba6fc029bf3734d, type: 3}
   - {fileID: 4300000, guid: 3be870bd3141f9741b70abdfb4242cb6, type: 3}
-  _icon: {fileID: 21300106, guid: bb76618f4bae74c83b9d6654d0b2a47e, type: 3}
-  _name: Unpolished Ruby
-  _price: 30
+  _icon: {fileID: 21300100, guid: bb76618f4bae74c83b9d6654d0b2a47e, type: 3}
+  _name: Unpolished Diamond
+  _price: 50

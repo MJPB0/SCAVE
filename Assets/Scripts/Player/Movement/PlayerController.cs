@@ -10,6 +10,7 @@ public class PlayerController : MonoBehaviour
     public static UnityAction OnPickaxeSwing;
     public static UnityAction OnSwingTimeChanged;
     public static UnityAction OnPickaxeHit;
+    public static UnityAction OnPickaxeSwingEnd;
     public static UnityAction OnPickaxeChange;
     public static UnityAction OnObjectMined;
 
@@ -207,6 +208,7 @@ public class PlayerController : MonoBehaviour
         if (!_player.CanSwing || _player.Stamina < _player.SwingStaminaLoss) return;
 
         _player.CanSwing = false;
+        _player.IsSwinging = true;
         _player.ReduceStamina(_player.SwingStaminaLoss);
 
         OnPickaxeSwing?.Invoke();
@@ -235,6 +237,12 @@ public class PlayerController : MonoBehaviour
         var mineable = _objectToHit.GetComponent<MineableObject>();
         mineable.Mine(_player.Pickaxe.Damage + _player.Strength, _player.transform.position, _objectHitPos);
         StartCoroutine(mineable.ImpactParticles());
+    }
+
+    public void PickaxeSwingEnd()
+    {
+        _player.IsSwinging = false;
+        OnPickaxeSwingEnd?.Invoke();
     }
 
     public void ObjectMined()

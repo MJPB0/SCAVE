@@ -84,6 +84,7 @@ public class Player : MonoBehaviour
     public bool IsSprinting;
     public bool IsGrounded;
     public bool IsMoving;
+    public bool IsSwinging;
     public bool ChangingPositionInProgress;
 
     [Space]
@@ -218,7 +219,7 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        if (!IsSprinting)
+        if (!IsSprinting && !IsSwinging)
             RegenerateStamina();
 
         // TODO: Regenerate health only if not engaged
@@ -339,7 +340,7 @@ public class Player : MonoBehaviour
     {
         if (value > _stamina)
             _stamina = 0f;
-        else
+        else if (IsMoving || IsSwinging)
             _stamina -= value;
 
         PlayerController.OnPlayerStaminaLost?.Invoke();
