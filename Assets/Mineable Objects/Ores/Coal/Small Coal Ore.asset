@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Small Coal Ore
   m_EditorClassIdentifier: 
   _maxHealth: 100
-  _pickaxeTierRequired: 0
+  _pickaxeTierRequired: 1
   _material: {fileID: 2100000, guid: 8f624d84fcd74694b8b9283a7f6c33fb, type: 2}
   _meshes:
   - {fileID: 4300002, guid: 532788c369e551d44a067aa3c8bb182c, type: 3}

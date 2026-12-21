@@ -26,7 +26,6 @@ public class Item : MonoBehaviour
         GetComponentInChildren<MeshFilter>().mesh = mesh;
     }
 
-    //Set this item's values
     public void Setup(bool pickable, float weight)
     {
         _isPickable = pickable;

@@ -1,0 +1,1492 @@
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 49075 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-21T16:18:18Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW14
+-projectPath
+E:/Projekty/Unity/SCAVE
+-logFile
+Logs/AssetImportWorkerHW14.log
+-srvPort
+58932
+-parentPid
+16648
+-analyticsCloudUserId
+7971525320521
+-analyticsCloudProjectId
+34083220-c00f-4762-844b-4a7431e8ba77
+-analyticsLocalProjectId
+d8c192e7ba0f0e247aceb28c3dc3ba2b
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c19842ffb9ec9e894c8e15246e24132272de3d88
+-cbmMachineId
+nfuv3LDWsEYCRBYhJ9A6rvWnXPg=
+-licensingIpc
+LicenseClient-mjpbt
+-noDiagnosticSwitchPersistentStore
+-coreBusinessMetricsProcessGuid
+d9cf1aff4e2123546b0f20be870fd995
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-import-worker-d3d12-device-filter
+-name
+AssetImport
+Successfully changed project path to: E:/Projekty/Unity/SCAVE
+E:/Projekty/Unity/SCAVE
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [43952]  Target information:
+
+Player connection [43952]  * "[IP] 192.168.0.4 [Port] 0 [Flags] 2 [Guid] 3636022135 [EditorId] 3636022135 [Version] 1048832 [Id] WindowsEditor(7,Mateusz-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [43952] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [43952] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 4c94660a1ba6779a8816cd4f18a181b1
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 4.22 ms, found 3 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path E:/Projekty/Unity/SCAVE/Assets
+Forcing GfxDevice: Direct3D 12
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon RX 9070 XT
+[D3D12 Device Filter] Driver Version: 32.0.32031.5009
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 16253 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 9070 XT (ID=0x7550)
+    Vendor:          ATI
+    VRAM:            16253 MB
+    App VRAM Budget: 15450 MB
+    Driver:          32.0.32031.5009
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56580
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002639 seconds.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.807 seconds
+Domain Reload Profiling: 1590ms
+	BeginReloadAssembly (153ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (516ms)
+		LoadAssemblies (146ms)
+		TypeCache.Refresh (295ms)
+			TypeCache.ScanAssembly (278ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (808ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (141ms)
+			ProcessInitializeOnLoadAttributes (75ms)
+			ProcessInitializeOnLoadMethodAttributes (141ms)
+	Serialization: 34ms
+		Read: 34ms, 3679915 bytes
+		Write: 0ms, 0 bytes
+Initializing Unity extensions:
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mjpbt" at "2026-12-21T16:18:20.7995082Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10080, path: "C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              b93e5ee1b8a54c65a8b922d9ea233466
+  Correlation Id:          d3ba0bc4abf4765f935b666b676e70d1
+  External correlation Id: 4252736013113851596
+  Machine Id:              nfuv3LDWsEYCRBYhJ9A6rvWnXPg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mjpbt" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mjpbt-notifications" at "2026-12-21T16:18:20.8499476Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7971525320521-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: Unity.VisualEffectGraph.Editor:UnityEditor.Experimental.VFX.Utility:PointCacheImporter, Unity.VisualEffectGraph.Editor:UnityEditor.VFXToolbox:VectorFieldImporter, VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.38 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.48 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.258 seconds
+Domain Reload Profiling: 2415ms
+	BeginReloadAssembly (247ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (36ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (793ms)
+		LoadAssemblies (318ms)
+		TypeCache.Refresh (195ms)
+			TypeCache.ScanAssembly (178ms)
+		AnalyzeDomain (74ms)
+			BuildScriptInfoCaches (69ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1259ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (123ms)
+			ProcessInitializeOnLoadAttributes (258ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+	Serialization: 151ms
+		Read: 114ms, 8044027 bytes
+		Write: 37ms, 134307 bytes
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.62 ms, found 3 plugins.
+Unloading 78 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8673 unused Assets / (25.4 MB). Loaded Objects now: 9793.
+Memory consumption went from 460.6 MB to 435.2 MB.
+Total: 13.981000 ms (FindLiveObjects: 1.151600 ms CreateObjectMapping: 0.848100 ms MarkObjects: 7.188000 ms  DeleteObjects: 4.646100 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:26.0925193Z
+  Time since last request: 339578.48605150001822 seconds.
+  importAddress: GUID: ea00832c6df35614894760ff91aca051 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/72ppi/Levers/mace_1_lever_orange_wood_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: ea00832c6df35614894760ff91aca051 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/72ppi/Levers/mace_1_lever_orange_wood_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea00832c6df35614894760ff91aca051' -> (Import Result ID: 'fb7a5a27e63a26a01e0af16448f72567') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=551c5a402a292c88ab12a3d495f622c8 DependenciesID=5624f1723a39f188476f3c4818ff4c0a StaticDependenciesID=b639f7d8cedac46bd2a6bda69efb8ae1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:26.1906293Z
+  Time since last request: 0.0000235 seconds.
+  importAddress: GUID: 8f90129b40a4ea649b5a62146ea1db13 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/150ppi/Levers/mace_1_lever_orange_wood_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 8f90129b40a4ea649b5a62146ea1db13 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/150ppi/Levers/mace_1_lever_orange_wood_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8f90129b40a4ea649b5a62146ea1db13' -> (Import Result ID: 'f5e96abe22b6229268a717c67836a7fa') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d7f03b359ead288aa4169a6419f56d6 DependenciesID=6a85f1a4e969c184c7b25c421ef3b143 StaticDependenciesID=9894d19e4133cc11a583de9bf445ce2e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:26.2174872Z
+  Time since last request: 0.0007029 seconds.
+  importAddress: GUID: 86c383ce9c928804db3a60279567247b - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/150ppi/Tips/mace_1_tip_bronze_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 86c383ce9c928804db3a60279567247b - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/150ppi/Tips/mace_1_tip_bronze_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 86c383ce9c928804db3a60279567247b' -> (Import Result ID: '2de42bee45e90beff70e2a6692a0303a') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b896ba65721bd87d83ad93d4f844f96 DependenciesID=62f7009e4f1fb1c36dc61a0bdae006f0 StaticDependenciesID=41b26b88f46146fba0383fef54c24773 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:26.2445067Z
+  Time since last request: 0.0007245 seconds.
+  importAddress: GUID: dbd622c04584d744ca381030a28922b1 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/72ppi/Levers/mace_1_lever_wood_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: dbd622c04584d744ca381030a28922b1 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/72ppi/Levers/mace_1_lever_wood_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: dbd622c04584d744ca381030a28922b1' -> (Import Result ID: 'b875e2d41175a1c2a403d4f4022032e7') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0776d3bb1e2e32624a8614c6c8e80f76 DependenciesID=1247e4464849567fdc539f388cd8d38b StaticDependenciesID=5f755c7894b271e489065add0e48583a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.4644942Z
+  Time since last request: 2.1969307 seconds.
+  importAddress: GUID: ea5909cffeff7ce4a97723b2ea8b81c2 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/72ppi/Tips/mace_1_tip_silver_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: ea5909cffeff7ce4a97723b2ea8b81c2 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/72ppi/Tips/mace_1_tip_silver_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea5909cffeff7ce4a97723b2ea8b81c2' -> (Import Result ID: '7612f4e4ec230f0ae59211397dd18293') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0afdba5d79d80d149ad0cca14e9b4d1d DependenciesID=d582bde4cf1e262acba079b2a06b0916 StaticDependenciesID=ed76b150618d761142023aee7ba785b2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.4902568Z
+  Time since last request: 0.0014058 seconds.
+  importAddress: GUID: b70ef084d94233648b1f5e2d9bcbcbb7 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Blades/mace_2_blade_iron_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: b70ef084d94233648b1f5e2d9bcbcbb7 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Blades/mace_2_blade_iron_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b70ef084d94233648b1f5e2d9bcbcbb7' -> (Import Result ID: 'c0bdc1585433bf8cc35caad7f4aa56a6') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e3c80048f9c3f8a51898b26edc6dbd5 DependenciesID=47e604a4e58023f78d8895de8809bd47 StaticDependenciesID=c8f4e44c79d3033afc6583671b9a9e9c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.5155692Z
+  Time since last request: 0.000693 seconds.
+  importAddress: GUID: b330a07b50366eb488cfd62d72486ec4 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Blades/mace_2_blade_obsidian_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: b330a07b50366eb488cfd62d72486ec4 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Blades/mace_2_blade_obsidian_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b330a07b50366eb488cfd62d72486ec4' -> (Import Result ID: 'a7d5bdb3c32c2bf7228663926777bfcb') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed631d676f8d82e6696f771f75fb91a6 DependenciesID=f83c26ee8c074645bd42b6fe201abf7b StaticDependenciesID=a54efe5bf3c80075314c530638c79363 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.5441975Z
+  Time since last request: 0.0007381 seconds.
+  importAddress: GUID: 71d4685230d09af48b16f68b6f74d301 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Blades/mace_2_blade_dark_metal_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 71d4685230d09af48b16f68b6f74d301 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Blades/mace_2_blade_dark_metal_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 71d4685230d09af48b16f68b6f74d301' -> (Import Result ID: 'a4cfad36b93244fc212c1e228f2eca5c') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c8070edcd9fdfd106e3f3ecb0556507 DependenciesID=a35f772603cb1dabd42bc4d40aeed198 StaticDependenciesID=c06294ea1773d6a554b55ddfef24a355 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.5686098Z
+  Time since last request: 0.0007464 seconds.
+  importAddress: GUID: 1752f26ff76cf2e47b4b90b3e1b9cf46 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/150ppi/Tips/mace_1_tip_silver_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 1752f26ff76cf2e47b4b90b3e1b9cf46 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 1 (7 x 7 x 3 = 147 combinations)/150ppi/Tips/mace_1_tip_silver_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1752f26ff76cf2e47b4b90b3e1b9cf46' -> (Import Result ID: '6d584773f08c687e738f0e3cfd575c1c') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ef9cd1d8fee25b02a757d9f5fe6d5b2 DependenciesID=e3455313e19c952a07494c46228dd7d2 StaticDependenciesID=1df01e72adbb1ac2715a404859290fb8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.5937986Z
+  Time since last request: 0.0010286 seconds.
+  importAddress: GUID: 66ee189ec9d061a40b105987553dece4 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Blades/mace_2_blade_iron_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 66ee189ec9d061a40b105987553dece4 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Blades/mace_2_blade_iron_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 66ee189ec9d061a40b105987553dece4' -> (Import Result ID: 'd2834ecb47bc7ba72d7f23712cb05541') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9168abec34f593e2ce42411a3c044f0 DependenciesID=0f5014086443a6a6c960db1235548a3b StaticDependenciesID=33382459cc5b2c93d4c5adf2a6096c85 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.6191296Z
+  Time since last request: 0.0005625 seconds.
+  importAddress: GUID: 228b7a1961821e84db9aa9733e6a3c83 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_blue_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 228b7a1961821e84db9aa9733e6a3c83 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_blue_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 228b7a1961821e84db9aa9733e6a3c83' -> (Import Result ID: '5c5c3ce475d951a28541e35aaed14e34') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3b4a0f826a65801d913af19db4c392e DependenciesID=c598ee4d097fceebd9b6e226d231b54d StaticDependenciesID=fe24fce198b2357a1ebe2c3d281631e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.6444236Z
+  Time since last request: 0.0013723 seconds.
+  importAddress: GUID: c1df2b7a69935914199565dad7b6b9f3 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_blue_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: c1df2b7a69935914199565dad7b6b9f3 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_blue_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c1df2b7a69935914199565dad7b6b9f3' -> (Import Result ID: '42f127335251d433eb96f1bcf0072c51') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=367db92b4c6fe84f58ec84ac19ab9e86 DependenciesID=1e9f1d2a5f2da0bae8bea534e6fa475d StaticDependenciesID=bf2867c89558f444df62ad6470f236a3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.6692637Z
+  Time since last request: 0.0005325 seconds.
+  importAddress: GUID: 63d0e94a5c737d34ab523d27f9ed103a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_brown_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 63d0e94a5c737d34ab523d27f9ed103a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_brown_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 63d0e94a5c737d34ab523d27f9ed103a' -> (Import Result ID: 'b860ba670447c4684ae940306f6d2e2a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fc761ca7afe692f162ad07fba18fbecf DependenciesID=80660a49dabc9b848ef8bd84e2ec7082 StaticDependenciesID=e867ea00d1eb6e7a4d432eb6de39d895 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.6930167Z
+  Time since last request: 0.0005662 seconds.
+  importAddress: GUID: eb72a0bc7a0d5d74085e665fa588ad57 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Levers/mace_2_lever_orange_wood_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: eb72a0bc7a0d5d74085e665fa588ad57 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Levers/mace_2_lever_orange_wood_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: eb72a0bc7a0d5d74085e665fa588ad57' -> (Import Result ID: '0ba573809d7f4feef2f98e2576b664a7') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5145ddacf9f9dc1585342c3c1a50882f DependenciesID=c51fee0372ccc07261741dc94a904d24 StaticDependenciesID=effb4a74c458a13c6f1c747bcd4d3252 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.7184091Z
+  Time since last request: 0.0005909 seconds.
+  importAddress: GUID: 09364307cdd15b544ace2f6c71b303e7 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_green_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 09364307cdd15b544ace2f6c71b303e7 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_green_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 09364307cdd15b544ace2f6c71b303e7' -> (Import Result ID: '36b135bed4901d18edd83d888736323e') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0f94b39618326313fbe6bf539eb9eaab DependenciesID=2671b8f5f5850e729fb84e589e7eecf5 StaticDependenciesID=8d4ff86a6a5b20076602bfd764cae98c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.7424887Z
+  Time since last request: 0.0005864 seconds.
+  importAddress: GUID: 40d42cadd7ef12646a09836c7baf738e - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Levers/mace_2_lever_light_wood_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 40d42cadd7ef12646a09836c7baf738e - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Levers/mace_2_lever_light_wood_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40d42cadd7ef12646a09836c7baf738e' -> (Import Result ID: '788ff51296f97939d9a28d08587bcf27') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b61c487dcfd90a4a19d6a23d1cb4d76f DependenciesID=a95949e593d70a79a1685d6408221eee StaticDependenciesID=df572c4216612fe4760b99ad21fb4822 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.816327Z
+  Time since last request: 0.0502144 seconds.
+  importAddress: GUID: 47752b892dd009441b168ee63ec47eac - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_grey_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 47752b892dd009441b168ee63ec47eac - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_grey_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 47752b892dd009441b168ee63ec47eac' -> (Import Result ID: 'e326de3156931d57397170ea93ed1bd6') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04994731d1b439d0b6c9983d9fb7373e DependenciesID=a82075399522d56d9f80b7842d55b246 StaticDependenciesID=119fd41d953008afc58d97be6fc47ff2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.8414056Z
+  Time since last request: 0.0015504 seconds.
+  importAddress: GUID: 7cfec25b8eef7c54ea2ace7d830d740a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_white_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 7cfec25b8eef7c54ea2ace7d830d740a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_white_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7cfec25b8eef7c54ea2ace7d830d740a' -> (Import Result ID: '918631bc0233f142620c1a2e7b1ba72d') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db7d6f2c6f7df6f6eb78a41f8b74dc14 DependenciesID=fdd7099cd93a0b47c07fcdd4c8e5aa5a StaticDependenciesID=cc2627ecf41acfc0bbf0c4980394d96b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.8643972Z
+  Time since last request: 0.0008046 seconds.
+  importAddress: GUID: f86c0481ffb2e794f99311135bea961a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_light_brown_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: f86c0481ffb2e794f99311135bea961a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_light_brown_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f86c0481ffb2e794f99311135bea961a' -> (Import Result ID: '243d6838bc731a93e393ae2c4e4b5249') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a23bf73304e32aaeb689131530c7f1d1 DependenciesID=a8c7868252b75c750a5fcb71489fbf28 StaticDependenciesID=dbf91e37dac508fd67d99427fed372de 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.8883907Z
+  Time since last request: 0.0006956 seconds.
+  importAddress: GUID: fe480ded8870a464da465b3cd1aec3e6 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_yellow_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: fe480ded8870a464da465b3cd1aec3e6 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/150ppi/Strappings/mace_2_strapping_yellow_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fe480ded8870a464da465b3cd1aec3e6' -> (Import Result ID: '655f1f8c0e150c4762d06b3ed94b817b') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=663effa655820ca1407d870921b3f9b7 DependenciesID=30e66b7ef3b317908094e6317dbe4d11 StaticDependenciesID=f22e915bea08e2513c167bf2b5de0341 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.9133888Z
+  Time since last request: 0.000667 seconds.
+  importAddress: GUID: 6752647911d500547b496bf9ed65e2fe - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_red_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 6752647911d500547b496bf9ed65e2fe - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_red_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6752647911d500547b496bf9ed65e2fe' -> (Import Result ID: '550678f236521ff5b597bef394be058b') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=446e7a5c3ab7096b759137d9b00171f3 DependenciesID=7031eeea020dc7a15b0a40b60ec329a1 StaticDependenciesID=c3cc621fa1d749f34a941b93ebd173f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:28.9368898Z
+  Time since last request: 0.0005686 seconds.
+  importAddress: GUID: 2288d52fe78fcb14393fa4e589eef60a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_orange_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 2288d52fe78fcb14393fa4e589eef60a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Mace 2 (7 x 7 x 3 x 12 = 1764 combinations)/72ppi/Strappings/mace_2_strapping_orange_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2288d52fe78fcb14393fa4e589eef60a' -> (Import Result ID: 'ed09e324c0d68d50ec6a961c0c71f9e4') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2d6055797c797b7c54c4fb0a5f7ae54 DependenciesID=5886a734af653851a69cd19e6629951f StaticDependenciesID=3f20f95e8f183f6676ceef6853b5d6b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.1094893Z
+  Time since last request: 3.1500055 seconds.
+  importAddress: GUID: b12f77aa697040b4cad786af99348b6a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/150ppi/ingot_1_bronze_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: b12f77aa697040b4cad786af99348b6a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/150ppi/ingot_1_bronze_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b12f77aa697040b4cad786af99348b6a' -> (Import Result ID: '413165b926c43910509bd355ad6a6c82') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6701ab3eaf29b927c39fc67c2ab8df94 DependenciesID=42a198a30a717345b7d912df917ade9f StaticDependenciesID=daf489cfb424d1d8acb4faf5a5d368db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.1365041Z
+  Time since last request: 0.0004181 seconds.
+  importAddress: GUID: 86cb4ba1c166f1c4cbc615845b7320cc - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/72ppi/gem_1_orange_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 86cb4ba1c166f1c4cbc615845b7320cc - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/72ppi/gem_1_orange_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 86cb4ba1c166f1c4cbc615845b7320cc' -> (Import Result ID: 'a56a4a71ef94dc6cdcfbeb171955600a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7596af2cfa8b821daea83ebff017050 DependenciesID=8486a2b4e9a400a37b436d93f162c182 StaticDependenciesID=5147861fdb4edd2a726b0ade6598d0ac 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.1632345Z
+  Time since last request: 0.0005735 seconds.
+  importAddress: GUID: 10decebfddecfdd4db99d5984be04aca - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/halberd_1_preview.png - Importer: PreviewImporter
+Importing 'GUID: 10decebfddecfdd4db99d5984be04aca - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/halberd_1_preview.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 10decebfddecfdd4db99d5984be04aca' -> (Import Result ID: 'f4b712131c40688df15fa46b36f2df9d') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=208427bb415e0356210911fc37741a6a DependenciesID=803ec30ce831dbbcd3405b54562af30b StaticDependenciesID=9ad89b86f9388d1ce40e29c44e3d2390 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.18934Z
+  Time since last request: 0.0006934 seconds.
+  importAddress: GUID: cb2a80afa0d947d40882d9e5a12e2ddc - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_silver_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: cb2a80afa0d947d40882d9e5a12e2ddc - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_silver_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cb2a80afa0d947d40882d9e5a12e2ddc' -> (Import Result ID: '0efd7d5cf431ba5ee6c38ebfd6bb395f') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=027b957c675cb0fa452a189d3775d5a1 DependenciesID=0a7d6b95096c105a0556bfe45718de25 StaticDependenciesID=95ffc3b663407ee6093fe5b96d0259e4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.2193339Z
+  Time since last request: 0.0006157 seconds.
+  importAddress: GUID: b98e8cd9e79c44c4a8ffbbc41c64969a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_purple_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: b98e8cd9e79c44c4a8ffbbc41c64969a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_purple_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b98e8cd9e79c44c4a8ffbbc41c64969a' -> (Import Result ID: '662e80ccbffe47c44fe989079f594c70') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b75526fdc83319578550638649e322c4 DependenciesID=8c2a16264df2934651038cfdc85abe17 StaticDependenciesID=9d93604051130f9826af7d4fc7806d0b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.2462349Z
+  Time since last request: 0.0009243 seconds.
+  importAddress: GUID: 0b7254921108c504ebf2a043bce3761c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Levers/halberd_1_lever_orange_wood_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 0b7254921108c504ebf2a043bce3761c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Levers/halberd_1_lever_orange_wood_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0b7254921108c504ebf2a043bce3761c' -> (Import Result ID: 'eae0b80bb7f2417329bf47592a1012a2') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7330659ffc5d248f54109fd0592b57e0 DependenciesID=8cbb53f3a7de912db0a33f650601fea6 StaticDependenciesID=e63ebae3d0b7f0bba2012edf35a302f1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.270453Z
+  Time since last request: 0.0007073 seconds.
+  importAddress: GUID: cf19fd0ae78759041b2bf7e0ec668799 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Levers/halberd_1_lever_wood_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: cf19fd0ae78759041b2bf7e0ec668799 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Levers/halberd_1_lever_wood_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cf19fd0ae78759041b2bf7e0ec668799' -> (Import Result ID: 'e53ab1e4673c17ca2c71c63509136a85') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6736f5527db6bef9a6ff48f7102c74ba DependenciesID=a264555f86ab348c7465955f31a2c369 StaticDependenciesID=8aa9c983095acd72eb584dcedf9df544 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.294517Z
+  Time since last request: 0.0005984 seconds.
+  importAddress: GUID: a6bb325489d9e714cac28b89db30d56a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_blue_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: a6bb325489d9e714cac28b89db30d56a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_blue_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a6bb325489d9e714cac28b89db30d56a' -> (Import Result ID: 'c49dfebd7a931da27fbb97fc40e9fe9f') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b98b9ba904934b2c1854acb9cfe495a8 DependenciesID=9faf7104dd14d4e1126232df4089aa95 StaticDependenciesID=c185f429fe343ca63856c9aafc6770b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.3216475Z
+  Time since last request: 0.000425 seconds.
+  importAddress: GUID: 3e668679ed01bd14385bef2b2d02823c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Up/halberd_1_tip_up_bronze_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 3e668679ed01bd14385bef2b2d02823c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Up/halberd_1_tip_up_bronze_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3e668679ed01bd14385bef2b2d02823c' -> (Import Result ID: '49faf967459b2939735391f5ef64eb90') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a38a36ab1741045099c1bc9b64b769cc DependenciesID=93b3214156f219a1339622c32016a9ae StaticDependenciesID=0439edc5f26025f8965fdc640a0573c5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.3455288Z
+  Time since last request: 0.0006618 seconds.
+  importAddress: GUID: 13cf6a2c6b28efb479415b4ce8164323 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Down/halberd_1_tip_down_iron_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 13cf6a2c6b28efb479415b4ce8164323 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Down/halberd_1_tip_down_iron_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 13cf6a2c6b28efb479415b4ce8164323' -> (Import Result ID: 'a1bce0f5b5105d2614d1bd8a3924098e') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=decdefe4db48ca1d382d70496efc1569 DependenciesID=21d123f5ed780bd1ef523246fbfe36bf StaticDependenciesID=d809ec0ca1dd5db5fede5613b5c80281 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.3695699Z
+  Time since last request: 0.0006992 seconds.
+  importAddress: GUID: 69843445f26cd2a41a951b0be7e16954 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/150ppi/ingot_1_dark_metal_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 69843445f26cd2a41a951b0be7e16954 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/150ppi/ingot_1_dark_metal_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 69843445f26cd2a41a951b0be7e16954' -> (Import Result ID: 'c1e861faf6e8657da08992827a121f82') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=274a3a23040f7ec009200f8a7c13ac2c DependenciesID=9ab7ed63359f25c10681cb5d5a6c45fb StaticDependenciesID=92a7399a2856f3ce48aec15936a33391 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.3950444Z
+  Time since last request: 0.0011502 seconds.
+  importAddress: GUID: 5b76ff7dd6a86b44ba416564d1e6acfb - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Levers/halberd_1_lever_light_wood_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 5b76ff7dd6a86b44ba416564d1e6acfb - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Levers/halberd_1_lever_light_wood_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5b76ff7dd6a86b44ba416564d1e6acfb' -> (Import Result ID: 'eab8b0abed01723ed8eb63a902b7c575') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8aa9c57b311648e2ccb0b7174f9fa4b3 DependenciesID=dae9680fe0d4d042e29a6a5b9e04b2ae StaticDependenciesID=35db6eba3313916e7f177dd2db7b9dd3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.4183992Z
+  Time since last request: 0.0006899 seconds.
+  importAddress: GUID: 278ff448eedd0034e88d287524c9fc36 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_gold_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 278ff448eedd0034e88d287524c9fc36 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_gold_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 278ff448eedd0034e88d287524c9fc36' -> (Import Result ID: '1e82c3563da51c9d25023d70899d5ad3') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e53db83ed60541efe82c4779baf3f341 DependenciesID=c148105045c242025976ca2de9ca1001 StaticDependenciesID=40e2d65e027f8a04dc1a5528f272c80b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.4436616Z
+  Time since last request: 0.0006254 seconds.
+  importAddress: GUID: 0c7477140766b1e45b50416cf2807a59 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_orange_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 0c7477140766b1e45b50416cf2807a59 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_orange_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0c7477140766b1e45b50416cf2807a59' -> (Import Result ID: '8a91a10d1cdc8a65144998ae6de14277') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9078750b57a1ef7d0084128cd79fe54 DependenciesID=2c009a73559fd71525d9e03d2aebdc30 StaticDependenciesID=73cad88eace319712d6562f81ad1f4b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.4723043Z
+  Time since last request: 0.000619 seconds.
+  importAddress: GUID: cc082c7c6820aa24b9ddf28c1230386c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_rust_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: cc082c7c6820aa24b9ddf28c1230386c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_rust_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cc082c7c6820aa24b9ddf28c1230386c' -> (Import Result ID: 'f1e77f24b3343b97543adc4931238989') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=797027deb81b3896954eab6fedbe9aba DependenciesID=5f612c9ef04a65bc4c4265497f8704cf StaticDependenciesID=16e1381db7cf5fa41441d94694416be8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.500144Z
+  Time since last request: 0.0007027 seconds.
+  importAddress: GUID: 338a7a934c140984dbd6820d78cb2138 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Levers/halberd_1_lever_orange_wood_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 338a7a934c140984dbd6820d78cb2138 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Levers/halberd_1_lever_orange_wood_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 338a7a934c140984dbd6820d78cb2138' -> (Import Result ID: 'b9c196ddbf35fba8ab5ba6d9916a68ce') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f878ea1747b102157e6e79a45398f76 DependenciesID=2079a61639b2bc3b2cfce00dbd8061f9 StaticDependenciesID=1588abd2245fb6db0cfcc182dd5e94ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.5243566Z
+  Time since last request: 0.0006711 seconds.
+  importAddress: GUID: d36dad69b87b7694d98a9442f3778224 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_gold_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: d36dad69b87b7694d98a9442f3778224 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_gold_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d36dad69b87b7694d98a9442f3778224' -> (Import Result ID: '6dfbc0211b62ca0aae33671407493eaa') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9d5378235a4dd35e29ee1118a17bde44 DependenciesID=0ee81c95bf0a73958630bbc04de8441c StaticDependenciesID=3c1196c80ee33a3136a016be69faf20d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.5538506Z
+  Time since last request: 0.000838 seconds.
+  importAddress: GUID: 5152fc9e979aaa44cb1d27d08ba0026b - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_bronze_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 5152fc9e979aaa44cb1d27d08ba0026b - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_bronze_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5152fc9e979aaa44cb1d27d08ba0026b' -> (Import Result ID: 'fff58b10eec6f8481efc166ec4c88559') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdedea1a872615661f414c591c3150c9 DependenciesID=8ff7e9ceed51c63185dec5a514dcf2ba StaticDependenciesID=12d00da572ee6f73b9ea344fe6d025bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.5773076Z
+  Time since last request: 0.0005593 seconds.
+  importAddress: GUID: f9c5eafbe0a6fb640a5a89e9a8093175 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Blades/halberd_1_blade_bronze_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: f9c5eafbe0a6fb640a5a89e9a8093175 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Blades/halberd_1_blade_bronze_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f9c5eafbe0a6fb640a5a89e9a8093175' -> (Import Result ID: 'b50c0e23ca14a852188180df4f45b2dd') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d2f6279e4624570a7df718939950f88 DependenciesID=ea029dcf70acf9669b8a21a14d063007 StaticDependenciesID=2abbbfe633b4532daf21ff0488103a53 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.6059131Z
+  Time since last request: 0.0006399 seconds.
+  importAddress: GUID: e22d9da781ea4d849b50ac4146aac81d - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_dark_metal_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: e22d9da781ea4d849b50ac4146aac81d - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_dark_metal_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e22d9da781ea4d849b50ac4146aac81d' -> (Import Result ID: '448d9cbb44b4d3d4a549572fafd2d17a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81b05d23497f5b1b2f3c9918246fe079 DependenciesID=c9dad489d9b7038d82b55814d1487dba StaticDependenciesID=715e8e8cb710936f15fe403cb214202e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.6329019Z
+  Time since last request: 0.0006437 seconds.
+  importAddress: GUID: c736ef9b70372f9429cfc78b73489510 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_black_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: c736ef9b70372f9429cfc78b73489510 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/150ppi/gem_1_black_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c736ef9b70372f9429cfc78b73489510' -> (Import Result ID: 'e0b52c6e136581b8aa20d3db88569322') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=acc177f6eeca9ff3afaf0c3e3d48292e DependenciesID=108e17190b40a366197d028325457617 StaticDependenciesID=c1d0b9c345b95d3c67499ef47516de0b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.6597519Z
+  Time since last request: 0.0004428 seconds.
+  importAddress: GUID: cc2d15778bf7a314bae07b7f3472064a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_dark_metal_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: cc2d15778bf7a314bae07b7f3472064a - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/72ppi/Tips Up/halberd_1_tip_up_dark_metal_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cc2d15778bf7a314bae07b7f3472064a' -> (Import Result ID: '20e95dfba00d8cb3cd388facd9bf0d8b') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=083823455332dc3cb3e46716c72cfec4 DependenciesID=1550a3a5ab0355601b67a01dcc4d0678 StaticDependenciesID=f5f82275fb51de2c6e5c7e4f3d496037 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.682713Z
+  Time since last request: 0.0003824 seconds.
+  importAddress: GUID: a2e22e01417ba694cac333a830707ae6 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/72ppi/gem_1_black_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: a2e22e01417ba694cac333a830707ae6 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Gem 1 (8 combinations)/72ppi/gem_1_black_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a2e22e01417ba694cac333a830707ae6' -> (Import Result ID: 'e30fe3992d2727f263cde1c0d87d2c54') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09d282a75fe896fcf987d5dd9c039a65 DependenciesID=f0bd5f8b6ec6ac811050f7d937ee94df StaticDependenciesID=744cb4bddd280aa034e6a89cff9bb65c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.7075484Z
+  Time since last request: 0.0010904 seconds.
+  importAddress: GUID: 8715ebe4939faf3479cb6254515c8b9f - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/72ppi/ingot_1_dark_metal_72ppi.png - Importer: PreviewImporter
+Importing 'GUID: 8715ebe4939faf3479cb6254515c8b9f - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/72ppi/ingot_1_dark_metal_72ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8715ebe4939faf3479cb6254515c8b9f' -> (Import Result ID: 'bb14be25b6d932215934c2617be57b78') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d980bd823e0a4c0f51728dbbab939146 DependenciesID=f297e0466aeabe2487fee18b8ef4fc78 StaticDependenciesID=21c0b44a593a9a6d45c768e1221e1910 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.7334452Z
+  Time since last request: 0.0004683 seconds.
+  importAddress: GUID: 2d45ad68b0b2a2e4c9764d0f87a8cef3 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_rust_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 2d45ad68b0b2a2e4c9764d0f87a8cef3 - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Tips Down/halberd_1_tip_down_rust_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2d45ad68b0b2a2e4c9764d0f87a8cef3' -> (Import Result ID: 'bdd818002a534785c2df3cc221b634c2') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83f3de046486d39cbee106233ec306f6 DependenciesID=4350a5ab0d8733a8b6c6e4d9d00710bf StaticDependenciesID=54aef8356ba765a7e9af1ee8d812f75a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.7571773Z
+  Time since last request: 0.0008833 seconds.
+  importAddress: GUID: 2195472abeaffe94486cddb4150b8aca - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Blades/halberd_1_blade_dark_metal_150ppi.png - Importer: PreviewImporter
+Importing 'GUID: 2195472abeaffe94486cddb4150b8aca - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Halberd (7 x 7 x 3 = 147 combinations)/150ppi/Blades/halberd_1_blade_dark_metal_150ppi.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2195472abeaffe94486cddb4150b8aca' -> (Import Result ID: 'fb1d2684f9bc2fcf8333bad6d44e1dbb') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7f795018718e94b0eccaa2ab3d278c1 DependenciesID=64d2c0050c993d460a6cbe1a2ed06184 StaticDependenciesID=d537580cf4f0a973e53c51a0085ee565 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:18:32.7847258Z
+  Time since last request: 0.0004779 seconds.
+  importAddress: GUID: c97a69a8fdb4f6345b8ba00b16275b4c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/ingot_1_iron_preview.png - Importer: PreviewImporter
+Importing 'GUID: c97a69a8fdb4f6345b8ba00b16275b4c - Path: Assets/Downloaded/Mad Scientist's Games/2D Kit - Fantasy Game Stuff/Sprites/Ingot 1 (7 combinations)/ingot_1_iron_preview.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c97a69a8fdb4f6345b8ba00b16275b4c' -> (Import Result ID: 'a09bbdd1a31ee53ee4561cfc8f1a56ec') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=190a5b94397a7e2c3c7775de00421d36 DependenciesID=c22fa77fea5a4a062ce1dadd50fecb91 StaticDependenciesID=4b9d47306016dc2a29b638e8565adf11 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:19:08.2412119Z
+  Time since last request: 35.4317267 seconds.
+  importAddress: GUID: 38d8e6a1bb699c143920aa422f435fc4 - Path: Assets/Prefabs/Mineables/Ores/Diamond/Small Diamond Ore.prefab - Importer: PreviewImporter
+Importing 'GUID: 38d8e6a1bb699c143920aa422f435fc4 - Path: Assets/Prefabs/Mineables/Ores/Diamond/Small Diamond Ore.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 38d8e6a1bb699c143920aa422f435fc4' -> (Import Result ID: '3d8ab20d8bb7481b66e299aafd0996e3') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f2ca9cfbe7a6e5561512413156f3f2b DependenciesID=b65f3a83a725833a6a558c110d39ba5f StaticDependenciesID=710f7b8374fd6fc1f9284fbdf5dd7c56 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 35
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:19:09.186757Z
+  Time since last request: 0.9101976 seconds.
+  importAddress: GUID: 38d8e6a1bb699c143920aa422f435fc4 - Path: Assets/Prefabs/Mineables/Ores/Diamond/Small Diamond Ore.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 38d8e6a1bb699c143920aa422f435fc4 - Path: Assets/Prefabs/Mineables/Ores/Diamond/Small Diamond Ore.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 38d8e6a1bb699c143920aa422f435fc4' -> (Import Result ID: 'd9a24b17e64b3247e2283ff171a402de') in 0.126 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69ab3459dd657dddab345cdbf0fe5f48 DependenciesID=864cd7aff639bd54f498fbff6787be31 StaticDependenciesID=01e0dc3c30d2840275d1860e2a0605df 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 35
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.11 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.35 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.302 seconds
+Domain Reload Profiling: 2329ms
+	BeginReloadAssembly (290ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (103ms)
+	LoadAllAssembliesAndSetupDomain (609ms)
+		LoadAssemblies (337ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1303ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (248ms)
+			ProcessInitializeOnLoadMethodAttributes (112ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (26ms)
+	Serialization: 108ms
+		Read: 85ms, 307513 bytes
+		Write: 23ms, 273395 bytes
+Refreshing native plugins compatible for Editor in 2.72 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9847.
+Memory consumption went from 463.5 MB to 438.2 MB.
+Total: 16.450000 ms (FindLiveObjects: 1.531800 ms CreateObjectMapping: 0.967900 ms MarkObjects: 8.131200 ms  DeleteObjects: 5.614800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.08 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.94 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.349 seconds
+Domain Reload Profiling: 2395ms
+	BeginReloadAssembly (308ms)
+		DisableScriptedObjects (16ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (103ms)
+	LoadAllAssembliesAndSetupDomain (603ms)
+		LoadAssemblies (336ms)
+		TypeCache.Refresh (8ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1350ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (156ms)
+			ProcessInitializeOnLoadAttributes (247ms)
+			ProcessInitializeOnLoadMethodAttributes (124ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+	Serialization: 125ms
+		Read: 89ms, 307517 bytes
+		Write: 35ms, 273399 bytes
+Refreshing native plugins compatible for Editor in 2.96 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9849.
+Memory consumption went from 465.4 MB to 440.2 MB.
+Total: 16.892500 ms (FindLiveObjects: 1.329300 ms CreateObjectMapping: 0.886300 ms MarkObjects: 8.912300 ms  DeleteObjects: 5.527900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.55 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 73 unused Assets / (17.4 MB). Loaded Objects now: 9849.
+Memory consumption went from 447.4 MB to 430.0 MB.
+Total: 17.905100 ms (FindLiveObjects: 1.397200 ms CreateObjectMapping: 0.551700 ms MarkObjects: 11.294800 ms  DeleteObjects: 4.245900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:21:20.0387122Z
+  Time since last request: 130.70884820000001 seconds.
+  importAddress: GUID: ba5d7ee987a882e4f984a9cd50ad55a5 - Path: Assets/Prefabs/Items/Nuggets/Unpolished Diamond.prefab - Importer: PreviewImporter
+Importing 'GUID: ba5d7ee987a882e4f984a9cd50ad55a5 - Path: Assets/Prefabs/Items/Nuggets/Unpolished Diamond.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ba5d7ee987a882e4f984a9cd50ad55a5' -> (Import Result ID: '8d891c4328cf3c5ee14fcdad45e61fea') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c2df77fdb7f24352cbeee035b8d76d3 DependenciesID=a10fceb8bdd43c9f091844a88403235b StaticDependenciesID=300920397e716fe6542afcf8bcb0e61d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.27 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.312 seconds
+Domain Reload Profiling: 2369ms
+	BeginReloadAssembly (306ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (71ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (103ms)
+	LoadAllAssembliesAndSetupDomain (622ms)
+		LoadAssemblies (337ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (4ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1313ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (142ms)
+			ProcessInitializeOnLoadAttributes (228ms)
+			ProcessInitializeOnLoadMethodAttributes (116ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+	Serialization: 118ms
+		Read: 89ms, 307521 bytes
+		Write: 28ms, 273403 bytes
+Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9851.
+Memory consumption went from 465.0 MB to 439.7 MB.
+Total: 16.210300 ms (FindLiveObjects: 1.385000 ms CreateObjectMapping: 1.324900 ms MarkObjects: 8.178900 ms  DeleteObjects: 5.136300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.04 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 73 unused Assets / (17.0 MB). Loaded Objects now: 9851.
+Memory consumption went from 446.9 MB to 429.9 MB.
+Total: 13.582700 ms (FindLiveObjects: 1.005700 ms CreateObjectMapping: 0.224400 ms MarkObjects: 8.298900 ms  DeleteObjects: 3.868200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T16:22:17.72717Z
+  Time since last request: 57.6030997 seconds.
+  importAddress: GUID: ba5d7ee987a882e4f984a9cd50ad55a5 - Path: Assets/Prefabs/Items/Nuggets/Unpolished Diamond.prefab - Importer: PreviewImporter
+Importing 'GUID: ba5d7ee987a882e4f984a9cd50ad55a5 - Path: Assets/Prefabs/Items/Nuggets/Unpolished Diamond.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ba5d7ee987a882e4f984a9cd50ad55a5' -> (Import Result ID: 'd55af6e54e1e67ac064c35346a5540a0') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c2df77fdb7f24352cbeee035b8d76d3 DependenciesID=70181ccd1e2b208d2acc23029e8ed638 StaticDependenciesID=6b719a2a501a313c8c618eb6c982fa16 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.93 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.70 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.281 seconds
+Domain Reload Profiling: 2309ms
+	BeginReloadAssembly (315ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (67ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (107ms)
+	LoadAllAssembliesAndSetupDomain (581ms)
+		LoadAssemblies (334ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1282ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			BeforeProcessingInitializeOnLoad (136ms)
+			ProcessInitializeOnLoadAttributes (223ms)
+			ProcessInitializeOnLoadMethodAttributes (121ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (26ms)
+	Serialization: 118ms
+		Read: 84ms, 307525 bytes
+		Write: 34ms, 273407 bytes
+Refreshing native plugins compatible for Editor in 2.90 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9853.
+Memory consumption went from 471.5 MB to 446.2 MB.
+Total: 15.990100 ms (FindLiveObjects: 1.271600 ms CreateObjectMapping: 0.860500 ms MarkObjects: 8.121400 ms  DeleteObjects: 5.572800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.72 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 73 unused Assets / (17.0 MB). Loaded Objects now: 9853.
+Memory consumption went from 453.4 MB to 436.5 MB.
+Total: 11.412300 ms (FindLiveObjects: 1.031100 ms CreateObjectMapping: 0.187800 ms MarkObjects: 6.800400 ms  DeleteObjects: 3.234100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.58 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.57 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.333 seconds
+Domain Reload Profiling: 2368ms
+	BeginReloadAssembly (310ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (70ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (100ms)
+	LoadAllAssembliesAndSetupDomain (599ms)
+		LoadAssemblies (337ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1334ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (244ms)
+			ProcessInitializeOnLoadMethodAttributes (115ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+	Serialization: 129ms
+		Read: 97ms, 307529 bytes
+		Write: 32ms, 273411 bytes
+Refreshing native plugins compatible for Editor in 3.03 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9855.
+Memory consumption went from 478.7 MB to 453.4 MB.
+Total: 16.975700 ms (FindLiveObjects: 1.325900 ms CreateObjectMapping: 1.047300 ms MarkObjects: 8.594900 ms  DeleteObjects: 5.837600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.22 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.62 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.342 seconds
+Domain Reload Profiling: 2428ms
+	BeginReloadAssembly (325ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (71ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (106ms)
+	LoadAllAssembliesAndSetupDomain (626ms)
+		LoadAssemblies (352ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1343ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (240ms)
+			ProcessInitializeOnLoadMethodAttributes (116ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+	Serialization: 120ms
+		Read: 88ms, 307533 bytes
+		Write: 31ms, 273415 bytes
+Refreshing native plugins compatible for Editor in 2.52 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9857.
+Memory consumption went from 481.6 MB to 456.4 MB.
+Total: 16.451000 ms (FindLiveObjects: 1.340500 ms CreateObjectMapping: 1.021800 ms MarkObjects: 8.375100 ms  DeleteObjects: 5.551900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 6.89 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.582 seconds
+Domain Reload Profiling: 3135ms
+	BeginReloadAssembly (332ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (68ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (112ms)
+	LoadAllAssembliesAndSetupDomain (1081ms)
+		LoadAssemblies (362ms)
+		TypeCache.Refresh (18ms)
+		AnalyzeDomain (249ms)
+			BuildScriptInfoCaches (242ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1583ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (172ms)
+			ProcessInitializeOnLoadAttributes (264ms)
+			ProcessInitializeOnLoadMethodAttributes (126ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+	Serialization: 154ms
+		Read: 114ms, 307537 bytes
+		Write: 40ms, 273419 bytes
+Refreshing native plugins compatible for Editor in 2.92 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9859.
+Memory consumption went from 496.7 MB to 471.4 MB.
+Total: 16.153900 ms (FindLiveObjects: 1.380600 ms CreateObjectMapping: 0.699500 ms MarkObjects: 7.241500 ms  DeleteObjects: 6.657100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.62 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.14 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.584 seconds
+Domain Reload Profiling: 2976ms
+	BeginReloadAssembly (408ms)
+		DisableScriptedObjects (12ms)
+		CreateAndSetChildDomain (89ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (125ms)
+	LoadAllAssembliesAndSetupDomain (827ms)
+		LoadAssemblies (438ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1585ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (149ms)
+			ProcessInitializeOnLoadAttributes (245ms)
+			ProcessInitializeOnLoadMethodAttributes (120ms)
+			AfterProcessingInitializeOnLoad (17ms)
+		AwakeInstancesAfterBackupRestoration (26ms)
+	Serialization: 179ms
+		Read: 131ms, 307541 bytes
+		Write: 47ms, 273423 bytes
+Refreshing native plugins compatible for Editor in 3.39 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9861.
+Memory consumption went from 499.8 MB to 474.5 MB.
+Total: 16.158200 ms (FindLiveObjects: 1.715200 ms CreateObjectMapping: 1.072900 ms MarkObjects: 8.096800 ms  DeleteObjects: 5.100900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.35 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.30 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.857 seconds
+Domain Reload Profiling: 3666ms
+	BeginReloadAssembly (458ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (94ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (162ms)
+	LoadAllAssembliesAndSetupDomain (1148ms)
+		LoadAssemblies (568ms)
+		TypeCache.Refresh (19ms)
+		AnalyzeDomain (248ms)
+			BuildScriptInfoCaches (241ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1858ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (209ms)
+			ProcessInitializeOnLoadAttributes (313ms)
+			ProcessInitializeOnLoadMethodAttributes (143ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (35ms)
+	Serialization: 189ms
+		Read: 135ms, 307545 bytes
+		Write: 54ms, 273427 bytes
+Refreshing native plugins compatible for Editor in 3.98 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9863.
+Memory consumption went from 507.9 MB to 482.6 MB.
+Total: 22.975500 ms (FindLiveObjects: 1.593300 ms CreateObjectMapping: 1.412900 ms MarkObjects: 11.602400 ms  DeleteObjects: 8.143200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.56 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.75 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.447 seconds
+Domain Reload Profiling: 2721ms
+	BeginReloadAssembly (377ms)
+		DisableScriptedObjects (12ms)
+		CreateAndSetChildDomain (83ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (123ms)
+	LoadAllAssembliesAndSetupDomain (733ms)
+		LoadAssemblies (417ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1448ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (255ms)
+			ProcessInitializeOnLoadMethodAttributes (117ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+	Serialization: 140ms
+		Read: 96ms, 307549 bytes
+		Write: 44ms, 273431 bytes
+Refreshing native plugins compatible for Editor in 3.15 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9865.
+Memory consumption went from 511.1 MB to 485.8 MB.
+Total: 16.081200 ms (FindLiveObjects: 1.618100 ms CreateObjectMapping: 1.042400 ms MarkObjects: 8.211100 ms  DeleteObjects: 5.011500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.22 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.09 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.271 seconds
+Domain Reload Profiling: 2556ms
+	BeginReloadAssembly (339ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (78ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (807ms)
+		LoadAssemblies (343ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (182ms)
+			BuildScriptInfoCaches (178ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1272ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (229ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+	Serialization: 130ms
+		Read: 91ms, 307553 bytes
+		Write: 39ms, 273435 bytes
+Refreshing native plugins compatible for Editor in 2.89 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9867.
+Memory consumption went from 0.51 GB to 493.4 MB.
+Total: 17.898300 ms (FindLiveObjects: 1.502900 ms CreateObjectMapping: 1.415700 ms MarkObjects: 8.878900 ms  DeleteObjects: 5.905700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.43 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.54 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.317 seconds
+Domain Reload Profiling: 2491ms
+	BeginReloadAssembly (396ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (145ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (642ms)
+		LoadAssemblies (347ms)
+		TypeCache.Refresh (8ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1318ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (143ms)
+			ProcessInitializeOnLoadAttributes (240ms)
+			ProcessInitializeOnLoadMethodAttributes (112ms)
+			AfterProcessingInitializeOnLoad (16ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+	Serialization: 126ms
+		Read: 95ms, 307557 bytes
+		Write: 31ms, 273439 bytes
+Refreshing native plugins compatible for Editor in 2.79 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9869.
+Memory consumption went from 0.51 GB to 496.7 MB.
+Total: 16.926100 ms (FindLiveObjects: 1.547100 ms CreateObjectMapping: 1.152100 ms MarkObjects: 8.346000 ms  DeleteObjects: 5.705700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.15 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.06 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.354 seconds
+Domain Reload Profiling: 2399ms
+	BeginReloadAssembly (330ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (78ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (104ms)
+	LoadAllAssembliesAndSetupDomain (581ms)
+		LoadAssemblies (348ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1355ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (159ms)
+			ProcessInitializeOnLoadAttributes (251ms)
+			ProcessInitializeOnLoadMethodAttributes (115ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
+	Serialization: 136ms
+		Read: 100ms, 307561 bytes
+		Write: 36ms, 273443 bytes
+Refreshing native plugins compatible for Editor in 2.57 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (25.3 MB). Loaded Objects now: 9871.
+Memory consumption went from 0.51 GB to 498.9 MB.
+Total: 15.918500 ms (FindLiveObjects: 1.448200 ms CreateObjectMapping: 1.036200 ms MarkObjects: 7.853700 ms  DeleteObjects: 5.406100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.20 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.67 ms, found 3 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.479 seconds
+Domain Reload Profiling: 2534ms
+	BeginReloadAssembly (313ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (75ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (104ms)
+	LoadAllAssembliesAndSetupDomain (606ms)
+		LoadAssemblies (335ms)
+		TypeCache.Refresh (8ms)
+		AnalyzeDomain (6ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1480ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (162ms)
+			ProcessInitializeOnLoadAttributes (257ms)
+			ProcessInitializeOnLoadMethodAttributes (126ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (26ms)
+	Serialization: 132ms
+		Read: 101ms, 307565 bytes
+		Write: 31ms, 273447 bytes
+Refreshing native plugins compatible for Editor in 2.91 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8671 unused Assets / (24.6 MB). Loaded Objects now: 9873.
+Memory consumption went from 0.52 GB to 507.0 MB.
+Total: 16.633500 ms (FindLiveObjects: 1.579700 ms CreateObjectMapping: 1.145700 ms MarkObjects: 8.897200 ms  DeleteObjects: 4.831200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
