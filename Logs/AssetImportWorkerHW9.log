@@ -592,3 +592,8 @@ Importing 'GUID: 1d935490eb090754d9cb73d7c13a2802 - Path: Assets/Items/Gems/Gold
 Imported 'GUID: 1d935490eb090754d9cb73d7c13a2802' -> (Import Result ID: '16f495fa396ecd2d39d3050ef6071aee') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c30f8905ddb1971a79011f7432a297b5 DependenciesID=bc8d27db2013ad2f13ea19f192049955 StaticDependenciesID=6e87d85f1a702c86793eebbf2c3a02f0 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 5
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

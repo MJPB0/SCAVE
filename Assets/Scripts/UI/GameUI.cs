@@ -48,7 +48,8 @@ public class GameUI : MonoBehaviour
 
     [Space]
     [SerializeField] private GameObject _inventoryList;
-    [SerializeField] private GameObject _inventoryElement;
+    [SerializeField] private GameObject _inventoryListHeader;
+    [SerializeField] private GameObject _inventoryElementPrefab;
 
     [Header("UnityEngine.Debug")]
     [SerializeField] private bool _isDebugVisible;
@@ -145,12 +146,16 @@ public class GameUI : MonoBehaviour
 
             if (!inventoryElement)
             {
-                GameObject inventoryElementGameObject = Instantiate(_inventoryElement, _inventoryList.transform);
+                GameObject inventoryElementGameObject = Instantiate(_inventoryElementPrefab, _inventoryList.transform);
                 inventoryElement = inventoryElementGameObject.GetComponent<InventoryElement>();
+
+                inventoryElements.Append(inventoryElement);
             }
 
             if (inventoryElement.ShouldUpdate(totalWeight))
                 inventoryElement.SetValues(inventoryItem, totalWeight);
+
+            SortInventoryElementsById(inventoryElements.Select(element => element.gameObject).ToArray());
         }
     }
 
@@ -159,6 +164,23 @@ public class GameUI : MonoBehaviour
         _inventoryWeightCapacitySlider.maxValue = _player.CarryingCapacity;
         _inventoryWeightCapacitySlider.value = _player.TotalItemWeight;
         _inventoryWeightCapacityText.text = $"{_player.TotalItemWeight} / {_player.CarryingCapacity} KG";
+    }
+
+    public void SortInventoryElementsById(GameObject[] inventoryElements)
+    {
+        int[] ids = new int[inventoryElements.Length];
+
+        for (int i = 0; i < inventoryElements.Length; i++)
+            ids[i] = inventoryElements[i].GetComponent<InventoryElement>().Id;
+
+        // Sorts the IDs and reorders the inventoryElements to match
+        Array.Sort(ids, inventoryElements);
+
+        // Apply the order in the Hierarchy
+        for (int i = 0; i < inventoryElements.Length; i++)
+            inventoryElements[i].transform.SetSiblingIndex(i);
+
+        _inventoryListHeader.transform.SetAsFirstSibling();
     }
 
     private void UpdatePlayerDebug()
