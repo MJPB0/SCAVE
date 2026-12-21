@@ -19,8 +19,8 @@ MonoBehaviour:
     width: 2238
     height: 1388
   m_ShowMode: 4
-  m_Title: Game
-  m_RootView: {fileID: 7}
+  m_Title: Project
+  m_RootView: {fileID: 10}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
   m_Maximized: 0
@@ -33,305 +33,24 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 1
-  m_Script: {fileID: 12011, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: MainToolbarWindow
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 2238
-    height: 36
-  m_MinSize: {x: 50, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_ActualView: {fileID: 18}
---- !u!114 &3
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 1368
-    width: 2238
-    height: 20
-  m_MinSize: {x: 0, y: 0}
-  m_MaxSize: {x: 0, y: 0}
---- !u!114 &4
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 5}
-  - {fileID: 10}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1710
-    height: 1332
-  m_MinSize: {x: 200, y: 168}
-  m_MaxSize: {x: 16192, y: 24288}
-  vertical: 1
-  controlID: 127
-  draggingID: 0
---- !u!114 &5
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 6}
-  - {fileID: 8}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1710
-    height: 807
-  m_MinSize: {x: 200, y: 56}
-  m_MaxSize: {x: 16192, y: 8096}
-  vertical: 0
-  controlID: 25
-  draggingID: 0
---- !u!114 &6
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: HierarchyWindow
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 368
-    height: 807
-  m_MinSize: {x: 51, y: 105}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 25}
-  m_Panes:
-  - {fileID: 25}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &7
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 2}
-  - {fileID: 15}
-  - {fileID: 3}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 2238
-    height: 1388
-  m_MinSize: {x: 875, y: 300}
-  m_MaxSize: {x: 10000, y: 10000}
-  m_UseTopView: 1
-  m_TopViewHeight: 36
-  m_UseBottomView: 1
-  m_BottomViewHeight: 20
---- !u!114 &8
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: SceneView
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 368
-    y: 0
-    width: 1342
-    height: 807
-  m_MinSize: {x: 202, y: 226}
-  m_MaxSize: {x: 4002, y: 4026}
-  m_ActualView: {fileID: 20}
-  m_Panes:
-  - {fileID: 20}
-  - {fileID: 16}
-  m_Selected: 0
-  m_LastSelected: 1
---- !u!114 &9
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: InspectorWindow
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 1710
-    y: 0
-    width: 528
-    height: 1332
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 21}
-  m_Panes:
-  - {fileID: 21}
-  - {fileID: 19}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &10
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
   m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
   - {fileID: 13}
-  - {fileID: 14}
+  - {fileID: 8}
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 807
-    width: 1710
-    height: 525
-  m_MinSize: {x: 200, y: 112}
-  m_MaxSize: {x: 16192, y: 16192}
+    y: 36
+    width: 2238
+    height: 1332
+  m_MinSize: {x: 300, y: 168}
+  m_MaxSize: {x: 24288, y: 24288}
   vertical: 0
-  controlID: 128
+  controlID: 153
   draggingID: 0
---- !u!114 &11
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ProjectBrowser
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 900
-    height: 289
-  m_MinSize: {x: 231, y: 276}
-  m_MaxSize: {x: 10001, y: 10026}
-  m_ActualView: {fileID: 23}
-  m_Panes:
-  - {fileID: 23}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &12
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ConsoleWindow
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 289
-    width: 900
-    height: 236
-  m_MinSize: {x: 101, y: 126}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 24}
-  m_Panes:
-  - {fileID: 24}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &13
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 11}
-  - {fileID: 12}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 900
-    height: 525
-  m_MinSize: {x: 100, y: 112}
-  m_MaxSize: {x: 8096, y: 16192}
-  vertical: 1
-  controlID: 98
-  draggingID: 0
---- !u!114 &14
+--- !u!114 &3
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -352,13 +71,225 @@ MonoBehaviour:
     height: 525
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
+  m_ActualView: {fileID: 24}
+  m_Panes:
+  - {fileID: 24}
+  - {fileID: 19}
+  m_Selected: 0
+  m_LastSelected: 1
+--- !u!114 &4
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children:
+  - {fileID: 6}
+  - {fileID: 5}
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 900
+    height: 525
+  m_MinSize: {x: 100, y: 112}
+  m_MaxSize: {x: 8096, y: 16192}
+  vertical: 1
+  controlID: 38
+  draggingID: 0
+--- !u!114 &5
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: ConsoleWindow
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 338
+    width: 900
+    height: 187
+  m_MinSize: {x: 101, y: 126}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
+  m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &6
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: ProjectBrowser
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 900
+    height: 338
+  m_MinSize: {x: 231, y: 276}
+  m_MaxSize: {x: 10001, y: 10026}
+  m_ActualView: {fileID: 18}
+  m_Panes:
+  - {fileID: 18}
+  m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &7
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children:
+  - {fileID: 4}
+  - {fileID: 3}
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 807
+    width: 1710
+    height: 525
+  m_MinSize: {x: 200, y: 112}
+  m_MaxSize: {x: 16192, y: 16192}
+  vertical: 0
+  controlID: 37
+  draggingID: 0
+--- !u!114 &8
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: InspectorWindow
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 1710
+    y: 0
+    width: 528
+    height: 1332
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
+  m_ActualView: {fileID: 20}
+  m_Panes:
+  - {fileID: 20}
   - {fileID: 22}
   m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &9
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: SceneView
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 368
+    y: 0
+    width: 1342
+    height: 807
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
+  m_ActualView: {fileID: 21}
+  m_Panes:
+  - {fileID: 21}
+  - {fileID: 25}
+  m_Selected: 0
   m_LastSelected: 1
---- !u!114 &15
+--- !u!114 &10
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children:
+  - {fileID: 15}
+  - {fileID: 2}
+  - {fileID: 14}
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 2238
+    height: 1388
+  m_MinSize: {x: 875, y: 300}
+  m_MaxSize: {x: 10000, y: 10000}
+  m_UseTopView: 1
+  m_TopViewHeight: 36
+  m_UseBottomView: 1
+  m_BottomViewHeight: 20
+--- !u!114 &11
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: HierarchyWindow
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 368
+    height: 807
+  m_MinSize: {x: 51, y: 105}
+  m_MaxSize: {x: 4001, y: 4026}
+  m_ActualView: {fileID: 16}
+  m_Panes:
+  - {fileID: 16}
+  m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -371,19 +302,88 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-  - {fileID: 4}
+  - {fileID: 11}
   - {fileID: 9}
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 36
-    width: 2238
-    height: 1332
-  m_MinSize: {x: 300, y: 168}
-  m_MaxSize: {x: 24288, y: 24288}
+    y: 0
+    width: 1710
+    height: 807
+  m_MinSize: {x: 200, y: 56}
+  m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 126
+  controlID: 26
   draggingID: 0
+--- !u!114 &13
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children:
+  - {fileID: 12}
+  - {fileID: 7}
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1710
+    height: 1332
+  m_MinSize: {x: 200, y: 168}
+  m_MaxSize: {x: 16192, y: 24288}
+  vertical: 1
+  controlID: 36
+  draggingID: 0
+--- !u!114 &14
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 1368
+    width: 2238
+    height: 20
+  m_MinSize: {x: 0, y: 0}
+  m_MaxSize: {x: 0, y: 0}
+--- !u!114 &15
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12011, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: MainToolbarWindow
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 2238
+    height: 36
+  m_MinSize: {x: 50, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
+  m_ActualView: {fileID: 23}
 --- !u!114 &16
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -393,21 +393,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 12914, guid: 0000000000000000e000000000000000, type: 0}
+  m_Script: {fileID: 14002, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
-  m_EditorClassIdentifier: UnityEditor.Graphs.dll::UnityEditor.Graphs.AnimatorControllerTool
-  m_MinSize: {x: 50, y: 50}
+  m_EditorClassIdentifier: UnityEditor.HierarchyModule.dll::Unity.Hierarchy.Editor.HierarchyWindow
+  m_MinSize: {x: 50, y: 79}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-    m_Text: Animator
-    m_Image: {fileID: -1673928668082335149, guid: 0000000000000000d000000000000000, type: 0}
+    m_Text: Hierarchy
+    m_Image: {fileID: -5946966265193468822, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
-    m_TextWithWhitespace: "Animator\u200B"
+    m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1808
-    y: 87
-    width: 1340
+    x: 0
+    y: 24
+    width: 367
     height: 781
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -424,42 +424,46 @@ MonoBehaviour:
     m_PresetDirty: 0
     m_DynamicPanelBehavior: 0
     m_DynamicPanelBehaviorModified: 0
-  m_ViewTransforms:
-    m_KeySerializationHelper:
-    - {fileID: -6343038650346744647, guid: 805f2c364caa902418e82b83b37c577c, type: 2}
-    m_ValueSerializationHelper:
-    - e00: 1
-      e01: 0
-      e02: 0
-      e03: 249
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 480
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_PreviewAnimator: {fileID: 0}
-  m_AnimatorController: {fileID: 9100000, guid: 805f2c364caa902418e82b83b37c577c, type: 2}
-  m_BreadCrumbs:
-  - m_Target: {fileID: -6343038650346744647, guid: 805f2c364caa902418e82b83b37c577c, type: 2}
-    m_ScrollPosition: {x: 0, y: 0}
-  stateMachineGraph: {fileID: 0}
-  stateMachineGraphGUI: {fileID: 0}
-  blendTreeGraph: {fileID: 0}
-  blendTreeGraphGUI: {fileID: 0}
-  m_AutoLiveLink: 1
-  m_MiniTool: 0
-  m_LockTracker:
-    m_IsLocked: 0
-  m_CurrentEditor: 1
-  m_LayerEditor:
-    m_SelectedLayerIndex: 0
+  m_ViewState:
+    ValidContent: 14
+    ViewModelState: 7adaee72040000001c000000ac20000002000000ae000000ffffffff2212f54802000000180000000100000076fa4866010000002c000000ad000000121656965fdf40419b470244d5be7cbcfe060000000300000100000002000000d28d9861000000000000000000000000121656965fdf40419b470244d5be7cbc2f7e00000001000000000000020000008d178456000000000000000000000000121656965fdf40419b470244d5be7cbc627e000000010000000000000200000011cc6e24000000000000000000000000121656965fdf40419b470244d5be7cbc297f00000001000000000000020000000a924744000000000000000000000000121656965fdf40419b470244d5be7cbcb77e0000000100000100000002000000939e9d76000000000000000000000000121656965fdf40419b470244d5be7cbce07d000000010000010000000200000047ee1b50000000000000000000000000121656965fdf40419b470244d5be7cbc7d7e00000001000001000000020000003e5a1e79000000000000000000000000121656965fdf40419b470244d5be7cbcd87d0000000100000000000002000000a8bdab03000000000000000000000000121656965fdf40419b470244d5be7cbcb37f00000001000000000000020000009b2a862d000000000000000000000000121656965fdf40419b470244d5be7cbcff7e0000000100000000000002000000a3f1a40b000000000000000000000000121656965fdf40419b470244d5be7cbc8e7f0000000100000000000002000000dd6f523a000000000000000000000000121656965fdf40419b470244d5be7cbcd57e00000001000001000000020000004bf0cd15000000000000000000000000121656965fdf40419b470244d5be7cbc687f000000010000000000000200000082110f56000000000000000000000000121656965fdf40419b470244d5be7cbc647e00000001000000000000020000009d790f6c000000000000000000000000121656965fdf40419b470244d5be7cbc087e0000000100000000000002000000e77c0516000000000000000000000000121656965fdf40419b470244d5be7cbc637f000000010000000000000200000093f1b879000000000000000000000000121656965fdf40419b470244d5be7cbcd47d000000010000000000000200000035756273000000000000000000000000121656965fdf40419b470244d5be7cbcf27d00000001000000000000020000002532a71c000000000000000000000000121656965fdf40419b470244d5be7cbc3f7f00000001000000000000020000004e11846d000000000000000000000000121656965fdf40419b470244d5be7cbc007e00000001000000000000020000004fa55e5d000000000000000000000000121656965fdf40419b470244d5be7cbc3b7e00000001000001000000020000008f8bf65b000000000000000000000000121656965fdf40419b470244d5be7cbc467e0000000100000000000002000000dac17628000000000000000000000000121656965fdf40419b470244d5be7cbc117f00000001000000000000020000003ee69e3f000000000000000000000000121656965fdf40419b470244d5be7cbcc67e0000000100000000000002000000141a1f4d000000000000000000000000121656965fdf40419b470244d5be7cbc897e000000010000000000000200000098868610000000000000000000000000121656965fdf40419b470244d5be7cbc737f0000000100000000000002000000ef408466000000000000000000000000121656965fdf40419b470244d5be7cbc1f7e00000001000000000000020000007393c019000000000000000000000000121656965fdf40419b470244d5be7cbc497f0000000100000000000002000000843fee76000000000000000000000000121656965fdf40419b470244d5be7cbcdd7d000000010000000000000200000094c6f11c000000000000000000000000121656965fdf40419b470244d5be7cbc3a7f00000001000000000000020000004c66b958000000000000000000000000121656965fdf40419b470244d5be7cbc5a7e00000001000000000000020000002075f652000000000000000000000000121656965fdf40419b470244d5be7cbc727e00000001000000000000020000003da27b37000000000000000000000000121656965fdf40419b470244d5be7cbcdd7e00000001000000000000020000004b548065000000000000000000000000121656965fdf40419b470244d5be7cbc277e00000001000000000000020000005f45db3e000000000000000000000000121656965fdf40419b470244d5be7cbcca7e0000000100000000000002000000ab29cc58000000000000000000000000121656965fdf40419b470244d5be7cbc567e0000000100000000000002000000c7a59068000000000000000000000000121656965fdf40419b470244d5be7cbc157e00000001000000000000020000008a9bb821000000000000000000000000121656965fdf40419b470244d5be7cbc307f0000000100000000000002000000f2ac4a53000000000000000000000000121656965fdf40419b470244d5be7cbc6d7e00000001000000000000020000003f559504000000000000000000000000121656965fdf40419b470244d5be7cbca47f00000001000000000000020000008bdde70d000000000000000000000000121656965fdf40419b470244d5be7cbc857f0000000100000000000002000000140f4e69000000000000000000000000121656965fdf40419b470244d5be7cbc107e0000000100000000000002000000dcc2cf1e000000000000000000000000121656965fdf40419b470244d5be7cbc377f000000010000000000000200000033189f39000000000000000000000000121656965fdf40419b470244d5be7cbcd97e000000010000000000000200000088bd9144000000000000000000000000121656965fdf40419b470244d5be7cbcb17e00000001000000000000020000009797b44b000000000000000000000000121656965fdf40419b470244d5be7cbc917e00000001000000000000020000003753e716000000000000000000000000121656965fdf40419b470244d5be7cbc5c7f000000010000000000000200000087f60d36000000000000000000000000121656965fdf40419b470244d5be7cbce77e000000010000000000000200000040352350000000000000000000000000121656965fdf40419b470244d5be7cbc7a7e000000010000000000000200000094d2cf27000000000000000000000000121656965fdf40419b470244d5be7cbc157f0000000100000000000002000000a135d32e000000000000000000000000121656965fdf40419b470244d5be7cbcfb7e00000001000000000000020000006e2f9e32000000000000000000000000121656965fdf40419b470244d5be7cbcec7e000000010000000000000200000015753457000000000000000000000000121656965fdf40419b470244d5be7cbc5e7e00000001000000000000020000006e56fe0f000000000000000000000000121656965fdf40419b470244d5be7cbc777f00000001000000000000020000004b64c616000000000000000000000000121656965fdf40419b470244d5be7cbc5f7f0000000100000000000002000000ae247a02000000000000000000000000121656965fdf40419b470244d5be7cbcbb7f0000000100000000000002000000be6ac87e000000000000000000000000121656965fdf40419b470244d5be7cbcc77d0000000100000000000002000000e21b7c02000000000000000000000000121656965fdf40419b470244d5be7cbcb77f000000010000000000000200000064bd5762000000000000000000000000121656965fdf40419b470244d5be7cbc2b7e00000001000000000000020000008a682419000000000000000000000000121656965fdf40419b470244d5be7cbc4d7f000000010000000000000200000067984b5c000000000000000000000000121656965fdf40419b470244d5be7cbc417e000000010000000000000200000076137809000000000000000000000000121656965fdf40419b470244d5be7cbc927f0000000100000000000002000000d0f6a06f000000000000000000000000121656965fdf40419b470244d5be7cbcf67d00000001000000000000020000004646152c000000000000000000000000121656965fdf40419b470244d5be7cbc047f0000000100000000000002000000a4d60f45000000000000000000000000121656965fdf40419b470244d5be7cbcad7e000000010000000000000200000012f5c16c000000000000000000000000121656965fdf40419b470244d5be7cbc047e000000010000000000000200000042c6a726000000000000000000000000121656965fdf40419b470244d5be7cbc257f00000001000001000000020000003f62eb43000000000000000000000000121656965fdf40419b470244d5be7cbcbc7e0000000100000000000002000000487ff37f000000000000000000000000121656965fdf40419b470244d5be7cbcc27d00000001000000000000020000004f8ddd74000000000000000000000000121656965fdf40419b470244d5be7cbce57d0000000100000000000002000000af5ed136000000000000000000000000121656965fdf40419b470244d5be7cbce27e0000000100000000000002000000875c5d6e000000000000000000000000121656965fdf40419b470244d5be7cbcfb7d000000010000000000000200000091f9250c000000000000000000000000121656965fdf40419b470244d5be7cbc8a7f0000000100000000000002000000c890763d000000000000000000000000121656965fdf40419b470244d5be7cbcd17e00000001000000000000020000008694c854000000000000000000000000121656965fdf40419b470244d5be7cbc697e0000000100000000000002000000cc222341000000000000000000000000121656965fdf40419b470244d5be7cbcc17e00000001000000000000020000007b43f550000000000000000000000000121656965fdf40419b470244d5be7cbc777e000000010000000000000200000052788c59000000000000000000000000121656965fdf40419b470244d5be7cbc507e0000000100000000000002000000953dc54c000000000000000000000000121656965fdf40419b470244d5be7cbc8e7e000000010000000000000200000022b2402a000000000000000000000000121656965fdf40419b470244d5be7cbc0e7f00000001000000000000020000004a445a5c000000000000000000000000121656965fdf40419b470244d5be7cbc3e7e00000001000001000000020000005759c803000000000000000000000000121656965fdf40419b470244d5be7cbcb17f0000000100000000000002000000e431f166000000000000000000000000121656965fdf40419b470244d5be7cbc197e000000010000000000000200000013fe9527000000000000000000000000121656965fdf40419b470244d5be7cbc197f0000000100000000000002000000a8951266000000000000000000000000121656965fdf40419b470244d5be7cbc227e00000001000001000000020000000f90724b000000000000000000000000121656965fdf40419b470244d5be7cbc9b7e0000000100000000000002000000a7d1101b000000000000000000000000121656965fdf40419b470244d5be7cbc457f0000000100000000000002000000d44c051f000000000000000000000000121656965fdf40419b470244d5be7cbc347f0000000100000000000002000000286f6a60000000000000000000000000121656965fdf40419b470244d5be7cbc317e00000001000001000000020000005590fd11000000000000000000000000121656965fdf40419b470244d5be7cbc6e7f00000001000000000000020000006bacdb13000000000000000000000000121656965fdf40419b470244d5be7cbc6a7f00000001000000000000020000005b5e0d5b000000000000000000000000121656965fdf40419b470244d5be7cbc4b7e00000001000000000000020000006a25bd0f000000000000000000000000121656965fdf40419b470244d5be7cbc7c7f000000010000010000000200000065aa0f2c000000000000000000000000121656965fdf40419b470244d5be7cbc097f0000000100000000000002000000d00f003cbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc417a00000001000001000000020000004595e34dbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc3d7a0000000100000100000002000000f24e5767bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc3b7a0000000100000000000002000000c5af3c39bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc377a00000001000000000000020000007872d021bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc337a0000000100000000000002000000ec9e5929bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc317a0000000100000000000002000000b580d03bbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc2d7a000000010000010000000200000008a96875bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc2a7a00000001000000000000020000004985fc0fbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc267a0000000100000100000002000000097df03dbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc237a000000010000000000000200000063572559bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc1f7a00000001000000000000020000000fc89e18bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc1b7a0000000100000000000002000000af193a33000000000000000000000000121656965fdf40419b470244d5be7cbce97e0000000100000100000002000000a955163e000000000000000000000000121656965fdf40419b470244d5be7cbccc7e0000000100000100000002000000e0464504000000000000000000000000121656965fdf40419b470244d5be7cbcab7f00000001000000000000020000006f595c18000000000000000000000000121656965fdf40419b470244d5be7cbc547f0000000100000000000002000000f71fdd7d000000000000000000000000121656965fdf40419b470244d5be7cbcce7d0000000100000000000002000000784efe31000000000000000000000000121656965fdf40419b470244d5be7cbcf57e0000000100000000000002000000ebe18727000000000000000000000000121656965fdf40419b470244d5be7cbc207f0000000100000000000002000000bb3a7308000000000000000000000000121656965fdf40419b470244d5be7cbc997f000000010000000000000200000008dd0a74000000000000000000000000121656965fdf40419b470244d5be7cbcec7d0000000100000000000002000000b634bd4f000000000000000000000000121656965fdf40419b470244d5be7cbc847e0000000100000000000002000000b3b5b80f000000000000000000000000121656965fdf40419b470244d5be7cbc817f0000000100000000000002000000a45a5b49000000000000000000000000121656965fdf40419b470244d5be7cbca27e0000000100000000000002000000ce75b34b000000000000000000000000121656965fdf40419b470244d5be7cbc967e000000010000000000000200000078cd642d000000000000000000000000121656965fdf40419b470244d5be7cbc017f00000001000001000000020000006b219a06000000000000000000000000121656965fdf40419b470244d5be7cbc9b7f00000001000001000000020000006c37a05d9a04b666dcfad9a52122fb37121656965fdf40419b470244d5be7cbcae7d0000000100000000000002000000eecfcd1b000000000000000000000000121656965fdf40419b470244d5be7cbc417f0000000100000100000002000000139226afc6ba787784c3f4e9c6ba7877121656965fdf40419b470244d5be7cbccd790000000100000000000002000000245c4df2c6ba787784c3f4e9c6ba7877121656965fdf40419b470244d5be7cbcc9790000000100000000000002000000407f5a0c9a28074a6936c7359a28074a121656965fdf40419b470244d5be7cbc6b7a0000000100000000000002000000fb93454a9a28074a6936c7359a28074a121656965fdf40419b470244d5be7cbc677a0000000100000000000002000000a3c08b106df6530b44af15766df6530b121656965fdf40419b470244d5be7cbc087a000000010000000000000200000031dcbc476df6530b44af15766df6530b121656965fdf40419b470244d5be7cbc047a000000010000000000000200000042e20204000000000000000000000000121656965fdf40419b470244d5be7cbcad7f000000010000010000000200000042222af776f1390e0681e9c176f1390e121656965fdf40419b470244d5be7cbc007a00000001000000000000020000005856799f76f1390e0681e9c176f1390e121656965fdf40419b470244d5be7cbcfc79000000010000000000000200000096547b7f687a7460723e3643687a7460121656965fdf40419b470244d5be7cbc507a0000000100000000000002000000a1c6627d687a7460723e3643687a7460121656965fdf40419b470244d5be7cbc4c7a00000001000000000000020000006611883eee67e330ea35972fee67e330121656965fdf40419b470244d5be7cbcdd7900000001000000000000020000004c908558ee67e330ea35972fee67e330121656965fdf40419b470244d5be7cbcd979000000010000000000000200000085a1dd04000000000000000000000000121656965fdf40419b470244d5be7cbca17f000000010000010000000200000060f710d5d3b952689c74b2b3d3b95268121656965fdf40419b470244d5be7cbc737a000000010000000000000200000078ac5d9fd3b952689c74b2b3d3b95268121656965fdf40419b470244d5be7cbc6f7a0000000100000000000002000000f37d2b69c2902a7f3250745bc2902a7f121656965fdf40419b470244d5be7cbced790000000100000000000002000000692a141bc2902a7f3250745bc2902a7f121656965fdf40419b470244d5be7cbce97900000001000000000000020000006db681a6edb7462ba19fc8a5edb7462b121656965fdf40419b470244d5be7cbce579000000010000000000000200000012dacba1edb7462ba19fc8a5edb7462b121656965fdf40419b470244d5be7cbce179000000010000000000000200000093eedd5e000000000000000000000000121656965fdf40419b470244d5be7cbc357e00000001000001000000020000000edb4ce922cd84317927439322cd8431121656965fdf40419b470244d5be7cbc187a0000000100000000000002000000af23b8a722cd84317927439322cd8431121656965fdf40419b470244d5be7cbc147a0000000100000000000002000000de9297c1661c583f0e1b9c98661c583f121656965fdf40419b470244d5be7cbc857a0000000100000000000002000000ecfe8586661c583f0e1b9c98661c583f121656965fdf40419b470244d5be7cbc817a0000000100000000000002000000f279954145fd2d25086d086745fd2d25121656965fdf40419b470244d5be7cbc107a0000000100000000000002000000a486480d45fd2d25086d086745fd2d25121656965fdf40419b470244d5be7cbc0c7a000000010000000000000200000029ae3d4a000000000000000000000000121656965fdf40419b470244d5be7cbc9d7e0000000100000100000002000000f279954145fd2d25398c4f3000000000121656965fdf40419b470244d5be7cbc7d7a0000000100000000000002000000a486480d45fd2d25398c4f3000000000121656965fdf40419b470244d5be7cbc797a0000000100000000000002000000de9297c1661c583fbf51aa2200000000121656965fdf40419b470244d5be7cbcd5790000000100000000000002000000ecfe8586661c583fbf51aa2200000000121656965fdf40419b470244d5be7cbcd17900000001000000000000020000000edb4ce922cd8431cfeb2f5f00000000121656965fdf40419b470244d5be7cbc587a0000000100000000000002000000af23b8a722cd8431cfeb2f5f00000000121656965fdf40419b470244d5be7cbc547a0000000100000000000002000000f531b240000000000000000000000000121656965fdf40419b470244d5be7cbcc37e0000000100000100000002000000223998349d59ac291d8959739d59ac29121656965fdf40419b470244d5be7cbc647f00000001000000000000020000002ff5da1e9d59ac291d8959739d59ac29121656965fdf40419b470244d5be7cbc457a0000000100000000000002000000c4b8296a000000000000000000000000121656965fdf40419b470244d5be7cbc0c7e0000000100000000000002000000373b0b05000000000000000000000000121656965fdf40419b470244d5be7cbc9f7f000000010000000000000200000051d5c148000000000000000000000000121656965fdf40419b470244d5be7cbca67e0000000100000000000002000000e74cfb17000000000000000000000000121656965fdf40419b470244d5be7cbc587f000000010000000000000200000034fb247350ec9251203647aff73f5071121656965fdf40419b470244d5be7cbcc57900000001000000000000020000003a5d70ba3a302b60203647aff73f5071121656965fdf40419b470244d5be7cbcbe7900000001000000000000020000009ecaac69e1cd0470a92c1df037832f04121656965fdf40419b470244d5be7cbcf8790000000100000000000002000000906cf8a08b11bd41a92c1df037832f04121656965fdf40419b470244d5be7cbcf179000000010000000000000200000056014935ecf5df5ca26239c9c713836b121656965fdf40419b470244d5be7cbc637a000000010000000000000200000058a71dfc8629666da26239c9c713836b121656965fdf40419b470244d5be7cbc5c7a0000000100000000000002000000a53c576d8905e1010e4e855a00000000121656965fdf40419b470244d5be7cbc3e9500000005000000000000020000004a7c7b4a4293b85f0e4e855a00000000121656965fdf40419b470244d5be7cbc32950000000100000000000002000000a53c576d8905e1015e6a6f3500000000121656965fdf40419b470244d5be7cbc2c95000000030000000000000200000077e217740e81e8675e6a6f3500000000121656965fdf40419b470244d5be7cbc249500000001000000000000y
+    SearchText: 
+    Columns:
+    - ColumnId: Visibility
+      Visible: 1
+      Width: 20
+      Index: 0
+    - ColumnId: Picking
+      Visible: 1
+      Width: 20
+      Index: 1
+    - ColumnId: HierarchyViewColumn Name
+      Visible: 1
+      Width: 309
+      Index: 2
+    - ColumnId: GameObject/Active
+      Visible: 0
+      Width: 50
+      Index: 3
+    - ColumnId: HierarchyViewColumn Navigate
+      Visible: 1
+      Width: 18
+      Index: 3
+    - ColumnId: GameObject/Static
+      Visible: 0
+      Width: 75
+      Index: 5
+    - ColumnId: GameObject/Tag
+      Visible: 0
+      Width: 100
+      Index: 6
+    - ColumnId: GameObject/Layer
+      Visible: 0
+      Width: 150
+      Index: 7
+    ScrollPositionX: -1
+    ScrollPositionY: -1
+  m_WindowGUID: 755a564f1727aa446b9bd94ae0012c8c
 --- !u!114 &17
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -469,20 +473,253 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 1
-  m_Script: {fileID: 12015, guid: 0000000000000000e000000000000000, type: 0}
+  m_Script: {fileID: 12003, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_MinSize: {x: 200, y: 200}
+  m_MinSize: {x: 100, y: 100}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-    m_Text: Game
-    m_Image: {fileID: -6423792434712278376, guid: 0000000000000000d000000000000000, type: 0}
+    m_Text: Console
+    m_Image: {fileID: -4327648978806127646, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
-    m_TextWithWhitespace: "Game\u200B"
+    m_TextWithWhitespace: "Console\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 901
+    x: 0
+    y: 362
+    width: 899
+    height: 161
+  m_SerializedDataModeController:
+    m_DataMode: 0
+    m_PreferredDataMode: 0
+    m_SupportedDataModes: 
+    isAutomatic: 1
+  m_ViewDataDictionary: {fileID: 0}
+  m_OverlayCanvas:
+    m_LastAppliedPresetName: Default
+    m_SaveData: []
+    m_ContainerData: []
+    m_DynamicPanelContainerData: []
+    m_OverlaysVisible: 1
+    m_PresetDirty: 0
+    m_DynamicPanelBehavior: 0
+    m_DynamicPanelBehaviorModified: 0
+--- !u!114 &18
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12014, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_MinSize: {x: 230, y: 250}
+  m_MaxSize: {x: 10000, y: 10000}
+  m_TitleContent:
+    m_Text: Project
+    m_Image: {fileID: -5467254957812901981, guid: 0000000000000000d000000000000000, type: 0}
+    m_Tooltip: 
+    m_TextWithWhitespace: "Project\u200B"
+  m_Pos:
+    serializedVersion: 2
+    x: 0
     y: 24
+    width: 899
+    height: 312
+  m_SerializedDataModeController:
+    m_DataMode: 0
+    m_PreferredDataMode: 0
+    m_SupportedDataModes: 
+    isAutomatic: 1
+  m_ViewDataDictionary: {fileID: 0}
+  m_OverlayCanvas:
+    m_LastAppliedPresetName: Default
+    m_SaveData: []
+    m_ContainerData: []
+    m_DynamicPanelContainerData: []
+    m_OverlaysVisible: 1
+    m_PresetDirty: 0
+    m_DynamicPanelBehavior: 0
+    m_DynamicPanelBehaviorModified: 0
+  m_SearchFilter:
+    m_NameFilter: Actions
+    m_ClassNames: []
+    m_AssetLabels: []
+    m_AssetBundleNames: []
+    m_ReferencingEntityIds: []
+    m_SceneHandles: []
+    m_ShowAllHits: 0
+    m_SkipHidden: 0
+    m_SearchArea: 1
+    m_Folders:
+    - Assets/Prefabs/Player
+    m_Globs: []
+    m_ProductIds: 
+    m_AnyWithAssetOrigin: 0
+    m_OriginalText: Actions
+    m_ImportLogFlags: 0
+    m_FilterByTypeIntersection: 0
+    m_ExcludeSceneAssets: 0
+  m_ViewMode: 1
+  m_StartGridSize: 62
+  m_LastFolders:
+  - Assets/Prefabs/Player
+  m_LastFoldersGridSize: 62
+  m_LastProjectPath: E:\Projekty\Unity\SCAVE
+  m_LockTracker:
+    m_IsLocked: 0
+  m_LastLocalAssetsSearchArea: 1
+  m_FolderTreeState:
+    scrollPos: {x: 0, y: 348}
+    m_SelectedIDs:
+    - m_rawData: 1099511661480
+    m_LastClickedID:
+      m_rawData: 1099511661480
+    m_ExpandedIDs:
+    - m_rawData: 0
+    - m_rawData: 1099511658644
+    - m_rawData: 1099511658645
+    - m_rawData: 1099511658646
+    - m_rawData: 1099511658647
+    - m_rawData: 1099511658648
+    - m_rawData: 1099511658649
+    - m_rawData: 1099511658650
+    - m_rawData: 1099511658651
+    - m_rawData: 1099511658652
+    - m_rawData: 1099511658653
+    - m_rawData: 1099511658654
+    m_RenameOverlay:
+      m_UserAcceptedRename: 0
+      m_Name: 
+      m_OriginalName: 
+      m_EditFieldRect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      m_UserData:
+        m_rawData: 0
+      m_IsWaitingForDelay: 0
+      m_IsRenaming: 0
+      m_OriginalEventType: 11
+      m_IsRenamingFilename: 1
+      m_TrimLeadingAndTrailingWhitespace: 0
+      m_ClientGUIView: {fileID: 6}
+    m_SearchString: 
+    m_CreateAssetUtility:
+      m_EndAction: {fileID: 0}
+      m_EntityId:
+        m_rawData: 0
+      m_Path: 
+      m_Icon: {fileID: 0}
+      m_ResourceFile: 
+  m_AssetTreeState:
+    scrollPos: {x: 0, y: 0}
+    m_SelectedIDs: []
+    m_LastClickedID:
+      m_rawData: 0
+    m_ExpandedIDs:
+    - m_rawData: 0
+    - m_rawData: 1099511658644
+    - m_rawData: 1099511658645
+    - m_rawData: 1099511658646
+    - m_rawData: 1099511658647
+    - m_rawData: 1099511658648
+    - m_rawData: 1099511658649
+    - m_rawData: 1099511658650
+    - m_rawData: 1099511658651
+    - m_rawData: 1099511658652
+    - m_rawData: 1099511658653
+    - m_rawData: 1099511658654
+    m_RenameOverlay:
+      m_UserAcceptedRename: 0
+      m_Name: 
+      m_OriginalName: 
+      m_EditFieldRect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      m_UserData:
+        m_rawData: 0
+      m_IsWaitingForDelay: 0
+      m_IsRenaming: 0
+      m_OriginalEventType: 11
+      m_IsRenamingFilename: 1
+      m_TrimLeadingAndTrailingWhitespace: 0
+      m_ClientGUIView: {fileID: 0}
+    m_SearchString: 
+    m_CreateAssetUtility:
+      m_EndAction: {fileID: 0}
+      m_EntityId:
+        m_rawData: 0
+      m_Path: 
+      m_Icon: {fileID: 0}
+      m_ResourceFile: 
+  m_ListAreaState:
+    m_SelectedInstanceIDs: []
+    m_LastClickedEntityId:
+      m_rawData: 0
+    m_HadKeyboardFocusLastEvent: 1
+    m_ExpandedInstanceIDs: []
+    m_RenameOverlay:
+      m_UserAcceptedRename: 0
+      m_Name: 
+      m_OriginalName: 
+      m_EditFieldRect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      m_UserData:
+        m_rawData: 0
+      m_IsWaitingForDelay: 0
+      m_IsRenaming: 0
+      m_OriginalEventType: 11
+      m_IsRenamingFilename: 1
+      m_TrimLeadingAndTrailingWhitespace: 0
+      m_ClientGUIView: {fileID: 6}
+    m_CreateAssetUtility:
+      m_EndAction: {fileID: 0}
+      m_EntityId:
+        m_rawData: 0
+      m_Path: 
+      m_Icon: {fileID: 0}
+      m_ResourceFile: 
+    m_NewAssetIndexInList: -1
+    m_ScrollPosition: {x: 0, y: 0}
+    m_GridSize: 62
+  m_SkipHiddenPackages: 0
+  m_DirectoriesAreaWidth: 207
+--- !u!114 &19
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12071, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_MinSize: {x: 100, y: 100}
+  m_MaxSize: {x: 4000, y: 4000}
+  m_TitleContent:
+    m_Text: Animation
+    m_Image: {fileID: -8166618308981325432, guid: 0000000000000000d000000000000000, type: 0}
+    m_Tooltip: 
+    m_TextWithWhitespace: "Animation\u200B"
+  m_Pos:
+    serializedVersion: 2
+    x: 2340
+    y: 894
     width: 808
     height: 499
   m_SerializedDataModeController:
@@ -500,73 +737,11 @@ MonoBehaviour:
     m_PresetDirty: 0
     m_DynamicPanelBehavior: 0
     m_DynamicPanelBehaviorModified: 0
-  m_SerializedViewNames: []
-  m_SerializedViewValues: []
-  m_PlayModeViewName: GameView
-  m_ShowGizmos: 0
-  m_TargetDisplay: 0
-  m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
-  m_TargetSize: {x: 1920, y: 1080}
-  m_TextureFilterMode: 0
-  m_TextureHideFlags: 61
-  m_RenderIMGUI: 1
-  m_EnterPlayModeBehavior: 0
-  m_UseMipMap: 0
-  m_VSyncEnabled: 0
-  m_Gizmos: 0
-  m_Stats: 0
-  m_SelectedSizes: 03000000000000000000000000000000000000000000000000000000000000000000000000000000i
-  m_ZoomArea:
-    m_HRangeLocked: 0
-    m_VRangeLocked: 0
-    hZoomLockedByDefault: 0
-    vZoomLockedByDefault: 0
-    m_HBaseRangeMin: -960
-    m_HBaseRangeMax: 960
-    m_VBaseRangeMin: -540
-    m_VBaseRangeMax: 540
-    m_HAllowExceedBaseRangeMin: 1
-    m_HAllowExceedBaseRangeMax: 1
-    m_VAllowExceedBaseRangeMin: 1
-    m_VAllowExceedBaseRangeMax: 1
-    m_ScaleWithWindow: 0
-    m_HSlider: 1
-    m_VSlider: 0
-    m_IgnoreScrollWheelUntilClicked: 0
-    m_ScrollWheelStepSize: 10
-    m_EnableMouseInput: 1
-    m_EnableSliderZoomHorizontal: 0
-    m_EnableSliderZoomVertical: 0
-    m_UniformScale: 1
-    m_UpDirection: 1
-    m_DrawArea:
-      serializedVersion: 2
-      x: 0
-      y: 21
-      width: 808
-      height: 478
-    m_Scale: {x: 0.43345824, y: 0.43345824}
-    m_Translation: {x: 398.69, y: 239}
-    m_MarginLeft: 0
-    m_MarginRight: 0
-    m_MarginTop: 0
-    m_MarginBottom: 0
-    m_LastShownAreaInsideMargins:
-      serializedVersion: 2
-      x: -919.78876
-      y: -551.3795
-      width: 1864.0781
-      height: 1102.759
-    m_MinimalGUI: 1
-  m_defaultScale: 0.42083332
-  m_LastWindowPixelSize: {x: 808, y: 499}
-  m_ClearInEditMode: 1
-  m_NoCameraWarning: 1
-  m_LowResolutionForAspectRatios: 01000000000000000000y
-  m_XRRenderMode: 0
-  m_RenderTexture: {fileID: 0}
-  m_showToolbar: 1
---- !u!114 &18
+  m_LockTracker:
+    m_IsLocked: 0
+  m_LastSelectedObjectID:
+    m_rawData: 0
+--- !u!114 &20
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -574,317 +749,21 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 13987, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.MainToolbarWindow
-  m_MinSize: {x: 50, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_TitleContent:
-    m_Text: UnityEditor.MainToolbarWindow
-    m_Image: {fileID: 0}
-    m_Tooltip: 
-    m_TextWithWhitespace: "UnityEditor.MainToolbarWindow\u200B"
-  m_Pos:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 2238
-    height: 36
-  m_SerializedDataModeController:
-    m_DataMode: 0
-    m_PreferredDataMode: 0
-    m_SupportedDataModes: 
-    isAutomatic: 1
-  m_ViewDataDictionary: {fileID: 0}
-  m_OverlayCanvas:
-    m_LastAppliedPresetName: Default
-    m_SaveData:
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Services/Account
-      index: 0
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Editor Controls/Store
-      index: 1
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 0
-      id: Unsupported User Elements
-      index: 2
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Services/Collab
-      index: 3
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Package Management/Package Manager
-      index: 4
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Services/AI
-      index: 5
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Services/Unity Version Control
-      index: 6
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 0
-      containerId: overlay-toolbar__top
-      displayed: 0
-      id: Localization/Language
-      index: 6
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Services/Toolbar Help
-      index: 0
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 0
-      id: Editor Utility/Quality
-      index: 1
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Editor Controls/Layout
-      index: 2
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Editor Controls/Search
-      index: 3
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 0
-      id: Editor Controls/Modes
-      index: 4
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Editor Controls/Undo
-      index: 5
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Multiplayer/Multiplayer Role
-      index: 6
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Services/Cloud
-      index: 7
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 1
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Editor Controls/Selection History
-      index: 8
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    - dockPosition: 2
-      containerId: overlay-toolbar__top
-      displayed: 1
-      id: Play Mode Controls
-      index: 0
-      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
-      floating: 0
-      collapsed: 0
-      snapOffset: {x: 0, y: 0}
-      snapOffsetDelta: {x: 0, y: 0}
-      snapCorner: 0
-      layout: 4
-      size: {x: 0, y: 0}
-      sizeOverridden: 0
-    m_ContainerData:
-    - containerId: overlay-toolbar__top
-      scrollOffset: 0
-    - containerId: Floating
-      scrollOffset: 0
-    m_DynamicPanelContainerData: []
-    m_OverlaysVisible: 1
-    m_PresetDirty: 0
-    m_DynamicPanelBehavior: 0
-    m_DynamicPanelBehaviorModified: 0
---- !u!114 &19
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 13854, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12019, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_MinSize: {x: 310, y: 200}
+  m_MinSize: {x: 275, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-    m_Text: Project Settings
-    m_Image: {fileID: -5712115415447495865, guid: 0000000000000000d000000000000000, type: 0}
+    m_Text: Inspector
+    m_Image: {fileID: -2667387946076563598, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
-    m_TextWithWhitespace: "Project Settings\u200B"
+    m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 3150
-    y: 87
+    x: 1711
+    y: 24
     width: 527
     height: 1306
   m_SerializedDataModeController:
@@ -902,35 +781,19 @@ MonoBehaviour:
     m_PresetDirty: 0
     m_DynamicPanelBehavior: 0
     m_DynamicPanelBehaviorModified: 0
-  m_PosLeft: {x: 0, y: 0}
-  m_PosRight: {x: 0, y: 0}
-  m_Scope: 1
-  m_SplitterPos: 150
-  m_SearchText: 
-  m_TreeViewState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 21459996i
-    m_LastClickedID: -1768340191
-    m_ExpandedIDs: 22780ba1a01a5fa6a21a15b91ee803d053336be2000000007f0eae07e594f01ac53aba5ai
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData: 0
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 11
-      m_IsRenamingFilename: 0
-      m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 0}
-    m_SearchString: 
---- !u!114 &20
+  m_ObjectsLockedBeforeSerialization: []
+  m_EntityIdsLockedBeforeSerialization: []
+  m_PreviewResizer:
+    m_CachedPref: 272
+    m_ControlHash: -371814159
+    m_PrefName: Preview_InspectorPreview
+  m_LastVerticalScrollValue: 702
+  m_GlobalObjectId: 
+  m_InspectorMode: 0
+  m_LockTracker:
+    m_IsLocked: 0
+  m_PreviewWindow: {fileID: 0}
+--- !u!114 &21
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1513,9 +1376,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 934.9611, y: 486.89725, z: -1.4878329}
+    m_Target: {x: 902.2686, y: 600.5601, z: 3.7367978}
     speed: 2
-    m_Value: {x: 934.9611, y: 486.89725, z: -1.4878329}
+    m_Value: {x: 902.2686, y: 600.5601, z: 3.7367978}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1566,9 +1429,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 158.7833
+    m_Target: 727.77405
     speed: 2
-    m_Value: 158.7833
+    m_Value: 727.77405
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1593,7 +1456,7 @@ MonoBehaviour:
   m_LastSceneViewRotation: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
   m_LastSceneViewOrtho: 0
   m_Viewpoint:
-    m_SceneView: {fileID: 20}
+    m_SceneView: {fileID: 21}
     m_CameraOverscanSettings:
       m_Opacity: 50
       m_Scale: 1
@@ -1611,7 +1474,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
---- !u!114 &21
+--- !u!114 &22
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1619,21 +1482,21 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12019, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 13854, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_MinSize: {x: 275, y: 50}
+  m_MinSize: {x: 310, y: 200}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-    m_Text: Inspector
-    m_Image: {fileID: -2667387946076563598, guid: 0000000000000000d000000000000000, type: 0}
+    m_Text: Project Settings
+    m_Image: {fileID: -5712115415447495865, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
-    m_TextWithWhitespace: "Inspector\u200B"
+    m_TextWithWhitespace: "Project Settings\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1711
-    y: 24
+    x: 3150
+    y: 87
     width: 527
     height: 1306
   m_SerializedDataModeController:
@@ -1651,19 +1514,35 @@ MonoBehaviour:
     m_PresetDirty: 0
     m_DynamicPanelBehavior: 0
     m_DynamicPanelBehaviorModified: 0
-  m_ObjectsLockedBeforeSerialization: []
-  m_EntityIdsLockedBeforeSerialization: []
-  m_PreviewResizer:
-    m_CachedPref: 272
-    m_ControlHash: -371814159
-    m_PrefName: Preview_InspectorPreview
-  m_LastVerticalScrollValue: 0
-  m_GlobalObjectId: 
-  m_InspectorMode: 0
-  m_LockTracker:
-    m_IsLocked: 0
-  m_PreviewWindow: {fileID: 0}
---- !u!114 &22
+  m_PosLeft: {x: 0, y: 0}
+  m_PosRight: {x: 0, y: 0}
+  m_Scope: 1
+  m_SplitterPos: 150
+  m_SearchText: 
+  m_TreeViewState:
+    scrollPos: {x: 0, y: 0}
+    m_SelectedIDs: 21459996i
+    m_LastClickedID: -1768340191
+    m_ExpandedIDs: 22780ba1a01a5fa6a21a15b91ee803d053336be2000000007f0eae07e594f01ac53aba5ai
+    m_RenameOverlay:
+      m_UserAcceptedRename: 0
+      m_Name: 
+      m_OriginalName: 
+      m_EditFieldRect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      m_UserData: 0
+      m_IsWaitingForDelay: 0
+      m_IsRenaming: 0
+      m_OriginalEventType: 11
+      m_IsRenamingFilename: 0
+      m_TrimLeadingAndTrailingWhitespace: 0
+      m_ClientGUIView: {fileID: 0}
+    m_SearchString: 
+--- !u!114 &23
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1672,20 +1551,316 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 12071, guid: 0000000000000000e000000000000000, type: 0}
+  m_Script: {fileID: 13987, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
-  m_EditorClassIdentifier: 
-  m_MinSize: {x: 100, y: 100}
+  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.MainToolbarWindow
+  m_MinSize: {x: 50, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-    m_Text: Animation
-    m_Image: {fileID: -8166618308981325432, guid: 0000000000000000d000000000000000, type: 0}
+    m_Text: UnityEditor.MainToolbarWindow
+    m_Image: {fileID: 0}
     m_Tooltip: 
-    m_TextWithWhitespace: "Animation\u200B"
+    m_TextWithWhitespace: "UnityEditor.MainToolbarWindow\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 2340
-    y: 894
+    x: 0
+    y: 0
+    width: 2238
+    height: 36
+  m_SerializedDataModeController:
+    m_DataMode: 0
+    m_PreferredDataMode: 0
+    m_SupportedDataModes: 
+    isAutomatic: 1
+  m_ViewDataDictionary: {fileID: 0}
+  m_OverlayCanvas:
+    m_LastAppliedPresetName: Default
+    m_SaveData:
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Services/Account
+      index: 0
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Editor Controls/Store
+      index: 1
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 0
+      id: Unsupported User Elements
+      index: 2
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Services/Collab
+      index: 3
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Package Management/Package Manager
+      index: 4
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Services/AI
+      index: 5
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Services/Unity Version Control
+      index: 6
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__top
+      displayed: 0
+      id: Localization/Language
+      index: 6
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Services/Toolbar Help
+      index: 0
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 0
+      id: Editor Utility/Quality
+      index: 1
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Editor Controls/Layout
+      index: 2
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Editor Controls/Search
+      index: 3
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 0
+      id: Editor Controls/Modes
+      index: 4
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Editor Controls/Undo
+      index: 5
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Multiplayer/Multiplayer Role
+      index: 6
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Services/Cloud
+      index: 7
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Editor Controls/Selection History
+      index: 8
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    - dockPosition: 2
+      containerId: overlay-toolbar__top
+      displayed: 1
+      id: Play Mode Controls
+      index: 0
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
+    m_ContainerData:
+    - containerId: overlay-toolbar__top
+      scrollOffset: 0
+    - containerId: Floating
+      scrollOffset: 0
+    m_DynamicPanelContainerData: []
+    m_OverlaysVisible: 1
+    m_PresetDirty: 0
+    m_DynamicPanelBehavior: 0
+    m_DynamicPanelBehaviorModified: 0
+--- !u!114 &24
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12015, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
+  m_TitleContent:
+    m_Text: Game
+    m_Image: {fileID: -6423792434712278376, guid: 0000000000000000d000000000000000, type: 0}
+    m_Tooltip: 
+    m_TextWithWhitespace: "Game\u200B"
+  m_Pos:
+    serializedVersion: 2
+    x: 901
+    y: 24
     width: 808
     height: 499
   m_SerializedDataModeController:
@@ -1703,244 +1878,72 @@ MonoBehaviour:
     m_PresetDirty: 0
     m_DynamicPanelBehavior: 0
     m_DynamicPanelBehaviorModified: 0
-  m_LockTracker:
-    m_IsLocked: 0
-  m_LastSelectedObjectID:
-    m_rawData: 0
---- !u!114 &23
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12014, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_MinSize: {x: 230, y: 250}
-  m_MaxSize: {x: 10000, y: 10000}
-  m_TitleContent:
-    m_Text: Project
-    m_Image: {fileID: -5467254957812901981, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-    m_TextWithWhitespace: "Project\u200B"
-  m_Pos:
-    serializedVersion: 2
-    x: 0
-    y: 24
-    width: 899
-    height: 263
-  m_SerializedDataModeController:
-    m_DataMode: 0
-    m_PreferredDataMode: 0
-    m_SupportedDataModes: 
-    isAutomatic: 1
-  m_ViewDataDictionary: {fileID: 0}
-  m_OverlayCanvas:
-    m_LastAppliedPresetName: Default
-    m_SaveData: []
-    m_ContainerData: []
-    m_DynamicPanelContainerData: []
-    m_OverlaysVisible: 1
-    m_PresetDirty: 0
-    m_DynamicPanelBehavior: 0
-    m_DynamicPanelBehaviorModified: 0
-  m_SearchFilter:
-    m_NameFilter: 
-    m_ClassNames: []
-    m_AssetLabels: []
-    m_AssetBundleNames: []
-    m_ReferencingEntityIds: []
-    m_SceneHandles: []
-    m_ShowAllHits: 0
-    m_SkipHidden: 0
-    m_SearchArea: 1
-    m_Folders:
-    - Assets/Scripts/Player/Movement
-    m_Globs: []
-    m_ProductIds: 
-    m_AnyWithAssetOrigin: 0
-    m_OriginalText: 
-    m_ImportLogFlags: 0
-    m_FilterByTypeIntersection: 0
-    m_ExcludeSceneAssets: 0
-  m_ViewMode: 1
-  m_StartGridSize: 62
-  m_LastFolders:
-  - Assets/Scripts/Player/Movement
-  m_LastFoldersGridSize: 62
-  m_LastProjectPath: E:\Projekty\Unity\SCAVE
-  m_LockTracker:
-    m_IsLocked: 0
-  m_LastLocalAssetsSearchArea: 1
-  m_FolderTreeState:
-    scrollPos: {x: 0, y: 749}
-    m_SelectedIDs:
-    - m_rawData: 1099511665689
-    m_LastClickedID:
-      m_rawData: 1099511665689
-    m_ExpandedIDs:
-    - m_rawData: 0
-    - m_rawData: 1099511658788
-    - m_rawData: 1099511658789
-    - m_rawData: 1099511658790
-    - m_rawData: 1099511658791
-    - m_rawData: 1099511658792
-    - m_rawData: 1099511658793
-    - m_rawData: 1099511658794
-    - m_rawData: 1099511658795
-    - m_rawData: 1099511658796
-    - m_rawData: 1099511658797
-    - m_rawData: 1099511658798
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData:
-        m_rawData: 0
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 11
-      m_IsRenamingFilename: 1
-      m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 11}
-    m_SearchString: 
-    m_CreateAssetUtility:
-      m_EndAction: {fileID: 0}
-      m_EntityId:
-        m_rawData: 0
-      m_Path: 
-      m_Icon: {fileID: 0}
-      m_ResourceFile: 
-  m_AssetTreeState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: []
-    m_LastClickedID:
-      m_rawData: 0
-    m_ExpandedIDs:
-    - m_rawData: 0
-    - m_rawData: 1099511658788
-    - m_rawData: 1099511658789
-    - m_rawData: 1099511658790
-    - m_rawData: 1099511658791
-    - m_rawData: 1099511658792
-    - m_rawData: 1099511658793
-    - m_rawData: 1099511658794
-    - m_rawData: 1099511658795
-    - m_rawData: 1099511658796
-    - m_rawData: 1099511658797
-    - m_rawData: 1099511658798
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData:
-        m_rawData: 0
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 11
-      m_IsRenamingFilename: 1
-      m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 0}
-    m_SearchString: 
-    m_CreateAssetUtility:
-      m_EndAction: {fileID: 0}
-      m_EntityId:
-        m_rawData: 0
-      m_Path: 
-      m_Icon: {fileID: 0}
-      m_ResourceFile: 
-  m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_rawData: 1099511667248
-    m_LastClickedEntityId:
-      m_rawData: 1099511667248
-    m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: []
-    m_RenameOverlay:
-      m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
-      m_EditFieldRect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      m_UserData:
-        m_rawData: 0
-      m_IsWaitingForDelay: 0
-      m_IsRenaming: 0
-      m_OriginalEventType: 11
-      m_IsRenamingFilename: 1
-      m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 11}
-    m_CreateAssetUtility:
-      m_EndAction: {fileID: 0}
-      m_EntityId:
-        m_rawData: 0
-      m_Path: 
-      m_Icon: {fileID: 0}
-      m_ResourceFile: 
-    m_NewAssetIndexInList: -1
-    m_ScrollPosition: {x: 0, y: 0}
-    m_GridSize: 62
-  m_SkipHiddenPackages: 0
-  m_DirectoriesAreaWidth: 207
---- !u!114 &24
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12003, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_MinSize: {x: 100, y: 100}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_TitleContent:
-    m_Text: Console
-    m_Image: {fileID: -4327648978806127646, guid: 0000000000000000d000000000000000, type: 0}
-    m_Tooltip: 
-    m_TextWithWhitespace: "Console\u200B"
-  m_Pos:
-    serializedVersion: 2
-    x: 0
-    y: 313
-    width: 899
-    height: 210
-  m_SerializedDataModeController:
-    m_DataMode: 0
-    m_PreferredDataMode: 0
-    m_SupportedDataModes: 
-    isAutomatic: 1
-  m_ViewDataDictionary: {fileID: 0}
-  m_OverlayCanvas:
-    m_LastAppliedPresetName: Default
-    m_SaveData: []
-    m_ContainerData: []
-    m_DynamicPanelContainerData: []
-    m_OverlaysVisible: 1
-    m_PresetDirty: 0
-    m_DynamicPanelBehavior: 0
-    m_DynamicPanelBehaviorModified: 0
+  m_SerializedViewNames: []
+  m_SerializedViewValues: []
+  m_PlayModeViewName: GameView
+  m_ShowGizmos: 0
+  m_TargetDisplay: 0
+  m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
+  m_TargetSize: {x: 1920, y: 1080}
+  m_TextureFilterMode: 0
+  m_TextureHideFlags: 61
+  m_RenderIMGUI: 1
+  m_EnterPlayModeBehavior: 0
+  m_UseMipMap: 0
+  m_VSyncEnabled: 0
+  m_Gizmos: 0
+  m_Stats: 0
+  m_SelectedSizes: 03000000000000000000000000000000000000000000000000000000000000000000000000000000i
+  m_ZoomArea:
+    m_HRangeLocked: 0
+    m_VRangeLocked: 0
+    hZoomLockedByDefault: 0
+    vZoomLockedByDefault: 0
+    m_HBaseRangeMin: -960
+    m_HBaseRangeMax: 960
+    m_VBaseRangeMin: -540
+    m_VBaseRangeMax: 540
+    m_HAllowExceedBaseRangeMin: 1
+    m_HAllowExceedBaseRangeMax: 1
+    m_VAllowExceedBaseRangeMin: 1
+    m_VAllowExceedBaseRangeMax: 1
+    m_ScaleWithWindow: 0
+    m_HSlider: 1
+    m_VSlider: 0
+    m_IgnoreScrollWheelUntilClicked: 0
+    m_ScrollWheelStepSize: 10
+    m_EnableMouseInput: 1
+    m_EnableSliderZoomHorizontal: 0
+    m_EnableSliderZoomVertical: 0
+    m_UniformScale: 1
+    m_UpDirection: 1
+    m_DrawArea:
+      serializedVersion: 2
+      x: 0
+      y: 21
+      width: 808
+      height: 478
+    m_Scale: {x: 0.43345824, y: 0.43345824}
+    m_Translation: {x: 398.69, y: 239}
+    m_MarginLeft: 0
+    m_MarginRight: 0
+    m_MarginTop: 0
+    m_MarginBottom: 0
+    m_LastShownAreaInsideMargins:
+      serializedVersion: 2
+      x: -919.78876
+      y: -551.3795
+      width: 1864.0781
+      height: 1102.759
+    m_MinimalGUI: 1
+  m_defaultScale: 0.42083332
+  m_LastWindowPixelSize: {x: 808, y: 499}
+  m_ClearInEditMode: 1
+  m_NoCameraWarning: 1
+  m_LowResolutionForAspectRatios: 01000000000000000000y
+  m_XRRenderMode: 0
+  m_RenderTexture: {fileID: 0}
+  m_showToolbar: 1
 --- !u!114 &25
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1950,21 +1953,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 14002, guid: 0000000000000000e000000000000000, type: 0}
+  m_Script: {fileID: 12914, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
-  m_EditorClassIdentifier: UnityEditor.HierarchyModule.dll::Unity.Hierarchy.Editor.HierarchyWindow
-  m_MinSize: {x: 50, y: 79}
+  m_EditorClassIdentifier: UnityEditor.Graphs.dll::UnityEditor.Graphs.AnimatorControllerTool
+  m_MinSize: {x: 50, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
-    m_Text: Hierarchy
-    m_Image: {fileID: -5946966265193468822, guid: 0000000000000000d000000000000000, type: 0}
+    m_Text: Animator
+    m_Image: {fileID: -1673928668082335149, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
-    m_TextWithWhitespace: "Hierarchy\u200B"
+    m_TextWithWhitespace: "Animator\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 24
-    width: 367
+    x: 1808
+    y: 87
+    width: 1340
     height: 781
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1981,43 +1984,39 @@ MonoBehaviour:
     m_PresetDirty: 0
     m_DynamicPanelBehavior: 0
     m_DynamicPanelBehaviorModified: 0
-  m_ViewState:
-    ValidContent: 14
-    ViewModelState: 7adaee72040000001c0000004c20000002000000ac000000ffffffff2212f54802000000180000000100000076fa4866010000002c000000ab000000121656965fdf40419b470244d5be7cbc23880000000300000100000002000000d28d9861000000000000000000000000121656965fdf40419b470244d5be7cbc3d9a00000001000000000000020000008d178456000000000000000000000000121656965fdf40419b470244d5be7cbc699a000000010000000000000200000011cc6e24000000000000000000000000121656965fdf40419b470244d5be7cbc269b00000001000000000000020000000a924744000000000000000000000000121656965fdf40419b470244d5be7cbcbb9a0000000100000100000002000000939e9d76000000000000000000000000121656965fdf40419b470244d5be7cbcf499000000010000010000000200000047ee1b50000000000000000000000000121656965fdf40419b470244d5be7cbc849a00000001000001000000020000003e5a1e79000000000000000000000000121656965fdf40419b470244d5be7cbcec990000000100000000000002000000a8bdab03000000000000000000000000121656965fdf40419b470244d5be7cbca59b00000001000000000000020000009b2a862d000000000000000000000000121656965fdf40419b470244d5be7cbc019b0000000100000000000002000000a3f1a40b000000000000000000000000121656965fdf40419b470244d5be7cbc809b0000000100000000000002000000dd6f523a000000000000000000000000121656965fdf40419b470244d5be7cbcd99a00000001000001000000020000004bf0cd15000000000000000000000000121656965fdf40419b470244d5be7cbc619b000000010000000000000200000082110f56000000000000000000000000121656965fdf40419b470244d5be7cbc6b9a00000001000000000000020000009d790f6c000000000000000000000000121656965fdf40419b470244d5be7cbc1b9a0000000100000000000002000000e77c0516000000000000000000000000121656965fdf40419b470244d5be7cbc5d9b000000010000000000000200000093f1b879000000000000000000000000121656965fdf40419b470244d5be7cbce899000000010000000000000200000035756273000000000000000000000000121656965fdf40419b470244d5be7cbc059a00000001000000000000020000002532a71c000000000000000000000000121656965fdf40419b470244d5be7cbc3a9b00000001000000000000020000004e11846d000000000000000000000000121656965fdf40419b470244d5be7cbc139a00000001000000000000020000004fa55e5d000000000000000000000000121656965fdf40419b470244d5be7cbc479a00000001000001000000020000008f8bf65b000000000000000000000000121656965fdf40419b470244d5be7cbc529a0000000100000000000002000000dac17628000000000000000000000000121656965fdf40419b470244d5be7cbc0e9b00000001000000000000020000003ee69e3f000000000000000000000000121656965fdf40419b470244d5be7cbcca9a0000000100000000000002000000141a1f4d000000000000000000000000121656965fdf40419b470244d5be7cbc909a000000010000000000000200000098868610000000000000000000000000121656965fdf40419b470244d5be7cbc6a9b0000000100000000000002000000ef408466000000000000000000000000121656965fdf40419b470244d5be7cbc2e9a00000001000000000000020000007393c019000000000000000000000000121656965fdf40419b470244d5be7cbc439b0000000100000000000002000000843fee76000000000000000000000000121656965fdf40419b470244d5be7cbcf199000000010000000000000200000094c6f11c000000000000000000000000121656965fdf40419b470244d5be7cbc359b00000001000000000000020000004c66b958000000000000000000000000121656965fdf40419b470244d5be7cbc619a00000001000000000000020000002075f652000000000000000000000000121656965fdf40419b470244d5be7cbc799a00000001000000000000020000003da27b37000000000000000000000000121656965fdf40419b470244d5be7cbce19a00000001000000000000020000004b548065000000000000000000000000121656965fdf40419b470244d5be7cbc359a00000001000000000000020000005f45db3e000000000000000000000000121656965fdf40419b470244d5be7cbcce9a0000000100000000000002000000ab29cc58000000000000000000000000121656965fdf40419b470244d5be7cbc5d9a0000000100000000000002000000c7a59068000000000000000000000000121656965fdf40419b470244d5be7cbc289a00000001000000000000020000008a9bb821000000000000000000000000121656965fdf40419b470244d5be7cbc2b9b0000000100000000000002000000f2ac4a53000000000000000000000000121656965fdf40419b470244d5be7cbc749a00000001000000000000020000003f559504000000000000000000000000121656965fdf40419b470244d5be7cbc969b00000001000000000000020000008bdde70d000000000000000000000000121656965fdf40419b470244d5be7cbc779b0000000100000000000002000000140f4e69000000000000000000000000121656965fdf40419b470244d5be7cbc239a0000000100000000000002000000dcc2cf1e000000000000000000000000121656965fdf40419b470244d5be7cbc329b000000010000000000000200000033189f39000000000000000000000000121656965fdf40419b470244d5be7cbcdd9a000000010000000000000200000088bd9144000000000000000000000000121656965fdf40419b470244d5be7cbcb59a00000001000000000000020000009797b44b000000000000000000000000121656965fdf40419b470244d5be7cbc989a00000001000000000000020000003753e716000000000000000000000000121656965fdf40419b470244d5be7cbc569b000000010000000000000200000087f60d36000000000000000000000000121656965fdf40419b470244d5be7cbceb9a000000010000000000000200000040352350000000000000000000000000121656965fdf40419b470244d5be7cbc819a000000010000000000000200000094d2cf27000000000000000000000000121656965fdf40419b470244d5be7cbc129b0000000100000000000002000000a135d32e000000000000000000000000121656965fdf40419b470244d5be7cbcfd9a00000001000000000000020000006e2f9e32000000000000000000000000121656965fdf40419b470244d5be7cbcf09a000000010000000000000200000015753457000000000000000000000000121656965fdf40419b470244d5be7cbc659a00000001000000000000020000006e56fe0f000000000000000000000000121656965fdf40419b470244d5be7cbc6e9b00000001000000000000020000004b64c616000000000000000000000000121656965fdf40419b470244d5be7cbc599b0000000100000000000002000000ae247a02000000000000000000000000121656965fdf40419b470244d5be7cbcad9b0000000100000000000002000000be6ac87e000000000000000000000000121656965fdf40419b470244d5be7cbcdb990000000100000000000002000000e21b7c02000000000000000000000000121656965fdf40419b470244d5be7cbca99b000000010000000000000200000064bd5762000000000000000000000000121656965fdf40419b470244d5be7cbc399a00000001000000000000020000008a682419000000000000000000000000121656965fdf40419b470244d5be7cbc479b000000010000000000000200000067984b5c000000000000000000000000121656965fdf40419b470244d5be7cbc4d9a000000010000000000000200000076137809000000000000000000000000121656965fdf40419b470244d5be7cbc849b0000000100000000000002000000d0f6a06f000000000000000000000000121656965fdf40419b470244d5be7cbc099a00000001000000000000020000004646152c000000000000000000000000121656965fdf40419b470244d5be7cbc069b0000000100000000000002000000a4d60f45000000000000000000000000121656965fdf40419b470244d5be7cbcb19a000000010000000000000200000012f5c16c000000000000000000000000121656965fdf40419b470244d5be7cbc179a000000010000000000000200000042c6a726000000000000000000000000121656965fdf40419b470244d5be7cbc229b00000001000000000000020000003f62eb43000000000000000000000000121656965fdf40419b470244d5be7cbcc09a0000000100000000000002000000487ff37f000000000000000000000000121656965fdf40419b470244d5be7cbcd69900000001000000000000020000004f8ddd74000000000000000000000000121656965fdf40419b470244d5be7cbcf9990000000100000000000002000000af5ed136000000000000000000000000121656965fdf40419b470244d5be7cbce69a0000000100000000000002000000875c5d6e000000000000000000000000121656965fdf40419b470244d5be7cbc0e9a000000010000000000000200000091f9250c000000000000000000000000121656965fdf40419b470244d5be7cbc7c9b0000000100000000000002000000c890763d000000000000000000000000121656965fdf40419b470244d5be7cbcd59a00000001000000000000020000008694c854000000000000000000000000121656965fdf40419b470244d5be7cbc709a0000000100000000000002000000cc222341000000000000000000000000121656965fdf40419b470244d5be7cbcc59a00000001000000000000020000007b43f550000000000000000000000000121656965fdf40419b470244d5be7cbc7e9a000000010000000000000200000052788c59000000000000000000000000121656965fdf40419b470244d5be7cbc579a0000000100000000000002000000953dc54c000000000000000000000000121656965fdf40419b470244d5be7cbc959a000000010000000000000200000022b2402a000000000000000000000000121656965fdf40419b470244d5be7cbc0b9b00000001000000000000020000004a445a5c000000000000000000000000121656965fdf40419b470244d5be7cbc4a9a00000001000001000000020000005759c803000000000000000000000000121656965fdf40419b470244d5be7cbca39b0000000100000000000002000000e431f166000000000000000000000000121656965fdf40419b470244d5be7cbc5bef000000050000000000000200000013fe9527000000000000000000000000121656965fdf40419b470244d5be7cbc169b0000000100000000000002000000a8951266000000000000000000000000121656965fdf40419b470244d5be7cbc309a00000001000003000000020000000f90724b000000000000000000000000121656965fdf40419b470244d5be7cbca29a0000000100000000000002000000a7d1101b000000000000000000000000121656965fdf40419b470244d5be7cbc3f9b0000000100000000000002000000d44c051f000000000000000000000000121656965fdf40419b470244d5be7cbc2f9b0000000100000000000002000000286f6a60000000000000000000000000121656965fdf40419b470244d5be7cbc3f9a00000001000001000000020000005590fd11000000000000000000000000121656965fdf40419b470244d5be7cbc659b00000001000000000000020000006bacdb13000000000000000000000000121656965fdf40419b470244d5be7cbc57e40000002b000000000000020000005b5e0d5b000000000000000000000000121656965fdf40419b470244d5be7cbce2e000000053000000000000020000006a25bd0f000000000000000000000000121656965fdf40419b470244d5be7cbc69ef000000110000010000000200000065aa0f2c000000000000000000000000121656965fdf40419b470244d5be7cbc52e40000001f00000000000002000000d00f003cbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc7f9600000001000001000000020000004595e34dbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc7b960000000100000100000002000000f24e5767bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc79960000000100000000000002000000c5af3c39bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc759600000001000000000000020000007872d021bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc71960000000100000000000002000000ec9e5929bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc6f960000000100000000000002000000b580d03bbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc6b96000000010000010000000200000008a96875bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc679600000001000000000000020000004985fc0fbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc63960000000100000100000002000000097df03dbb71003544315e61bb710035121656965fdf40419b470244d5be7cbc6096000000010000000000000200000063572559bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc5c9600000001000000000000020000000fc89e18bb71003544315e61bb710035121656965fdf40419b470244d5be7cbc58960000000100000000000002000000af193a33000000000000000000000000121656965fdf40419b470244d5be7cbced9a0000000100000100000002000000a955163e000000000000000000000000121656965fdf40419b470244d5be7cbcd09a0000000100000100000002000000e0464504000000000000000000000000121656965fdf40419b470244d5be7cbc9d9b00000001000000000000020000006f595c18000000000000000000000000121656965fdf40419b470244d5be7cbc4e9b0000000100000000000002000000f71fdd7d000000000000000000000000121656965fdf40419b470244d5be7cbce2990000000100000000000002000000784efe31000000000000000000000000121656965fdf40419b470244d5be7cbcf99a0000000100000000000002000000ebe18727000000000000000000000000121656965fdf40419b470244d5be7cbc1d9b0000000100000000000002000000bb3a7308000000000000000000000000121656965fdf40419b470244d5be7cbc8b9b000000010000000000000200000008dd0a74000000000000000000000000121656965fdf40419b470244d5be7cbc009a0000000100000000000002000000b634bd4f000000000000000000000000121656965fdf40419b470244d5be7cbc8b9a0000000100000000000002000000b3b5b80f000000000000000000000000121656965fdf40419b470244d5be7cbc739b0000000100000000000002000000a45a5b49000000000000000000000000121656965fdf40419b470244d5be7cbca79a0000000100000000000002000000ce75b34b000000000000000000000000121656965fdf40419b470244d5be7cbc9d9a000000010000000000000200000078cd642d000000000000000000000000121656965fdf40419b470244d5be7cbc039b00000001000001000000020000006b219a06000000000000000000000000121656965fdf40419b470244d5be7cbc8d9b00000001000001000000020000006c37a05d9a04b666dcfad9a52122fb37121656965fdf40419b470244d5be7cbcc2990000000100000000000002000000eecfcd1b000000000000000000000000121656965fdf40419b470244d5be7cbc3c9b0000000100000100000002000000139226afc6ba787784c3f4e9c6ba7877121656965fdf40419b470244d5be7cbcb6960000000100000000000002000000245c4df2c6ba787784c3f4e9c6ba7877121656965fdf40419b470244d5be7cbcb3960000000100000000000002000000407f5a0c9a28074a6936c7359a28074a121656965fdf40419b470244d5be7cbca8960000000100000000000002000000fb93454a9a28074a6936c7359a28074a121656965fdf40419b470244d5be7cbca5960000000100000000000002000000a3c08b106df6530b44af15766df6530b121656965fdf40419b470244d5be7cbc8696000000010000000000000200000031dcbc476df6530b44af15766df6530b121656965fdf40419b470244d5be7cbc8396000000010000000000000200000042e20204000000000000000000000000121656965fdf40419b470244d5be7cbc9f9b000000010000010000000200000042222af776f1390e0681e9c176f1390e121656965fdf40419b470244d5be7cbc279600000001000000000000020000005856799f76f1390e0681e9c176f1390e121656965fdf40419b470244d5be7cbc2496000000010000000000000200000096547b7f687a7460723e3643687a7460121656965fdf40419b470244d5be7cbc4d960000000100000000000002000000a1c6627d687a7460723e3643687a7460121656965fdf40419b470244d5be7cbc4a9600000001000000000000020000006611883eee67e330ea35972fee67e330121656965fdf40419b470244d5be7cbc2e9600000001000000000000020000004c908558ee67e330ea35972fee67e330121656965fdf40419b470244d5be7cbc2b96000000010000000000000200000085a1dd04000000000000000000000000121656965fdf40419b470244d5be7cbc939b000000010000010000000200000060f710d5d3b952689c74b2b3d3b95268121656965fdf40419b470244d5be7cbc5496000000010000000000000200000078ac5d9fd3b952689c74b2b3d3b95268121656965fdf40419b470244d5be7cbc51960000000100000000000002000000f37d2b69c2902a7f3250745bc2902a7f121656965fdf40419b470244d5be7cbc8d960000000100000000000002000000692a141bc2902a7f3250745bc2902a7f121656965fdf40419b470244d5be7cbc8a9600000001000000000000020000006db681a6edb7462ba19fc8a5edb7462b121656965fdf40419b470244d5be7cbcaf96000000010000000000000200000012dacba1edb7462ba19fc8a5edb7462b121656965fdf40419b470244d5be7cbcac96000000010000000000000200000093eedd5e000000000000000000000000121656965fdf40419b470244d5be7cbc419a00000001000001000000020000000edb4ce922cd84317927439322cd8431121656965fdf40419b470244d5be7cbc35960000000100000000000002000000af23b8a722cd84317927439322cd8431121656965fdf40419b470244d5be7cbc32960000000100000000000002000000de9297c1661c583f0e1b9c98661c583f121656965fdf40419b470244d5be7cbc3c960000000100000000000002000000ecfe8586661c583f0e1b9c98661c583f121656965fdf40419b470244d5be7cbc39960000000100000000000002000000f279954145fd2d25086d086745fd2d25121656965fdf40419b470244d5be7cbc20960000000100000000000002000000a486480d45fd2d25086d086745fd2d25121656965fdf40419b470244d5be7cbc1d96000000010000000000000200000029ae3d4a000000000000000000000000121656965fdf40419b470244d5be7cbc22a00000003d00000100000002000000f279954145fd2d25398c4f3000000000121656965fdf40419b470244d5be7cbceb980000000500000000000002000000a486480d45fd2d25398c4f3000000000121656965fdf40419b470244d5be7cbce6980000000500000000000002000000de9297c1661c583fbf51aa2200000000121656965fdf40419b470244d5be7cbce1980000000500000000000002000000ecfe8586661c583fbf51aa2200000000121656965fdf40419b470244d5be7cbcdc9800000005000000000000020000000edb4ce922cd8431cfeb2f5f00000000121656965fdf40419b470244d5be7cbcd7980000000500000000000002000000af23b8a722cd8431cfeb2f5f00000000121656965fdf40419b470244d5be7cbcd2980000000500000000000002000000f531b240000000000000000000000000121656965fdf40419b470244d5be7cbcc79a0000000100000100000002000000223998349d59ac291d8959739d59ac29121656965fdf40419b470244d5be7cbcc79600000001000000000000020000002ff5da1e9d59ac291d8959739d59ac29121656965fdf40419b470244d5be7cbcc4960000000100000000000002000000c4b8296a000000000000000000000000121656965fdf40419b470244d5be7cbc1f9a0000000100000000000002000000373b0b05000000000000000000000000121656965fdf40419b470244d5be7cbc919b000000010000000000000200000051d5c148000000000000000000000000121656965fdf40419b470244d5be7cbcab9a0000000100000000000002000000e74cfb17000000000000000000000000121656965fdf40419b470244d5be7cbc529b000000010000000000000200000034fb247350ec9251203647aff73f5071121656965fdf40419b470244d5be7cbcc09600000001000000000000020000003a5d70ba3a302b60203647aff73f5071121656965fdf40419b470244d5be7cbcba9600000001000000000000020000009ecaac69e1cd0470a92c1df037832f04121656965fdf40419b470244d5be7cbc46960000000100000000000002000000906cf8a08b11bd41a92c1df037832f04121656965fdf40419b470244d5be7cbc4096000000010000000000000200000056014935ecf5df5ca26239c9c713836b121656965fdf40419b470244d5be7cbca196000000010000000000000200000058a71dfc8629666da26239c9c713836b121656965fdf40419b470244d5be7cbc9b960000000100000000000002000000a53c576d8905e1012b4603cc19be576a121656965fdf40419b470244d5be7cbc97960000000100000000000002000000ab9a03a4e3d958302b4603cc19be576a121656965fdf40419b470244d5be7cbc919600000001000000000000y
-    SearchText: 
-    Columns:
-    - ColumnId: Visibility
-      Visible: 1
-      Width: 20
-      Index: 0
-    - ColumnId: Picking
-      Visible: 1
-      Width: 20
-      Index: 1
-    - ColumnId: HierarchyViewColumn Name
-      Visible: 1
-      Width: 309
-      Index: 2
-    - ColumnId: GameObject/Active
-      Visible: 0
-      Width: 50
-      Index: 3
-    - ColumnId: HierarchyViewColumn Navigate
-      Visible: 1
-      Width: 18
-      Index: 3
-    - ColumnId: GameObject/Static
-      Visible: 0
-      Width: 75
-      Index: 5
-    - ColumnId: GameObject/Tag
-      Visible: 0
-      Width: 100
-      Index: 6
-    - ColumnId: GameObject/Layer
-      Visible: 0
-      Width: 150
-      Index: 7
-    ScrollPositionX: -1
-    ScrollPositionY: -1
-  m_WindowGUID: 755a564f1727aa446b9bd94ae0012c8c
+  m_ViewTransforms:
+    m_KeySerializationHelper:
+    - {fileID: -6343038650346744647, guid: 805f2c364caa902418e82b83b37c577c, type: 2}
+    m_ValueSerializationHelper:
+    - e00: 1
+      e01: 0
+      e02: 0
+      e03: 249
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 480
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  m_PreviewAnimator: {fileID: 0}
+  m_AnimatorController: {fileID: 9100000, guid: 805f2c364caa902418e82b83b37c577c, type: 2}
+  m_BreadCrumbs:
+  - m_Target: {fileID: -6343038650346744647, guid: 805f2c364caa902418e82b83b37c577c, type: 2}
+    m_ScrollPosition: {x: 0, y: 0}
+  stateMachineGraph: {fileID: 0}
+  stateMachineGraphGUI: {fileID: 0}
+  blendTreeGraph: {fileID: 0}
+  blendTreeGraphGUI: {fileID: 0}
+  m_AutoLiveLink: 1
+  m_MiniTool: 0
+  m_LockTracker:
+    m_IsLocked: 0
+  m_CurrentEditor: 1
+  m_LayerEditor:
+    m_SelectedLayerIndex: 0

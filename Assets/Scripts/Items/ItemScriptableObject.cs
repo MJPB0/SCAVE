@@ -7,13 +7,18 @@ public class ItemScriptableObject : ScriptableObject
 {
     //Item id only a single item can have this id
     [SerializeField] private int _id;
-    [SerializeField] private float _unitWeight;
     [SerializeField] private Mesh[] _itemMeshes;
 
+    [Space]
+    [SerializeField] private Sprite _icon;
+    [SerializeField] private string _name;
     //Items value (selling, gamescore)
-    public float Value;
+    [SerializeField] private float _price;
 
-    public int ObjectId { get { return _id; } }
-    public float UnitWeight { get { return _unitWeight; } }
+    public int ItemId { get { return _id; } }
     public Mesh[] ItemMeshes { get { return _itemMeshes; } }
+
+    public Sprite Icon { get { return _icon; } }
+    public string Name { get { return _name; } }
+    public float Price { get { return _price; } }
 }

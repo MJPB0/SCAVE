@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 3906555701905095670}
   - component: {fileID: 2277260086853949775}
   - component: {fileID: 7868601794949850919}
-  - component: {fileID: 6720888674760292790}
   m_Layer: 7
   m_Name: Unpolished Ruby
   m_TagString: Pickable
@@ -765,20 +764,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &6720888674760292790
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 135395551600917669}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a5013d8c8202f0e40972abd15be17431, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  _name: Unpolished Ruby
-  _shouldDisplayTargetInfo: 1
 --- !u!1 &7487376279580697207
 GameObject:
   m_ObjectHideFlags: 0

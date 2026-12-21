@@ -1,5 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -134,6 +136,10 @@ public class Player : MonoBehaviour
     [Space]
     public LayerMask WalkableLayerMask;
 
+    [Header("Inventory")]
+    [SerializeField] private float _carryingCapacity = 100f;
+    [SerializeField] private float _carryingCapacityModifier = 1f;
+
     #region  Getters
     public float Health { get { return _health; } }
     public float BaseHealth { get { return _maxHealth; } }
@@ -186,9 +192,13 @@ public class Player : MonoBehaviour
     public PlayerPickaxe Pickaxe { get { return _playerPickaxe; } }
     public Dictionary<int, float> Inventory { get { return _inventory; } }
 
+    public float TotalItemWeight { get { return _inventory.Sum(item => item.Value); } }
+    public float CarryingCapacity { get { return _carryingCapacity * _carryingCapacityModifier; } }
+
     public bool IsSelectedObjectInteractable() => SelectedObject.CompareTag(INTERACTABLE_TAG);
     public bool IsSelectedObjectPickable() => SelectedObject.CompareTag(PICKABLE_TAG);
     public bool IsSelectedObjectMineable() => SelectedObject.CompareTag(MINEABLE_TAG);
+    public bool ShouldDisplayTargetName() => IsSelectedObjectInteractable() || IsSelectedObjectMineable() || IsSelectedObjectPickable();
     #endregion
 
     private void Awake()
@@ -204,8 +214,6 @@ public class Player : MonoBehaviour
 
         TimeToNextSwing = _timeBetweenSwings;
         _playerPickaxe.ChangePickaxe(_startingPickaxe);
-
-        PlayerController.OnItemPickup += CalculateScore;
     }
 
     private void Update()
@@ -367,6 +375,8 @@ public class Player : MonoBehaviour
         PlayerController.OnPlayerHealthRestored?.Invoke();
     }
 
+    public bool CanPickUpItem(float newItemWeight) => TotalItemWeight + newItemWeight <= CarryingCapacity;
+
     public void AddItemToInventory(Item item)
     {
         if (_inventory.ContainsKey(item.ItemId))
@@ -375,12 +385,7 @@ public class Player : MonoBehaviour
             _inventory.Add(item.ItemId, item.Weight);
 
         //todo delete this code once game manager is implemented
-        CurrentScore += item.Weight * item.BaseValue;
-    }
-
-    public void CalculateScore()
-    {
-        // todo: calculating score
+        CurrentScore += item.Value;
     }
 
     public void AddMinedObjectToTracker()

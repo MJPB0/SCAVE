@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: Gold Ore Nugget
   m_EditorClassIdentifier: 
   _id: 2
-  _unitWeight: 0
   _itemMeshes:
   - {fileID: 4300000, guid: 9890153e6e65023439327d96085b88bc, type: 3}
   - {fileID: 4300000, guid: efd9a683f7ac81048922b0a9e35134f3, type: 3}
   - {fileID: 4300000, guid: 3fb396fa24c454046b58bdf27a17e3b0, type: 3}
-  Value: 1
+  _icon: {fileID: 21300066, guid: bb76618f4bae74c83b9d6654d0b2a47e, type: 3}
+  _name: Gold Ore Nugget
+  _price: 15

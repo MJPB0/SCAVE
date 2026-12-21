@@ -1,6 +1,9 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Linq;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -40,30 +43,18 @@ public class GameUI : MonoBehaviour
     [SerializeField] private GameObject _pickaxePanel;
 
     [Space]
-    [SerializeField] private Text _ironWeight;
-    [SerializeField] private Text _goldWeight;
-    [SerializeField] private Text _coalWeight;
-    [SerializeField] private Text _emeraldWeight;
+    [SerializeField] private Text _inventoryWeightCapacityText;
+    [SerializeField] private Slider _inventoryWeightCapacitySlider;
 
     [Space]
-    [SerializeField] private Text _scoreValue;
-
-    [Space]
-    [SerializeField] private Text _healthValue;
-    [SerializeField] private Text _healthRegenerationValue;
-    [SerializeField] private Text _staminaValue;
-    [SerializeField] private Text _staminaRegenerationValue;
-    [SerializeField] private Text _strengthValue;
-    [SerializeField] private Text _perksValue;
-    [SerializeField] private Text _reachValue;
-    [SerializeField] private Text _movementSpeedValue;
-    [SerializeField] private Text _jumpForceValue;
+    [SerializeField] private GameObject _inventoryList;
+    [SerializeField] private GameObject _inventoryElement;
 
     [Header("UnityEngine.Debug")]
-    [SerializeField] private bool _showDebug;
+    [SerializeField] private bool _isDebugVisible;
+    [SerializeField] private GameObject _debugPanel;
     [SerializeField] private Text _selectedObject;
     [SerializeField] private Text _canSwing;
-    [SerializeField] private Text _isSwinging;
     [SerializeField] private Text _canStand;
     [SerializeField] private Text _isCrouching;
     [SerializeField] private Text _canSprint;
@@ -89,6 +80,7 @@ public class GameUI : MonoBehaviour
         PlayerController.OnPickaxeChange += UpdatePickaxeInfo;
 
         PlayerController.OnInventoryToggle += ToggleInventory;
+        PlayerController.OnDebugToggle += ToggleDebug;
 
         SlidersSetup();
         UpdateSwingTimeProgressBar();
@@ -99,10 +91,10 @@ public class GameUI : MonoBehaviour
 
     private void Update()
     {
-        if (_showDebug)
-            PlayerDebug();
         if (_isInventoryVisible)
-            UpdatePlayerInfo();
+            UpdateInventory();
+        if (_isDebugVisible)
+            UpdatePlayerDebug();
         UpdatePlayerTarget();
     }
 
@@ -110,19 +102,66 @@ public class GameUI : MonoBehaviour
     {
         if (_isInventoryVisible)
         {
-            _inventoryPanel.SetActive(false);
-            _pickaxePanel.SetActive(false);
+            _inventoryPanel.gameObject.SetActive(false);
+            _pickaxePanel.gameObject.SetActive(false);
             _isInventoryVisible = false;
         }
         else
         {
-            _inventoryPanel.SetActive(true);
-            _pickaxePanel.SetActive(true);
+            _inventoryPanel.gameObject.SetActive(true);
+            _pickaxePanel.gameObject.SetActive(true);
             _isInventoryVisible = true;
         }
     }
 
-    private void PlayerDebug()
+    private void ToggleDebug()
+    {
+        if (_isDebugVisible)
+        {
+            _debugPanel.gameObject.SetActive(false);
+            _isDebugVisible = false;
+        }
+        else
+        {
+            _debugPanel.gameObject.SetActive(true);
+            _isDebugVisible = true;
+        }
+    }
+
+    private void UpdateInventory()
+    {
+        UpdateInventoryResources();
+        UpdateInventoryCarryWeight();
+    }
+
+    private void UpdateInventoryResources()
+    {
+        InventoryElement[] inventoryElements = _inventoryList.GetComponentsInChildren<InventoryElement>();
+
+        foreach (var (itemId, totalWeight) in _player.Inventory)
+        {
+            InventoryElement inventoryElement = Array.Find(inventoryElements, element => element.Id == itemId);
+            Item inventoryItem = GameManager.Instance.GetItemById(itemId);
+
+            if (!inventoryElement)
+            {
+                GameObject inventoryElementGameObject = Instantiate(_inventoryElement, _inventoryList.transform);
+                inventoryElement = inventoryElementGameObject.GetComponent<InventoryElement>();
+            }
+
+            if (inventoryElement.ShouldUpdate(totalWeight))
+                inventoryElement.SetValues(inventoryItem, totalWeight);
+        }
+    }
+
+    private void UpdateInventoryCarryWeight()
+    {
+        _inventoryWeightCapacitySlider.maxValue = _player.CarryingCapacity;
+        _inventoryWeightCapacitySlider.value = _player.TotalItemWeight;
+        _inventoryWeightCapacityText.text = $"{_player.TotalItemWeight} / {_player.CarryingCapacity} KG";
+    }
+
+    private void UpdatePlayerDebug()
     {
         _selectedObject.text = $"selected object: {_player.SelectedObject}";
         _canSwing.text = $"can swing: {_player.CanSwing}";
@@ -141,43 +180,25 @@ public class GameUI : MonoBehaviour
 
     private void UpdatePlayerTarget()
     {
-        if (_player.SelectedObject && _player.SelectedObject.TryGetComponent(out Interactable target))
-        {
-            _targetNameText.text = target.Name;
-            _targetNameText.gameObject.SetActive(true);
-
-            UpdateTargetHealthSlider();
-            UpdateTargetInteractionTip();
-        }
-        else
+        if (!_player.SelectedObject || !_player.ShouldDisplayTargetName())
         {
             _targetNameText.gameObject.SetActive(false);
             _targetHealthSlider.gameObject.SetActive(false);
             _targetInteractionTipParent.gameObject.SetActive(false);
+
+            return;
         }
-    }
 
-    private void UpdatePlayerInfo()
-    {
-        Dictionary<int, float> inv = _player.Inventory;
+        if (_player.SelectedObject.TryGetComponent(out Interactable interactableTarget))
+            _targetNameText.text = interactableTarget.Name;
+        else if (_player.SelectedObject.TryGetComponent(out Item itemTarget))
+            _targetNameText.text = itemTarget.Name;
 
-        //todo restructure this when game manager is introduced
-        _coalWeight.text = $"{(inv.ContainsKey(0) ? inv[0] : 0).ToString("F2")}kg";
-        _ironWeight.text = $"{(inv.ContainsKey(1) ? inv[1] : 0).ToString("F2")}kg";
-        _goldWeight.text = $"{(inv.ContainsKey(2) ? inv[2] : 0).ToString("F2")}kg";
-        _emeraldWeight.text = $"{(inv.ContainsKey(3) ? inv[3] : 0).ToString("F2")}kg";
 
-        _scoreValue.text = _player.CurrentScore.ToString("F2");
+        _targetNameText.gameObject.SetActive(true);
 
-        _healthValue.text = $"{_player.BaseHealth} + {_player.MaxHealth - _player.BaseHealth} - {_player.MaxHealth}";
-        _healthRegenerationValue.text = $"{_player.BaseHealthRegenerationRate} + {_player.HealthRegenerationRate - _player.BaseHealthRegenerationRate} - {_player.HealthRegenerationRate}";
-        _staminaValue.text = $"{_player.BaseStamina} + {_player.MaxStamina - _player.BaseStamina} - {_player.MaxStamina}";
-        _staminaRegenerationValue.text = $"{_player.BaseStaminaRegenerationRate} + {_player.StaminaRegenerationRate - _player.BaseStaminaRegenerationRate} - {_player.StaminaRegenerationRate}";
-        _strengthValue.text = $"{_player.BaseStrength} + {_player.Strength - _player.BaseStrength} - {_player.Strength}";
-        _perksValue.text = $"{_player.BasePerksAmount} + {_player.PerksMaxAmount - _player.BasePerksAmount} - {_player.PerksMaxAmount}";
-        _reachValue.text = $"{_player.BaseReach} + {_player.Reach - _player.BaseReach} - {_player.Reach}";
-        _movementSpeedValue.text = $"{_player.BaseMovementSpeed} + {_player.MovementSpeed - _player.BaseMovementSpeed} - {_player.MovementSpeed}";
-        _jumpForceValue.text = $"{_player.BaseJumpForce} + {_player.JumpForce - _player.BaseJumpForce} - {_player.JumpForce}";
+        UpdateTargetHealthSlider();
+        UpdateTargetInteractionTip();
     }
 
     private void SlidersSetup()
