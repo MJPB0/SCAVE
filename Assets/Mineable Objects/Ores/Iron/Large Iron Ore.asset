@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Large Iron Ore
   m_EditorClassIdentifier: 
   _maxHealth: 100
-  _pickaxeTierRequired: 0
+  _pickaxeTierRequired: 1
   _material: {fileID: 2100000, guid: ba912efe1939d5f4b9a5575513c6d4cc, type: 2}
   _meshes:
   - {fileID: 4300000, guid: 8ca789ef336aa9546ad5c2d1f9f8182e, type: 3}

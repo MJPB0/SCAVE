@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Unpolished Ruby
   m_EditorClassIdentifier: 
   _maxHealth: 100
-  _pickaxeTierRequired: 0
+  _pickaxeTierRequired: 3
   _material: {fileID: 2100000, guid: 532cd1d522354ae4986667a63261ceac, type: 2}
   _meshes:
   - {fileID: 4300000, guid: 663a05c85360a6a45b970ecc9eac5e5e, type: 3}

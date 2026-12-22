@@ -10,6 +10,7 @@ public class PlayerController : MonoBehaviour
     public static UnityAction OnPickaxeSwing;
     public static UnityAction OnSwingTimeChanged;
     public static UnityAction OnPickaxeHit;
+    public static UnityAction OnPickaxeSwingEnd;
     public static UnityAction OnPickaxeChange;
     public static UnityAction OnObjectMined;
 
@@ -24,6 +25,7 @@ public class PlayerController : MonoBehaviour
     public static UnityAction OnPlayerStaminaRestored;
 
     public static UnityAction OnInventoryToggle;
+    public static UnityAction OnDebugToggle;
     #endregion
 
     public PlayerActions Controls { get; private set; }
@@ -88,6 +90,7 @@ public class PlayerController : MonoBehaviour
         Controls.Gameplay.Pickup.performed += ctx => TryPickingUpItem();
 
         Controls.Gameplay.Inventory.performed += ctx => OnInventoryToggle?.Invoke();
+        Controls.Gameplay.Debug.performed += ctx => OnDebugToggle?.Invoke();
     }
 
     private void Start()
@@ -190,14 +193,14 @@ public class PlayerController : MonoBehaviour
 
         if (!_player.SelectedObject.TryGetComponent<Item>(out Item item)) return;
 
-        if (item.IsPickable)
+        if (item.IsPickable && _player.CanPickUpItem(item.Weight))
         {
             _player.AddItemToInventory(item);
             OnItemPickup?.Invoke();
             Destroy(item.gameObject);
         }
         else
-            Debug.Log($"Can't pick up {gameObject.name}!");
+            Debug.Log($"Can't pick up {item.gameObject.name}!");
     }
 
     private void SwingPickaxe()
@@ -205,6 +208,7 @@ public class PlayerController : MonoBehaviour
         if (!_player.CanSwing || _player.Stamina < _player.SwingStaminaLoss) return;
 
         _player.CanSwing = false;
+        _player.IsSwinging = true;
         _player.ReduceStamina(_player.SwingStaminaLoss);
 
         OnPickaxeSwing?.Invoke();
@@ -233,6 +237,12 @@ public class PlayerController : MonoBehaviour
         var mineable = _objectToHit.GetComponent<MineableObject>();
         mineable.Mine(_player.Pickaxe.Damage + _player.Strength, _player.transform.position, _objectHitPos);
         StartCoroutine(mineable.ImpactParticles());
+    }
+
+    public void PickaxeSwingEnd()
+    {
+        _player.IsSwinging = false;
+        OnPickaxeSwingEnd?.Invoke();
     }
 
     public void ObjectMined()

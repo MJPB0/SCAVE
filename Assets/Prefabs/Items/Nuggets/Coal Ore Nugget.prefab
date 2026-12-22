@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 1523377442834291353}
   - component: {fileID: 2718382550439763201}
   - component: {fileID: 1923605776513453440}
-  - component: {fileID: 5879003860012746609}
   m_Layer: 7
   m_Name: Coal Ore Nugget
   m_TagString: Pickable
@@ -765,20 +764,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &5879003860012746609
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5878020293945260852}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a5013d8c8202f0e40972abd15be17431, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  _name: Coal Ore Nugget
-  _shouldDisplayTargetInfo: 1
 --- !u!1 &6929685480433802554
 GameObject:
   m_ObjectHideFlags: 0

@@ -7,3 +7,4 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
+[Warning] Evict-before-extend: reclaimed cold content for 2401180-byte alloc

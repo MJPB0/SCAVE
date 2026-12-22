@@ -245,12 +245,6 @@ AnimatorController:
   m_Name: Pickaxe Animation Controller
   serializedVersion: 6
   m_AnimatorParameters:
-  - m_Name: objectSelected
-    m_Type: 4
-    m_DefaultFloat: 0
-    m_DefaultInt: 0
-    m_DefaultBool: 0
-    m_Controller: {fileID: 9100000}
   - m_Name: pickaxeSwung
     m_Type: 4
     m_DefaultFloat: 0
@@ -259,6 +253,12 @@ AnimatorController:
     m_Controller: {fileID: 9100000}
   - m_Name: swingAnimation
     m_Type: 3
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+    m_Controller: {fileID: 9100000}
+  - m_Name: objectSelected
+    m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 0

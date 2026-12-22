@@ -122,7 +122,7 @@ public class MineableObject : MonoBehaviour
         {
             for (int j = 0; j < itemDrops.Count; j++)
             {
-                float itemScale = sizeMultiplier * Random.Range(.5f, 1.5f);
+                float itemWeight = sizeMultiplier * Random.Range(.5f, 1.5f);
                 float chance = Random.Range(0f, 1f);
 
                 if (chance < 1 - itemDropChances[j]) continue;
@@ -140,7 +140,7 @@ public class MineableObject : MonoBehaviour
                 //Add force to the item
                 instance.GetComponent<Rigidbody>().AddForce(force);
                 //Set variable values of the item
-                instance.GetComponent<Item>().Setup(true, itemScale);
+                instance.GetComponent<Item>().Setup(true, itemWeight);
             }
         }
     }

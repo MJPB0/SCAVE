@@ -7,6 +7,7 @@ public class PlayerPickaxe : MonoBehaviour
 {
     private const string OBJECT_SELECTED = "objectSelected";
     private const string PICKAXE_SWUNG = "pickaxeSwung";
+    private const string PICKAXE_SWING_END = "pickaxeSwingEnd";
     private const string SWING_ANIMATION = "swingAnimation";
 
     [SerializeField] private int _tier;
@@ -31,12 +32,10 @@ public class PlayerPickaxe : MonoBehaviour
         _playerController = GetComponentInParent<PlayerController>();
     }
 
-    //Changes player's current pickaxe to the passed one 
     public void ChangePickaxe(PickaxeScriptableObject newPickaxe)
     {
         if (newPickaxe == _pickaxeSO) return;
 
-        //set new pickaxe's values
         _pickaxeSO = newPickaxe;
         _tier = _pickaxeSO.Tier;
         _damage = _pickaxeSO.Damage;
@@ -56,6 +55,7 @@ public class PlayerPickaxe : MonoBehaviour
     {
         _animationController.SetBool(PICKAXE_SWUNG, true);
         _animationController.SetBool(OBJECT_SELECTED, hitTarget);
+
         if (hitTarget)
             _animationController.SetInteger(SWING_ANIMATION, Random.Range(0, _swingHitAnimations.Length));
         else
@@ -71,5 +71,10 @@ public class PlayerPickaxe : MonoBehaviour
     {
         ResetAnimatorParameters();
         _playerController.PickaxeHit();
+    }
+
+    public void PickaxeSwingEnd()
+    {
+        _playerController.PickaxeSwingEnd();
     }
 }
