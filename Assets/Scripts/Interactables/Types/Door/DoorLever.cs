@@ -4,7 +4,8 @@ using UnityEngine;
 
 public class DoorLever : Interactable
 {
-    private const string PULL_LEVER = "pullLever";
+    private const string LEVER_DOWN = "leverDown";
+    private const string LEVER_UP = "leverUp";
 
     [SerializeField] private OpenDoorInteractable _door;
 
@@ -21,6 +22,15 @@ public class DoorLever : Interactable
 
     private void PullLever()
     {
-        animator.SetBool(PULL_LEVER, !_door.IsOpen);
+        if (animator.GetBool(LEVER_DOWN))
+        {
+            animator.SetBool(LEVER_UP, true);
+            animator.SetBool(LEVER_DOWN, false);
+        }
+        else
+        {
+            animator.SetBool(LEVER_UP, false);
+            animator.SetBool(LEVER_DOWN, true);
+        }
     }
 }
