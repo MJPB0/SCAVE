@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class Item : MonoBehaviour
@@ -27,8 +28,10 @@ public class Item : MonoBehaviour
 
     private void Awake()
     {
-        GetComponentInChildren<MeshRenderer>().material = _itemSO.MeshMaterial;
-        GetComponent<MeshCollider>().sharedMesh = _itemSO.RandomMesh;
+        if (_itemSO.MeshMaterial)
+            GetComponentInChildren<MeshRenderer>().material = _itemSO.MeshMaterial;
+        if (_itemSO.ItemMeshes.Count() > 0)
+            GetComponentInChildren<MeshCollider>().sharedMesh = _itemSO.RandomMesh;
         GetComponentInChildren<MeshFilter>().mesh = _itemSO.RandomMesh;
     }
 

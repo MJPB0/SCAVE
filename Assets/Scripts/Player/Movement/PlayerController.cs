@@ -120,7 +120,7 @@ public class PlayerController : MonoBehaviour
 
         Color rayColor = Color.red;
         _player.SelectedObject = null;
-        _player.SelectedObject = Physics.Raycast(originRay, _camera.transform.forward, out RaycastHit hit, raycastLength) ? hit.collider.gameObject : null;
+        _player.SelectedObject = Physics.Raycast(originRay, _camera.transform.forward, out RaycastHit hit, raycastLength) ? hit.collider.transform.parent.gameObject : null;
 
         if (_player.SelectedObject && _player.IsSelectedObjectMineable())
         {

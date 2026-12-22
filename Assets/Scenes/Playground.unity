@@ -595,13 +595,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1896695256}
     m_Modifications:
+    - target: {fileID: 3568202353510720416, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7227405882598322661, guid: d60b1c7b3f7a4e349be2d980d3434d4a, type: 3}
+    - target: {fileID: 3568202353510720417, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 3568202354610985728, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7227405882598322661, guid: d60b1c7b3f7a4e349be2d980d3434d4a, type: 3}
     - target: {fileID: 3568202354610985729, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3568202354610985729, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.4499998
       objectReference: {fileID: 0}
     - target: {fileID: 3568202354610985729, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -641,7 +653,7 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 3568202354610985742, guid: 38d8e6a1bb699c143920aa422f435fc4, type: 3}
       propertyPath: m_Name
-      value: Small Diamond Ore
+      value: Small Diamond Vein
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1532,11 +1544,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: ba5d7ee987a882e4f984a9cd50ad55a5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.0582228
+      value: 3.9739056
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: ba5d7ee987a882e4f984a9cd50ad55a5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.8472166
+      value: -4.1700006
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: ba5d7ee987a882e4f984a9cd50ad55a5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1588,6 +1600,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1245556266}
     m_Modifications:
+    - target: {fileID: 4564429449009168106, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 4564429449009168107, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -4446465421643400144, guid: ea3c4997c5c7eaf42bb3fe99fccd7188, type: 3}
+    - target: {fileID: 4564429450000175836, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -4446465421643400144, guid: ea3c4997c5c7eaf42bb3fe99fccd7188, type: 3}
     - target: {fileID: 4564429450000175837, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -1598,7 +1622,7 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 4564429450000175838, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
       propertyPath: m_Name
-      value: Ruby Ore
+      value: Ruby Vein
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1606,7 +1630,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.04721594
+      value: 0.40278387
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 9f8ceae01426e084b850dfa15c6feec7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2109,13 +2133,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1896695256}
     m_Modifications:
+    - target: {fileID: 4564429449009168106, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 4564429449009168107, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7227405882598322661, guid: d60b1c7b3f7a4e349be2d980d3434d4a, type: 3}
+    - target: {fileID: 4564429450000175836, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7227405882598322661, guid: d60b1c7b3f7a4e349be2d980d3434d4a, type: 3}
     - target: {fileID: 4564429450000175837, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
       propertyPath: impactParticles
       value: 
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 4564429450000175838, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
       propertyPath: m_Name
-      value: Diamond Ore
+      value: Diamond Vein
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2123,7 +2159,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.4499998
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 923f5fb71d1ed6a48a51b6a2f92bdd9d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2209,9 +2245,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1245556266}
     m_Modifications:
+    - target: {fileID: 2679075826372740774, guid: 8d5413cf277c3cb44a0da937936ddc26, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 2679075826372740775, guid: 8d5413cf277c3cb44a0da937936ddc26, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -4446465421643400144, guid: ea3c4997c5c7eaf42bb3fe99fccd7188, type: 3}
     - target: {fileID: 2679075827250199026, guid: 8d5413cf277c3cb44a0da937936ddc26, type: 3}
       propertyPath: m_Name
-      value: Large Ruby Ore
+      value: Large Ruby Vein
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: 8d5413cf277c3cb44a0da937936ddc26, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2219,7 +2263,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: 8d5413cf277c3cb44a0da937936ddc26, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.04721594
+      value: 0.40278387
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: 8d5413cf277c3cb44a0da937936ddc26, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2864,11 +2908,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: 7ce448188602f8d44a8e01d3c8ad73aa, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.62952554
+      value: 3.224
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: 7ce448188602f8d44a8e01d3c8ad73aa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.8472166
+      value: -4.1700006
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: 7ce448188602f8d44a8e01d3c8ad73aa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4389,6 +4433,33 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1333455674 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7068860596712024818, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+  m_PrefabInstance: {fileID: 8608836051210126212}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1333455676
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333455674}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
 --- !u!1 &1337799862
 GameObject:
   m_ObjectHideFlags: 0
@@ -7437,11 +7508,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: ef394cef7461b024bbe8301d09724461, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.62952554
+      value: 2.5452082
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: ef394cef7461b024bbe8301d09724461, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.8472166
+      value: -4.1700006
       objectReference: {fileID: 0}
     - target: {fileID: 8977231212995414575, guid: ef394cef7461b024bbe8301d09724461, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7718,13 +7789,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1245556266}
     m_Modifications:
+    - target: {fileID: 3568202353510720416, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -4446465421643400144, guid: ea3c4997c5c7eaf42bb3fe99fccd7188, type: 3}
+    - target: {fileID: 3568202353510720417, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 3568202354610985728, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: -4446465421643400144, guid: ea3c4997c5c7eaf42bb3fe99fccd7188, type: 3}
     - target: {fileID: 3568202354610985729, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.08
       objectReference: {fileID: 0}
     - target: {fileID: 3568202354610985729, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.04721594
+      value: 0.40278387
       objectReference: {fileID: 0}
     - target: {fileID: 3568202354610985729, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7768,7 +7851,7 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 3568202354610985742, guid: dcd9581c2cb476c479c7321f598241c9, type: 3}
       propertyPath: m_Name
-      value: Small Ruby Ore
+      value: Small Ruby Vein
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7919,9 +8002,17 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.22
       objectReference: {fileID: 0}
+    - target: {fileID: 2679075826372740774, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 2679075826372740775, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7227405882598322661, guid: d60b1c7b3f7a4e349be2d980d3434d4a, type: 3}
     - target: {fileID: 2679075827250199026, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
       propertyPath: m_Name
-      value: Large Diamond Ore
+      value: Large Diamond Vein
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7929,7 +8020,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.4499998
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7963,6 +8054,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2679075827250199028, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 7227405882598322661, guid: d60b1c7b3f7a4e349be2d980d3434d4a, type: 3}
     - target: {fileID: 2679075827250199029, guid: e4e151adbccddf64e8a6d1f23b5f6c91, type: 3}
       propertyPath: impactParticles
       value: 
@@ -10037,11 +10132,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 968344638834342932, guid: 249e4d7046ab06a4582afdacc8213bad, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.514
+      value: 1.4016826
       objectReference: {fileID: 0}
     - target: {fileID: 968344638834342932, guid: 249e4d7046ab06a4582afdacc8213bad, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.8400002
+      value: -1.1627841
       objectReference: {fileID: 0}
     - target: {fileID: 968344638834342932, guid: 249e4d7046ab06a4582afdacc8213bad, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10077,7 +10172,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8071802800179038878, guid: 249e4d7046ab06a4582afdacc8213bad, type: 3}
       propertyPath: m_Name
-      value: Iron Ore Nugget
+      value: Iron Ore
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}
@@ -10100,8 +10195,12 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 816266905773654179, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
       propertyPath: m_Name
-      value: Large Iron Ore
+      value: Large Iron Vein
       objectReference: {fileID: 0}
+    - target: {fileID: 816266905773654184, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
     - target: {fileID: 816266905773654188, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
       propertyPath: m_RootOrder
       value: 2
@@ -10112,11 +10211,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 816266905773654188, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.64
       objectReference: {fileID: 0}
     - target: {fileID: 816266905773654188, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.86
+      value: -5.82
       objectReference: {fileID: 0}
     - target: {fileID: 816266905773654188, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10154,6 +10253,38 @@ PrefabInstance:
       propertyPath: impactParticles
       value: 
       objectReference: {fileID: 5858381279048355248}
+    - target: {fileID: 816266906699619388, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 8e409a81201666b47af04f1cae2f5019, type: 3}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3822870603811281045, guid: 090500e8592660b41b8115fdeffbdcb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10167,6 +10298,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 67297859}
     m_Modifications:
+    - target: {fileID: 1025115881987462759, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 663a05c85360a6a45b970ecc9eac5e5e, type: 3}
+    - target: {fileID: 1025115883458667072, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: b1209bb098af8f34ba581c864f883f89, type: 3}
     - target: {fileID: 1025115883458667073, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -10177,15 +10316,27 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 1025115883458667074, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_Name
-      value: Small Coal Ore
+      value: Small Coal Vein
       objectReference: {fileID: 0}
     - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_RootOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.96
+      value: -6.82
       objectReference: {fileID: 0}
     - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10193,7 +10344,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.09
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10222,6 +10373,14 @@ PrefabInstance:
     - target: {fileID: 1025115883458667075, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9112875491570138358, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
+    - target: {fileID: 9112875491570138358, guid: 87e58909466868b43b0feaacdfad6602, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10236,9 +10395,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1591602836}
     m_Modifications:
+    - target: {fileID: 2679075826372740774, guid: 2207c25f080259c479723144acfd3582, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 170c2eb0a8d0fe842bc977326b7ba76d, type: 2}
+    - target: {fileID: 2679075826372740775, guid: 2207c25f080259c479723144acfd3582, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4082632398740037069, guid: b96d6b76104397147814719bcc40eec6, type: 3}
     - target: {fileID: 2679075827250199026, guid: 2207c25f080259c479723144acfd3582, type: 3}
       propertyPath: m_Name
-      value: Large Emerald Ore
+      value: Large Emerald Vein
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: 2207c25f080259c479723144acfd3582, type: 3}
       propertyPath: m_RootOrder
@@ -10250,7 +10417,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: 2207c25f080259c479723144acfd3582, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.4499998
       objectReference: {fileID: 0}
     - target: {fileID: 2679075827250199027, guid: 2207c25f080259c479723144acfd3582, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10284,6 +10451,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2679075827250199028, guid: 2207c25f080259c479723144acfd3582, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4082632398740037069, guid: b96d6b76104397147814719bcc40eec6, type: 3}
     - target: {fileID: 2679075827250199029, guid: 2207c25f080259c479723144acfd3582, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -10370,13 +10541,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 81633670}
     m_Modifications:
+    - target: {fileID: 3118382023250270743, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300002, guid: a7d8b4930aed6ec4c9fa956479d8716a, type: 3}
     - target: {fileID: 3118382023329298028, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3118382023329298028, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.429999
+      value: -1.23
       objectReference: {fileID: 0}
     - target: {fileID: 3118382023329298028, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10384,7 +10559,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3118382023329298028, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.86
+      value: -5.89
       objectReference: {fileID: 0}
     - target: {fileID: 3118382023329298028, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10416,7 +10591,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3118382023329298029, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: m_Name
-      value: Large Gold Ore
+      value: Large Gold Vein
       objectReference: {fileID: 0}
     - target: {fileID: 3118382023329298030, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
       propertyPath: maxHealth
@@ -10426,6 +10601,18 @@ PrefabInstance:
       propertyPath: impactParticles
       value: 
       objectReference: {fileID: 5858381279048355248}
+    - target: {fileID: 3118382023329298031, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: e89095c137dab3e468a7844cce629d70, type: 3}
+    - target: {fileID: 4212555429821663666, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
+    - target: {fileID: 4212555429821663666, guid: f34deffe10c635f4998041bc6e03f137, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10496,6 +10683,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 67297859}
     m_Modifications:
+    - target: {fileID: 1349244995070634988, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
+    - target: {fileID: 1349244995070634988, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3522773606482841956, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: b1209bb098af8f34ba581c864f883f89, type: 3}
     - target: {fileID: 3522773606482841957, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -10506,7 +10705,7 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 3522773606482841958, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: m_Name
-      value: Large Coal Ore
+      value: Large Coal Vein
       objectReference: {fileID: 0}
     - target: {fileID: 3522773606482841959, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: m_RootOrder
@@ -10514,7 +10713,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3522773606482841959, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.96
+      value: -6.7
       objectReference: {fileID: 0}
     - target: {fileID: 3522773606482841959, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10522,7 +10721,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3522773606482841959, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.86
+      value: -5.64
       objectReference: {fileID: 0}
     - target: {fileID: 3522773606482841959, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10552,6 +10751,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3522773606918885443, guid: 88c89adf8ed3e4649af5d5d3f24a3b98, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 663a05c85360a6a45b970ecc9eac5e5e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10565,6 +10768,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1591602836}
     m_Modifications:
+    - target: {fileID: 3568202354610985728, guid: 5b028f92d3e094c4692fc319688d4068, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4082632398740037069, guid: b96d6b76104397147814719bcc40eec6, type: 3}
     - target: {fileID: 3568202354610985729, guid: 5b028f92d3e094c4692fc319688d4068, type: 3}
       propertyPath: m_RootOrder
       value: 0
@@ -10575,7 +10782,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3568202354610985729, guid: 5b028f92d3e094c4692fc319688d4068, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 3568202354610985729, guid: 5b028f92d3e094c4692fc319688d4068, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10619,7 +10826,7 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 3568202354610985742, guid: 5b028f92d3e094c4692fc319688d4068, type: 3}
       propertyPath: m_Name
-      value: Small Emerald Ore
+      value: Small Emerald Vein
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10648,7 +10855,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3819177532989640659, guid: 59750e110d6da4e42be0166e0e4ea477, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 2.3
       objectReference: {fileID: 0}
     - target: {fileID: 3819177532989640659, guid: 59750e110d6da4e42be0166e0e4ea477, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10656,7 +10863,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3819177532989640659, guid: 59750e110d6da4e42be0166e0e4ea477, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 3819177532989640659, guid: 59750e110d6da4e42be0166e0e4ea477, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10761,6 +10968,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1591602836}
     m_Modifications:
+    - target: {fileID: 4564429449009168108, guid: 13f64d393aca8e44490de9beac3cba23, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175837, guid: 13f64d393aca8e44490de9beac3cba23, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -10771,7 +10982,7 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 4564429450000175838, guid: 13f64d393aca8e44490de9beac3cba23, type: 3}
       propertyPath: m_Name
-      value: Emerald Ore
+      value: Emerald Vein
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 13f64d393aca8e44490de9beac3cba23, type: 3}
       propertyPath: m_RootOrder
@@ -10783,7 +10994,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 13f64d393aca8e44490de9beac3cba23, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.4499998
       objectReference: {fileID: 0}
     - target: {fileID: 4564429450000175839, guid: 13f64d393aca8e44490de9beac3cba23, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10832,11 +11043,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5334276925740973888, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: m_Name
-      value: Iron Ore
+      value: Iron Vein
       objectReference: {fileID: 0}
     - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: m_RootOrder
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1
       objectReference: {fileID: 0}
     - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10844,11 +11067,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.64
       objectReference: {fileID: 0}
     - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.15487361
+      value: -0.57
       objectReference: {fileID: 0}
     - target: {fileID: 5334276925740973891, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10878,6 +11101,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5334276925740973892, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
     - target: {fileID: 5334276925740973893, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -10886,6 +11113,42 @@ PrefabInstance:
       propertyPath: impactParticles
       value: 
       objectReference: {fileID: 5858381279048355248}
+    - target: {fileID: 5334276926779790334, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 8e409a81201666b47af04f1cae2f5019, type: 3}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7648826413453032726, guid: 9ea13d1a179a8cd409cbff234ab34860, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10919,6 +11182,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 67297859}
     m_Modifications:
+    - target: {fileID: 5014692040898531138, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
+    - target: {fileID: 5014692040898531138, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950314714138330788, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 663a05c85360a6a45b970ecc9eac5e5e, type: 3}
+    - target: {fileID: 6950314714173494420, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: b1209bb098af8f34ba581c864f883f89, type: 3}
     - target: {fileID: 6950314714173494421, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -10929,15 +11208,27 @@ PrefabInstance:
       objectReference: {fileID: 5858381279048355248}
     - target: {fileID: 6950314714173494422, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: m_Name
-      value: Coal Ore
+      value: Coal Vein
       objectReference: {fileID: 0}
     - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: m_RootOrder
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.96
+      value: -6.99
       objectReference: {fileID: 0}
     - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10945,7 +11236,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.15487361
+      value: -1.08
       objectReference: {fileID: 0}
     - target: {fileID: 6950314714173494423, guid: 63092b8a7c9a65b43a865ab59471bb9b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10988,17 +11279,33 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 81633670}
     m_Modifications:
+    - target: {fileID: 7517275046597733499, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300002, guid: a7d8b4930aed6ec4c9fa956479d8716a, type: 3}
     - target: {fileID: 7517275047498676064, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: m_Name
-      value: Small Gold Ore
+      value: Small Gold Vein
       objectReference: {fileID: 0}
     - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: m_RootOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.43
+      value: -0.25
       objectReference: {fileID: 0}
     - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: m_LocalPosition.y
@@ -11006,7 +11313,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.09
+      value: 2.17
       objectReference: {fileID: 0}
     - target: {fileID: 7517275047498676065, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11036,6 +11343,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7517275047498676066, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: e89095c137dab3e468a7844cce629d70, type: 3}
     - target: {fileID: 7517275047498676067, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
       propertyPath: maxHealth
       value: 100
@@ -11044,6 +11355,14 @@ PrefabInstance:
       propertyPath: impactParticles
       value: 
       objectReference: {fileID: 5858381279048355248}
+    - target: {fileID: 8938278350563667764, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
+    - target: {fileID: 8938278350563667764, guid: 232de8cb73fce0c4291ed2e8e7abd3f3, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11063,11 +11382,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2426165164378830812, guid: 6a60abf7fe175594caa220d8da031f2c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.4
+      value: 2.3156826
       objectReference: {fileID: 0}
     - target: {fileID: 2426165164378830812, guid: 6a60abf7fe175594caa220d8da031f2c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.8699999
+      value: -1.1927838
       objectReference: {fileID: 0}
     - target: {fileID: 2426165164378830812, guid: 6a60abf7fe175594caa220d8da031f2c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11103,7 +11422,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6692337966150910294, guid: 6a60abf7fe175594caa220d8da031f2c, type: 3}
       propertyPath: m_Name
-      value: Gold Ore Nugget
+      value: Gold Ore
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}
@@ -11125,11 +11444,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3235380999484853694, guid: 77c8852094674764793610353b359432, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0043172836
+      value: 1.92
       objectReference: {fileID: 0}
     - target: {fileID: 3235380999484853694, guid: 77c8852094674764793610353b359432, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.317216
+      value: -2.64
       objectReference: {fileID: 0}
     - target: {fileID: 3235380999484853694, guid: 77c8852094674764793610353b359432, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11165,7 +11484,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5878020293945260852, guid: 77c8852094674764793610353b359432, type: 3}
       propertyPath: m_Name
-      value: Coal Ore Nugget
+      value: Coal Ore
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}
@@ -11181,13 +11500,157 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 466472943}
     m_Modifications:
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.30969715
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.34613776
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.57208663
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.57208693
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.41559216
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.415592
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1363522261451818864, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -288.00702
+      objectReference: {fileID: 0}
+    - target: {fileID: 1818027390370314465, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1818027390370314465, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2515564344954531900, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fffb863ffa0e6b64d8ff8f503a49add0, type: 2}
+    - target: {fileID: 4643483555257917377, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4643483555257917377, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4643483555257917377, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.041116714
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.63999987
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.30886674
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.57208663
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.57208693
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.41559216
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.415592
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 6618987346613973497, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -288.00702
+      objectReference: {fileID: 0}
+    - target: {fileID: 7068860596712024818, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_Name
+      value: Body
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7589255789109768264, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534611, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_Name
-      value: Small Iron Ore
+      value: Small Iron Vein
       objectReference: {fileID: 0}
+    - target: {fileID: 8608836050223534616, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_RootOrder
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11195,19 +11658,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.14
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.09
+      value: 3.35
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7874488
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: -0.61638004
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalRotation.y
@@ -11219,7 +11682,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -76.105
       objectReference: {fileID: 0}
     - target: {fileID: 8608836050223534620, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -11237,10 +11700,17 @@ PrefabInstance:
       propertyPath: impactParticles
       value: 
       objectReference: {fileID: 5858381279048355248}
+    - target: {fileID: 8608836051350150183, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 8e409a81201666b47af04f1cae2f5019, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7068860596712024818, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1333455676}
   m_SourcePrefab: {fileID: 100100000, guid: 38f7d3f1ea1af1b40810e88628a5327b, type: 3}
 --- !u!1001 &9163295556271099954
 PrefabInstance:
@@ -11250,13 +11720,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 81633670}
     m_Modifications:
+    - target: {fileID: 3345380840500570552, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: 8e07a5166bb8e2c4bad2c315aeba73c3, type: 3}
+    - target: {fileID: 3345380840500570552, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9163295555191057004, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300002, guid: a7d8b4930aed6ec4c9fa956479d8716a, type: 3}
     - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: m_RootOrder
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.429999
+      value: -0.95
       objectReference: {fileID: 0}
     - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -11264,7 +11758,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.15487361
+      value: -1.31
       objectReference: {fileID: 0}
     - target: {fileID: 9163295556501208560, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11294,9 +11788,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9163295556501208561, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4461833983254293729, guid: e89095c137dab3e468a7844cce629d70, type: 3}
     - target: {fileID: 9163295556501208563, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: m_Name
-      value: Gold Ore
+      value: Gold Vein
       objectReference: {fileID: 0}
     - target: {fileID: 9163295556501208566, guid: 35655e390c297ed418289fa7c867ea4d, type: 3}
       propertyPath: maxHealth

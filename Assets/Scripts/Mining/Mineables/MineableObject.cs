@@ -45,7 +45,7 @@ public class MineableObject : MonoBehaviour
 
         if (_mineableSO.Mesh)
         {
-            GetComponent<MeshCollider>().sharedMesh = _mineableSO.Mesh;
+            GetComponentInChildren<MeshCollider>().sharedMesh = _mineableSO.Mesh;
             GetComponentInChildren<MeshFilter>().mesh = _mineableSO.Mesh;
         }
 
