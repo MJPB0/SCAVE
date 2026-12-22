@@ -110,7 +110,7 @@ MonoBehaviour:
   shouldDisplayTargetInfo: 1
   objectsRequiredToInteract:
   - itemId: 100
-    amount: 1
+    amount: 0.5
   requireHoldInteraction: 0
   isInteractable: 1
   canInteractOnce: 1
