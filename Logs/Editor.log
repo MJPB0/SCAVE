@@ -49930,3 +49930,158 @@ Refreshing native plugins compatible for Editor in 2.60 ms, found 3 plugins.
 [MODES] ModeService[none].LoadModes
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.225 seconds
+Domain Reload Profiling: 4502ms
+	BeginReloadAssembly (750ms)
+		DisableScriptedObjects (126ms)
+		CreateAndSetChildDomain (358ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (408ms)
+		LoadAssemblies (154ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (5ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (3226ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (214ms)
+			ProcessInitializeOnLoadAttributes (404ms)
+			ProcessInitializeOnLoadMethodAttributes (171ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (1575ms)
+	Serialization: 274ms
+		Read: 181ms, 10631200 bytes
+		Write: 93ms, 10853076 bytes
+
+Asset Pipeline Refresh (id=4e8b5bbb9f0d5c14597730f488f6f8e0): Total: 4.821 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3444 ms
+		Asset DB Callback time: managed=30 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1343 ms, compile time=2 ms, other=0 ms
+		Serialization: total=274.699 ms / 20981.4 KB (read=181.286 ms / 10382.0 KB, write=93.413 ms / 10599.4 KB)
+		Project Asset Count: scripts=2579, non-scripts=11652
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.929ms
+	ApplyChangesToAssetFolders: 0.366ms
+	Collect global state as custom dependencies: 3.165ms
+	ProcessAssetsWithTransientArtifactChanges: 0.221ms
+	CategorizeAssets: 149.823ms
+	CompileScripts: 1.501ms
+	ImportOutOfDateAssets: 3240.583ms (3233.801ms without children)
+		CollectScriptTypesHashes: 0.996ms
+		ReloadNativeAssets: 1.794ms
+		UnloadImportedAssets: 0.191ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.165ms
+		ImportSchedulerStart: 2.599ms
+	PostProcessAllAssets: 30.901ms
+		MonoPostProcessAllAssets: 30.896ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.764ms
+			SyncVS.PostprocessSyncProject 8.231ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.688ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.647ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.556ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.508ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.341ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.309ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.299ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.295ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.278ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.203ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.191ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.163ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.153ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.059ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.494ms
+	PersistCurrentRevisions: 0.297ms
+	GenerateScriptTypeHashes: 4.299ms
+	GenerateScriptTypeSerializationHashes: 8.033ms
+	Untracked: 1384.984ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            9.277 ms
+	Integration:            348.387 ms
+	Integration of assets:  0.056 ms
+	Thread Wait Time:       -0.048 ms
+	Total Operation Time:   357.673 ms
+Serialization during EnterPlayMode: 286.93 ms / 21495.2 KB (read 189.35 ms / 10645.6 KB, write 97.58 ms / 10849.7 KB)
+	DomainReload: 274.51 ms / 20980.7 KB (read 181.29 ms / 10382.0 KB, write 93.22 ms / 10598.7 KB)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Can't pick up Iron Ore Nugget(Clone)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerController:TryPickingUpItem () (at Assets/Scripts/Player/Movement/PlayerController.cs:203)
+PlayerController:<Awake>b__42_8 (UnityEngine.InputSystem.InputAction/CallbackContext) (at Assets/Scripts/Player/Movement/PlayerController.cs:90)
+UnityEngine.InputSystem.Utilities.DelegateHelpers:InvokeCallbacksSafe<UnityEngine.InputSystem.InputAction/CallbackContext> (UnityEngine.InputSystem.Utilities.CallbackArray`1<System.Action`1<UnityEngine.InputSystem.InputAction/CallbackContext>>&,UnityEngine.InputSystem.InputAction/CallbackContext,string,object) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Utilities/DelegateHelpers.cs:47)
+UnityEngine.InputSystem.InputActionState:CallActionListeners (int,UnityEngine.InputSystem.InputActionMap,UnityEngine.InputSystem.InputActionPhase,UnityEngine.InputSystem.Utilities.CallbackArray`1<System.Action`1<UnityEngine.InputSystem.InputAction/CallbackContext>>&,string) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2771)
+UnityEngine.InputSystem.InputActionState:ChangePhaseOfActionInternal (int,UnityEngine.InputSystem.InputActionState/TriggerState*,UnityEngine.InputSystem.InputActionPhase,UnityEngine.InputSystem.InputActionState/TriggerState&,bool) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2717)
+UnityEngine.InputSystem.InputActionState:ChangePhaseOfAction (UnityEngine.InputSystem.InputActionPhase,UnityEngine.InputSystem.InputActionState/TriggerState&,UnityEngine.InputSystem.InputActionPhase) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2589)
+UnityEngine.InputSystem.InputActionState:ProcessDefaultInteraction (UnityEngine.InputSystem.InputActionState/TriggerState&,int) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2131)
+UnityEngine.InputSystem.InputActionState:ProcessControlStateChange (int,int,int,double,UnityEngine.InputSystem.LowLevel.InputEventPtr) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:1695)
+UnityEngine.InputSystem.InputActionState:UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyControlStateChanged (UnityEngine.InputSystem.InputControl,double,UnityEngine.InputSystem.LowLevel.InputEventPtr,long) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:1508)
+UnityEngine.InputSystem.InputManagerStateMonitors:FireStateChangeNotificationsForDevice (int,double,UnityEngine.InputSystem.LowLevel.InputEvent*) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManagerStateMonitors.cs:293)
+UnityEngine.InputSystem.InputManagerStateMonitors:FireStateChangeNotifications (int,double,UnityEngine.InputSystem.LowLevel.InputEvent*) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManagerStateMonitors.cs:240)
+UnityEngine.InputSystem.InputManager:UpdateState (UnityEngine.InputSystem.InputDevice,UnityEngine.InputSystem.LowLevel.InputUpdateType,void*,uint,uint,double,UnityEngine.InputSystem.LowLevel.InputEventPtr) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:4444)
+UnityEngine.InputSystem.InputManager:UpdateState (UnityEngine.InputSystem.InputDevice,UnityEngine.InputSystem.LowLevel.InputEvent*,UnityEngine.InputSystem.LowLevel.InputUpdateType) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:4319)
+UnityEngine.InputSystem.InputManager:ProcessEventBuffer (UnityEngine.InputSystem.LowLevel.InputUpdateType,UnityEngine.InputSystem.LowLevel.InputEventBuffer&,double,bool,bool) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:3495)
+UnityEngine.InputSystem.InputManager:OnUpdate (UnityEngine.InputSystem.LowLevel.InputUpdateType,UnityEngine.InputSystem.LowLevel.InputEventBuffer&) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:3337)
+UnityEngine.InputSystem.LowLevel.NativeInputRuntime/<>c__DisplayClass10_0:<set_onUpdate>b__0 (UnityEngineInternal.Input.NativeInputUpdateType,UnityEngineInternal.Input.NativeInputEventBuffer*) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/NativeInputRuntime.cs:80)
+UnityEngineInternal.Input.NativeInputSystem:ProcessInputUpdate (UnityEngineInternal.Input.NativeInputUpdateType,intptr)
+
+(Filename: Assets/Scripts/Player/Movement/PlayerController.cs Line: 203)
+
+Can't pick up Iron Ore Nugget(Clone)!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerController:TryPickingUpItem () (at Assets/Scripts/Player/Movement/PlayerController.cs:203)
+PlayerController:<Awake>b__42_8 (UnityEngine.InputSystem.InputAction/CallbackContext) (at Assets/Scripts/Player/Movement/PlayerController.cs:90)
+UnityEngine.InputSystem.Utilities.DelegateHelpers:InvokeCallbacksSafe<UnityEngine.InputSystem.InputAction/CallbackContext> (UnityEngine.InputSystem.Utilities.CallbackArray`1<System.Action`1<UnityEngine.InputSystem.InputAction/CallbackContext>>&,UnityEngine.InputSystem.InputAction/CallbackContext,string,object) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Utilities/DelegateHelpers.cs:47)
+UnityEngine.InputSystem.InputActionState:CallActionListeners (int,UnityEngine.InputSystem.InputActionMap,UnityEngine.InputSystem.InputActionPhase,UnityEngine.InputSystem.Utilities.CallbackArray`1<System.Action`1<UnityEngine.InputSystem.InputAction/CallbackContext>>&,string) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2771)
+UnityEngine.InputSystem.InputActionState:ChangePhaseOfActionInternal (int,UnityEngine.InputSystem.InputActionState/TriggerState*,UnityEngine.InputSystem.InputActionPhase,UnityEngine.InputSystem.InputActionState/TriggerState&,bool) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2717)
+UnityEngine.InputSystem.InputActionState:ChangePhaseOfAction (UnityEngine.InputSystem.InputActionPhase,UnityEngine.InputSystem.InputActionState/TriggerState&,UnityEngine.InputSystem.InputActionPhase) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2589)
+UnityEngine.InputSystem.InputActionState:ProcessDefaultInteraction (UnityEngine.InputSystem.InputActionState/TriggerState&,int) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:2131)
+UnityEngine.InputSystem.InputActionState:ProcessControlStateChange (int,int,int,double,UnityEngine.InputSystem.LowLevel.InputEventPtr) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:1695)
+UnityEngine.InputSystem.InputActionState:UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyControlStateChanged (UnityEngine.InputSystem.InputControl,double,UnityEngine.InputSystem.LowLevel.InputEventPtr,long) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/Actions/InputActionState.cs:1508)
+UnityEngine.InputSystem.InputManagerStateMonitors:FireStateChangeNotificationsForDevice (int,double,UnityEngine.InputSystem.LowLevel.InputEvent*) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManagerStateMonitors.cs:293)
+UnityEngine.InputSystem.InputManagerStateMonitors:FireStateChangeNotifications (int,double,UnityEngine.InputSystem.LowLevel.InputEvent*) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManagerStateMonitors.cs:240)
+UnityEngine.InputSystem.InputManager:UpdateState (UnityEngine.InputSystem.InputDevice,UnityEngine.InputSystem.LowLevel.InputUpdateType,void*,uint,uint,double,UnityEngine.InputSystem.LowLevel.InputEventPtr) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:4444)
+UnityEngine.InputSystem.InputManager:UpdateState (UnityEngine.InputSystem.InputDevice,UnityEngine.InputSystem.LowLevel.InputEvent*,UnityEngine.InputSystem.LowLevel.InputUpdateType) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:4319)
+UnityEngine.InputSystem.InputManager:ProcessEventBuffer (UnityEngine.InputSystem.LowLevel.InputUpdateType,UnityEngine.InputSystem.LowLevel.InputEventBuffer&,double,bool,bool) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:3495)
+UnityEngine.InputSystem.InputManager:OnUpdate (UnityEngine.InputSystem.LowLevel.InputUpdateType,UnityEngine.InputSystem.LowLevel.InputEventBuffer&) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/InputManager.cs:3337)
+UnityEngine.InputSystem.LowLevel.NativeInputRuntime/<>c__DisplayClass10_0:<set_onUpdate>b__0 (UnityEngineInternal.Input.NativeInputUpdateType,UnityEngineInternal.Input.NativeInputEventBuffer*) (at ./Library/PackageCache/com.unity.inputsystem@4c49d908688c/InputSystem/Runtime/NativeInputRuntime.cs:80)
+UnityEngineInternal.Input.NativeInputSystem:ProcessInputUpdate (UnityEngineInternal.Input.NativeInputUpdateType,intptr)
+
+(Filename: Assets/Scripts/Player/Movement/PlayerController.cs Line: 203)
+
+Unloading 46 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.947 ms
+	Integration:            43.949 ms
+	Integration of assets:  0.052 ms
+	Thread Wait Time:       -0.040 ms
+	Total Operation Time:   51.909 ms
+Unloading 88 unused Assets / (3.4 MB). Loaded Objects now: 13938.
+Memory consumption went from 1.24 GB to 1.24 GB.
+Total: 40.161500 ms (FindLiveObjects: 2.692100 ms CreateObjectMapping: 0.404200 ms MarkObjects: 32.724400 ms  DeleteObjects: 3.192000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Serialization during ExitPlayMode: 5.61 ms / 314.5 KB (read 4.71 ms / 314.5 KB, write 0.90 ms / 0.0 KB)
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '3584e04086153097601184982ac92621') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=c142d91cb87e3e0d28731e09e2c551d7 DependenciesID=e2795d54eb8e710635da1d82ca7f5ebe StaticDependenciesID=654976e1bdbbf25d15a2f498ce3c3039 
+Refreshing native plugins compatible for Editor in 2.90 ms, found 3 plugins.
+Asset Pipeline Refresh (id=5b1a2afbdfe220f48886ef6bbcbaf443): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=b14b0a9ca7b64a441b23bfabd76ec03e): Total: 0.011 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=17ed28ba1c8ef31438c58ccc378ba3b6): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
