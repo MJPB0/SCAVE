@@ -25,6 +25,7 @@ public class GameUI : MonoBehaviour
     [SerializeField] private Text _targetNameText;
 
     [Space]
+    [SerializeField] private GameObject _targetInteractionParent;
     [SerializeField] private Text _targetInteractionTipText;
     [SerializeField] private Text _targetInteractionTipKeyText;
     [SerializeField] private GameObject _targetInteractionTipParent;
@@ -272,14 +273,20 @@ public class GameUI : MonoBehaviour
 
     private void UpdateTargetHealthSlider()
     {
+        VerticalLayoutGroup targetParent = _targetInteractionParent.GetComponent<VerticalLayoutGroup>();
+
         if (_player.SelectedObject && _player.SelectedObject.TryGetComponent(out MineableObject mineableTarget))
         {
             _targetHealthSlider.maxValue = mineableTarget.MaxHealth;
             _targetHealthSlider.value = mineableTarget.Health;
             _targetHealthSlider.gameObject.SetActive(true);
+            targetParent.spacing = -5;
         }
         else
+        {
             _targetHealthSlider.gameObject.SetActive(false);
+            targetParent.spacing = 0;
+        }
     }
 
     private void UpdateTargetInteractionTip()
