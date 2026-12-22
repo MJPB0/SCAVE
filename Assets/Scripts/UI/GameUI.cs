@@ -50,6 +50,9 @@ public class GameUI : MonoBehaviour
     [SerializeField] private GameObject _inventoryList;
     [SerializeField] private GameObject _inventoryListHeader;
     [SerializeField] private GameObject _inventoryElementPrefab;
+    [SerializeField] private GameObject _inventoryEmpty;
+    [SerializeField] private GameObject _inventorySum;
+    [SerializeField] private Text _inventoryValueSumText;
 
     [Header("UnityEngine.Debug")]
     [SerializeField] private bool _isDebugVisible;
@@ -131,16 +134,26 @@ public class GameUI : MonoBehaviour
 
     private void UpdateInventory()
     {
-        UpdateInventoryResources();
+        if (_player.Inventory.Count > 0)
+            UpdateInventoryResources();
+        else if (!_inventoryEmpty.activeInHierarchy)
+        {
+            UpdateInventoryValueSum();
+            _inventoryEmpty.SetActive(true);
+        }
+
         UpdateInventoryCarryWeight();
     }
 
     private void UpdateInventoryResources()
     {
+        _inventoryEmpty.SetActive(false);
+
         InventoryElement[] inventoryElements = _inventoryList.GetComponentsInChildren<InventoryElement>();
 
         foreach (var (itemId, totalWeight) in _player.Inventory)
         {
+
             InventoryElement inventoryElement = Array.Find(inventoryElements, element => element.Id == itemId);
             Item inventoryItem = GameManager.Instance.GetItemById(itemId);
 
@@ -154,16 +167,22 @@ public class GameUI : MonoBehaviour
 
             if (inventoryElement.ShouldUpdate(totalWeight))
                 inventoryElement.SetValues(inventoryItem, totalWeight);
-
-            SortInventoryElementsById(inventoryElements.Select(element => element.gameObject).ToArray());
         }
+
+        UpdateInventoryValueSum();
+        SortInventoryElementsById(inventoryElements.Select(element => element.gameObject).ToArray());
+    }
+
+    private void UpdateInventoryValueSum()
+    {
+        _inventoryValueSumText.text = $"{_player.TotalItemValue}G";
     }
 
     private void UpdateInventoryCarryWeight()
     {
         _inventoryWeightCapacitySlider.maxValue = _player.CarryingCapacity;
         _inventoryWeightCapacitySlider.value = _player.TotalItemWeight;
-        _inventoryWeightCapacityText.text = $"{_player.TotalItemWeight} / {_player.CarryingCapacity} KG";
+        _inventoryWeightCapacityText.text = $"{_player.TotalItemWeight} / {_player.CarryingCapacity}KG";
     }
 
     public void SortInventoryElementsById(GameObject[] inventoryElements)
@@ -181,6 +200,7 @@ public class GameUI : MonoBehaviour
             inventoryElements[i].transform.SetSiblingIndex(i);
 
         _inventoryListHeader.transform.SetAsFirstSibling();
+        _inventorySum.transform.SetAsLastSibling();
     }
 
     private void UpdatePlayerDebug()

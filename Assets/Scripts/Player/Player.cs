@@ -195,6 +195,7 @@ public class Player : MonoBehaviour
 
     public float TotalItemWeight { get { return _inventory.Sum(item => item.Value); } }
     public float CarryingCapacity { get { return _carryingCapacity * _carryingCapacityModifier; } }
+    public float TotalItemValue { get { return _inventory.Sum(item => GameManager.Instance.GetItemById(item.Key).Value); } }
 
     public bool IsSelectedObjectInteractable() => SelectedObject.CompareTag(INTERACTABLE_TAG);
     public bool IsSelectedObjectPickable() => SelectedObject.CompareTag(PICKABLE_TAG);

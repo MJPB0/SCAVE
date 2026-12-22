@@ -20,9 +20,9 @@ public class InventoryElement : MonoBehaviour
         this._id = item.ItemId;
         this._icon.sprite = item.Icon;
         this._name.text = item.Name;
-        this._weight.text = $"{totalWeight} kg";
-        this._price.text = $"{item.Price} G";
-        this._value.text = $"{totalWeight * item.Price} G";
+        this._weight.text = $"{totalWeight}KG";
+        this._price.text = $"{item.Price}G";
+        this._value.text = $"{totalWeight * item.Price}G";
     }
 
     public bool ShouldUpdate(float weight)

@@ -626,3 +626,40 @@ Memory consumption went from 496.6 MB to 471.6 MB.
 Total: 15.332600 ms (FindLiveObjects: 1.437600 ms CreateObjectMapping: 1.130500 ms MarkObjects: 8.045500 ms  DeleteObjects: 4.560200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.64 ms, found 3 plugins.
+Unloading 73 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 73 unused Assets / (16.9 MB). Loaded Objects now: 9807.
+Memory consumption went from 478.5 MB to 461.6 MB.
+Total: 12.657800 ms (FindLiveObjects: 1.064500 ms CreateObjectMapping: 0.478100 ms MarkObjects: 7.967700 ms  DeleteObjects: 2.972800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T21:25:22.8239196Z
+  Time since last request: 357995.21745170000941 seconds.
+  importAddress: GUID: df65e11480a62be419447b51aacba46e - Path: Assets/Animations/Pickaxe/SwingHit1.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: df65e11480a62be419447b51aacba46e - Path: Assets/Animations/Pickaxe/SwingHit1.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: df65e11480a62be419447b51aacba46e' -> (Import Result ID: '62d21acf188652707d5f7a9c6e08491b') in 0.099 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2aa7d187b66ae44fc93cfa0e1e10d65 DependenciesID=55bbd58f7ab78c5cc3db1e6a1fedd19b StaticDependenciesID=82063c108f0f7a08a24c2849082cadde 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T21:25:22.944543Z
+  Time since last request: 0.0003944 seconds.
+  importAddress: GUID: ca1ad22a91ebcb44b84fc4c0b97606c1 - Path: Assets/Animations/Pickaxe/SwingHit2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ca1ad22a91ebcb44b84fc4c0b97606c1 - Path: Assets/Animations/Pickaxe/SwingHit2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ca1ad22a91ebcb44b84fc4c0b97606c1' -> (Import Result ID: 'dc29c74d2cf88cb9190a676e9f737cd9') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=721004055e83c50b7cfc4c512fe69031 DependenciesID=528a12d340c91aa913c56b176a18743a StaticDependenciesID=3b217a27277c0c564df639d709536e27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T21:25:22.9735817Z
+  Time since last request: 0.0005493 seconds.
+  importAddress: GUID: 96d1a3c3ef1d4d44bae901a4eb57eaeb - Path: Assets/Animations/Pickaxe/Swing2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 96d1a3c3ef1d4d44bae901a4eb57eaeb - Path: Assets/Animations/Pickaxe/Swing2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 96d1a3c3ef1d4d44bae901a4eb57eaeb' -> (Import Result ID: '91553d37303ec821b7b7eec8a562f05a') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cba9b297383f79d3d66f60bd0787c16c DependenciesID=3b5d9d620ec6161f8c2f47afda5cacf7 StaticDependenciesID=60950866930f14c783e860e393c16e8d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
