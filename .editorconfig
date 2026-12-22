@@ -30,5 +30,8 @@ dotnet_naming_symbols.private_fields.applicable_accessibilities = private
 dotnet_naming_style.underscore_camel.required_prefix = _
 dotnet_naming_style.underscore_camel.capitalization = camel_case
 
+max_line_length = 80
+csharp_prefer_braces = false
+
 [*.{json,yml,yaml}]
 indent_size = 2

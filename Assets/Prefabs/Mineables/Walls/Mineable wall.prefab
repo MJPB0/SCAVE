@@ -101,9 +101,8 @@ GameObject:
   - component: {fileID: 3002873583276407133}
   - component: {fileID: 3002873583276407135}
   - component: {fileID: 3002873583276407132}
-  - component: {fileID: 3831708287675276432}
   m_Layer: 6
-  m_Name: Mineable Wall
+  m_Name: Mineable wall
   m_TagString: Mineable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -158,34 +157,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7af7cf4bf64017542b249799a91b0500, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 0
-  health: 0
-  isMineable: 1
-  wasMined: 0
-  dropOnMine: 1
-  minOnMinedForceMultiplier: 50
-  maxOnMinedForceMultiplier: 200
-  dropRate: 5
-  sizeMultiplier: 1
-  itemDrops:
-  - {fileID: 5878020293945260852, guid: 77c8852094674764793610353b359432, type: 3}
-  - {fileID: 8071802800179038878, guid: 249e4d7046ab06a4582afdacc8213bad, type: 3}
-  itemDropChances:
-  - 0.4
-  - 0.1
-  mineableSO: {fileID: 11400000, guid: bdb8371408acbc842aa1edd020fea35c, type: 2}
-  impactParticles: {fileID: 0}
---- !u!114 &3831708287675276432
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3002873583276407074}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a5013d8c8202f0e40972abd15be17431, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  _name: Wall
-  _shouldDisplayTargetInfo: 0
+  _health: 0
+  _maxHealth: 0
+  _isMineable: 1
+  _dropOnMine: 1
+  _minOnMinedForceMultiplier: 0
+  _maxOnMinedForceMultiplier: 15
+  _drops: []
+  _mineableSO: {fileID: 11400000, guid: bdb8371408acbc842aa1edd020fea35c, type: 2}

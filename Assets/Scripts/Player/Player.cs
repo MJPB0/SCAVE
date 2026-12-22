@@ -19,7 +19,7 @@ public class Player : MonoBehaviour
 
     [Header("Mining")]
     public bool CanSwing = true;
-    [SerializeField] private PlayerPickaxe _playerPickaxe;
+    [SerializeField] private Pickaxe _playerPickaxe;
     [SerializeField] private PickaxeScriptableObject _startingPickaxe;
 
     [Space]
@@ -31,6 +31,12 @@ public class Player : MonoBehaviour
     [SerializeField] private float _defaultStrength = 15f;
     [SerializeField] private float _strength = 15f;
     [SerializeField] private float _strengthModifier = 1f;
+
+    [Space]
+    [SerializeField] private float _baseCriticalDamageMultiplier = 2f;
+    [SerializeField] private float _criticalDamageMultiplierModifier = 1f;
+    [SerializeField][Range(0f, 1f)] private float _baseCriticalDamageChance = 0.5f;
+    [SerializeField][Range(1f, 2f)] private float _criticalDamageChanceModifier = 1f;
 
     [Header("Pickaxe Swing speed")]
     [SerializeField] private float _defaultSwingSpeed = 2f;
@@ -137,6 +143,8 @@ public class Player : MonoBehaviour
     [Space]
     public LayerMask WalkableLayerMask;
 
+    private PlayerController _playerController;
+
     [Header("Inventory")]
     [SerializeField] private float _carryingCapacity = 100f;
     [SerializeField] private float _carryingCapacityModifier = 1f;
@@ -152,6 +160,9 @@ public class Player : MonoBehaviour
 
     public float BaseStrength { get { return _strength; } }
     public float Strength { get { return _strength + _strengthModifier; } }
+
+    public float CriticalChance { get { return _baseCriticalDamageChance * _criticalDamageChanceModifier > 1 ? 1 : _baseCriticalDamageChance * _criticalDamageChanceModifier; } }
+    public float CriticalMultiplier { get { return _baseCriticalDamageMultiplier * _criticalDamageMultiplierModifier; } }
 
     public float BaseSwingSpeed { get { return _swingSpeed; } }
     public float SwingSpeed { get { return _swingSpeed + _swingSpeedModifier; } }
@@ -190,7 +201,10 @@ public class Player : MonoBehaviour
 
     public float TimeBetweenSwings { get { return _timeBetweenSwings * _timeBetweenSwingsModifier; } }
 
-    public PlayerPickaxe Pickaxe { get { return _playerPickaxe; } }
+    public float PlayerBodyHeight { get { return GetComponentInChildren<CapsuleCollider>().height; } }
+    public PlayerController Controller { get { return _playerController; } }
+
+    public Pickaxe Pickaxe { get { return _playerPickaxe; } }
     public Dictionary<int, float> Inventory { get { return _inventory; } }
 
     public float TotalItemWeight { get { return _inventory.Sum(item => item.Value); } }
@@ -200,14 +214,18 @@ public class Player : MonoBehaviour
     public bool IsSelectedObjectInteractable() => SelectedObject.CompareTag(INTERACTABLE_TAG);
     public bool IsSelectedObjectPickable() => SelectedObject.CompareTag(PICKABLE_TAG);
     public bool IsSelectedObjectMineable() => SelectedObject.CompareTag(MINEABLE_TAG);
-    public bool ShouldDisplayTargetName() => IsSelectedObjectInteractable() || IsSelectedObjectMineable() || IsSelectedObjectPickable();
+    public bool ShouldTryDisplayTargetName() => IsSelectedObjectInteractable() || IsSelectedObjectMineable() || IsSelectedObjectPickable();
     #endregion
 
     private void Awake()
     {
         PlayerPerks = new List<Perk>();
+
         _inventory = new Dictionary<int, float>();
         _minedTracker = new Dictionary<string, int>();
+
+        _playerController = GetComponent<PlayerController>();
+        _playerPickaxe = GetComponentInChildren<Pickaxe>();
     }
 
     private void Start()
@@ -215,7 +233,6 @@ public class Player : MonoBehaviour
         SetDefaultValues();
 
         TimeToNextSwing = _timeBetweenSwings;
-        _playerPickaxe.ChangePickaxe(_startingPickaxe);
     }
 
     private void Update()
@@ -377,7 +394,14 @@ public class Player : MonoBehaviour
         PlayerController.OnPlayerHealthRestored?.Invoke();
     }
 
+    public void InteractWithObject(Interactable interactable)
+    {
+        Logger.Log(LogType.OBJECT_INTERACTION, interactable.name);
+        interactable.Interact();
+    }
+
     public bool CanPickUpItem(float newItemWeight) => TotalItemWeight + newItemWeight <= CarryingCapacity;
+    public bool HasInInventory(int id, float amount) => _inventory.TryGetValue(id, out float value) && value >= amount;
 
     public void AddItemToInventory(Item item)
     {
@@ -392,10 +416,59 @@ public class Player : MonoBehaviour
 
     public void AddMinedObjectToTracker()
     {
-        string objName = SelectedObject.gameObject.GetComponent<MineableObject>().Name();
+        string objName = SelectedObject.gameObject.GetComponent<MineableObject>().Name;
+
         if (_minedTracker.ContainsKey(objName))
             _minedTracker[objName]++;
         else
             _minedTracker.Add(objName, 1);
+    }
+
+    public bool CanUpgradePickaxe(int anvilTier)
+    {
+        if (Pickaxe.IsFullyUpgraded())
+        {
+            Logger.Log(LogType.PICKAXE_FULLY_UPGRADED_WARNING, gameObject.name);
+            return false;
+        }
+
+        UpgradeCost upgradeCost = Pickaxe.NextLevelUpgradeCost;
+        if (anvilTier < upgradeCost.anvilTier)
+        {
+            Logger.Log(LogType.PICKAXE_UPGRADE_REQUIRES_HIGHER_ANVIL_TIER_WARNING, gameObject.name, anvilTier.ToString(), upgradeCost.anvilTier.ToString());
+            return false;
+        }
+
+        _inventory.TryGetValue((int)ObjectId.GOLD, out float playerGold);
+        if (upgradeCost.goldCost > playerGold)
+        {
+            Logger.Log(LogType.PICKAXE_UPGRADE_REQUIRES_MORE_GOLD_WARNING, gameObject.name);
+            return false;
+        }
+
+        bool canUpgrade = true;
+        foreach (ObjectRequirement materialCost in upgradeCost.materialsCost)
+        {
+            _inventory.TryGetValue((int)materialCost.itemId, out float playerMaterial);
+
+            if (materialCost.amount > playerMaterial)
+            {
+                canUpgrade = false;
+                Logger.Log(LogType.PICKAXE_UPGRADE_REQUIRES_MORE_RESOURCES_WARNING, gameObject.name);
+                break;
+            }
+        }
+
+        return canUpgrade;
+    }
+
+    public void TryUpgradePickaxe()
+    {
+        SelectedObject.TryGetComponent(out Anvil anvil);
+        if (anvil == null) return;
+
+        if (!CanUpgradePickaxe(anvil.Tier)) return;
+
+        anvil.SuccessfulUpgrade(Pickaxe);
     }
 }
