@@ -62,7 +62,7 @@ public class OpenDoorInteractable : Interactable
         float time = 0f;
         while (time < 1)
         {
-            transform.rotation = Quaternion.Slerp(startRotation, endRotation, time);
+            _doorBody.transform.rotation = Quaternion.Slerp(startRotation, endRotation, time);
             yield return null;
             time += Time.deltaTime * _rotateSpeed;
         }
