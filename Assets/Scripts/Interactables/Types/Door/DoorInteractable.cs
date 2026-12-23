@@ -1,22 +1,19 @@
 using System.Collections;
 using UnityEngine;
 
-public class OpenDoorInteractable : Interactable
+public class DoorInteractable : Interactable
 {
     private const float ROTATION_AMOUNT = 90;
 
     [SerializeField] private GameObject _doorBody;
 
     [SerializeField] private bool _isOpen;
-    [SerializeField] private bool _isOpenableByLever = false;
-    [SerializeField] private bool _interactionInProgress = false;
 
     [SerializeField] private float _rotateSpeed;
 
     private Vector3 _rotation;
     private Vector3 _forward;
 
-    public bool InteractionInProgress { get { return _interactionInProgress; } }
     public bool IsOpen { get { return _isOpen; } }
 
     private void Start()
@@ -28,7 +25,7 @@ public class OpenDoorInteractable : Interactable
     public override void Interact()
     {
         isInteractable = false;
-        _interactionInProgress = true;
+        interactionInProgress = true;
 
         if (_isOpen)
         {
@@ -67,8 +64,8 @@ public class OpenDoorInteractable : Interactable
             time += Time.deltaTime * _rotateSpeed;
         }
 
-        isInteractable = !_isOpenableByLever && !canInteractOnce;
-        _interactionInProgress = false;
+        isInteractable = !canInteractOnce;
+        interactionInProgress = false;
     }
 
     private IEnumerator Close()
@@ -86,7 +83,6 @@ public class OpenDoorInteractable : Interactable
             time += Time.deltaTime * _rotateSpeed;
         }
 
-        isInteractable = !_isOpenableByLever;
-        _interactionInProgress = false;
+        interactionInProgress = false;
     }
 }

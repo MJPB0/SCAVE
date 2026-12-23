@@ -17,12 +17,16 @@ public abstract class Interactable : MonoBehaviour
     [SerializeField] protected bool canInteractOnce;
     [SerializeField] protected bool alreadyInteracted;
 
+    [Space]
+    [SerializeField] protected bool interactionInProgress = false;
+
     public bool RequireHoldInteraction { get { return requireHoldInteraction; } }
     public bool IsInteractable { get { return isInteractable; } }
     public bool CanInteractOnce { get { return canInteractOnce; } }
     public bool AlreadyInteracted { get { return alreadyInteracted; } }
     public string Name { get { return displayName; } }
     public bool ShouldDisplayTargetInfo { get { return shouldDisplayTargetInfo; } }
+    public bool InteractionInProgress { get { return interactionInProgress; } }
 
     [Space]
     [SerializeField] protected Collider interactCollider;

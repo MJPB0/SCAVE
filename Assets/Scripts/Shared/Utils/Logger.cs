@@ -70,6 +70,9 @@ public static class Logger
             case LogType.ITEM_PICKUP_HOLD_INTERACTION_WARNING:
                 Debug.Log($"{LOOT_WARNING} {PLAYER} has to hold interact button to pick up <color={TARGET_COLOR}>{target}</color>!");
                 break;
+            case LogType.TRIGGER_INTERACTION_WITH_LEVER:
+                Debug.Log($"{LOOT_WARNING} {PLAYER} interacted with lever that will trigger interaction with <color={TARGET_COLOR}>{target}</color>!");
+                break;
             case LogType.ITEM_PICKUP_INABILITY:
                 Debug.Log($"{LOOT_FAILURE} {PLAYER} can't pick up <color={TARGET_COLOR}>{target}</color>!");
                 break;

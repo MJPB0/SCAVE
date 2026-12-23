@@ -2,16 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class DoorLever : Interactable
+public class DoorLeverInteractable : Interactable
 {
     private const string LEVER_DOWN = "leverDown";
     private const string LEVER_UP = "leverUp";
 
-    [SerializeField] private OpenDoorInteractable _door;
+    [SerializeField] private Interactable _interactable;
 
     public override void Interact()
     {
-        if (_door == null || _door.InteractionInProgress) return;
+        if (_interactable == null || _interactable.InteractionInProgress) return;
 
         if (animator.GetBool(LEVER_DOWN))
         {
@@ -27,7 +27,7 @@ public class DoorLever : Interactable
 
     private void PullLever()
     {
-        _door.Interact();
+        _interactable.Interact();
         isInteractable = !canInteractOnce;
 
         alreadyInteracted = true;

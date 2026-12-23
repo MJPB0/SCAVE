@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class LootInteractable : Interactable
+public class ChestInteractable : Interactable
 {
     private const string LOOT_ANIMATION = "lootAnimation";
 
