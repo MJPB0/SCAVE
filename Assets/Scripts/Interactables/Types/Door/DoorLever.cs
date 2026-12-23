@@ -13,15 +13,6 @@ public class DoorLever : Interactable
     {
         if (_door == null || _door.InteractionInProgress) return;
 
-        PullLever();
-        _door.Interact();
-        isInteractable = !canInteractOnce;
-
-        alreadyInteracted = true;
-    }
-
-    private void PullLever()
-    {
         if (animator.GetBool(LEVER_DOWN))
         {
             animator.SetBool(LEVER_UP, true);
@@ -32,5 +23,13 @@ public class DoorLever : Interactable
             animator.SetBool(LEVER_UP, false);
             animator.SetBool(LEVER_DOWN, true);
         }
+    }
+
+    private void PullLever()
+    {
+        _door.Interact();
+        isInteractable = !canInteractOnce;
+
+        alreadyInteracted = true;
     }
 }
