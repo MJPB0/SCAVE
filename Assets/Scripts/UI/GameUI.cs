@@ -9,8 +9,10 @@ using UnityEngine.UI;
 
 public class GameUI : MonoBehaviour
 {
-    private const string ITEM_TARGET_INTERACTION_KEY = "F";
+    private const string ITEM_TARGET_INTERACTION_KEY = "E";
     private const string ITEM_TARGET_INTERACTION_TIP = "Pick up";
+    private const string INTERACTABLE_TARGET_INTERACTION_KEY = "E";
+    private const string INTERACTABLE_TARGET_INTERACTION_TIP = "Interact";
     private const string MINEABLE_TARGET_INTERACTION_KEY = "LMB";
     private const string MINEABLE_TARGET_INTERACTION_TIP = "Mine";
 
@@ -223,25 +225,117 @@ public class GameUI : MonoBehaviour
 
     private void UpdatePlayerTarget()
     {
-        if (!_player.SelectedObject || !_player.ShouldDisplayTargetName())
+        if (!_player.SelectedObject || !_player.ShouldTryDisplayTargetName())
         {
-            _targetNameText.gameObject.SetActive(false);
-            _targetHealthSlider.gameObject.SetActive(false);
-            _targetInteractionTipParent.gameObject.SetActive(false);
-
+            DisableTargetInfo();
             return;
         }
 
+        // TODO: try to unify Interactable, Item and MineableObject
         if (_player.SelectedObject.TryGetComponent(out Interactable interactableTarget))
-            _targetNameText.text = interactableTarget.Name;
+        {
+            SetTargetNameInfo(interactableTarget.ShouldDisplayTargetInfo ? interactableTarget.Name : null);
+            UpdateTargetHealthSlider();
+            UpdateTargetInteractionTip(interactableTarget.ShouldDisplayTargetInfo ? interactableTarget : null);
+        }
         else if (_player.SelectedObject.TryGetComponent(out Item itemTarget))
-            _targetNameText.text = itemTarget.Name;
+        {
+            SetTargetNameInfo(itemTarget.ShouldDisplayTargetInfo ? itemTarget.Name : null);
+            UpdateTargetHealthSlider();
+            UpdateTargetInteractionTip(itemTarget.ShouldDisplayTargetInfo ? itemTarget : null);
+        }
+        else if (_player.SelectedObject.TryGetComponent(out MineableObject mineableTarget))
+        {
+            SetTargetNameInfo(mineableTarget.ShouldDisplayTargetInfo ? mineableTarget.Name : null);
+            UpdateTargetHealthSlider(mineableTarget.ShouldDisplayTargetInfo ? mineableTarget : null);
+            UpdateTargetInteractionTip(mineableTarget.ShouldDisplayTargetInfo ? mineableTarget : null);
+        }
+    }
 
+    private void DisableTargetInfo()
+    {
+        _targetNameText.gameObject.SetActive(false);
+        _targetHealthSlider.gameObject.SetActive(false);
+        _targetInteractionTipParent.gameObject.SetActive(false);
+    }
+
+    private void SetTargetNameInfo(string? name = null)
+    {
+        if (name == null)
+        {
+            _targetNameText.gameObject.SetActive(false);
+            return;
+        }
 
         _targetNameText.gameObject.SetActive(true);
+        _targetNameText.text = name;
+    }
 
-        UpdateTargetHealthSlider();
-        UpdateTargetInteractionTip();
+    private void UpdateTargetHealthSlider(MineableObject? mineableTarget = null)
+    {
+        VerticalLayoutGroup targetParent = _targetInteractionParent.GetComponent<VerticalLayoutGroup>();
+
+        if (mineableTarget == null || !mineableTarget.ShouldDisplayTargetInfo)
+        {
+            _targetHealthSlider.gameObject.SetActive(false);
+            targetParent.spacing = 0;
+            return;
+        }
+
+        _targetHealthSlider.maxValue = mineableTarget.MaxHealth;
+        _targetHealthSlider.value = mineableTarget.Health;
+        _targetHealthSlider.gameObject.SetActive(true);
+        targetParent.spacing = -5;
+    }
+
+    private void UpdateTargetInteractionTip(MineableObject? mineableTarget = null)
+    {
+        if (mineableTarget == null)
+        {
+            _targetInteractionTipParent.gameObject.SetActive(false);
+            return;
+        }
+
+        _targetInteractionTipParent.gameObject.SetActive(true);
+        _targetInteractionTipKeyText.text = MINEABLE_TARGET_INTERACTION_KEY;
+        _targetInteractionTipText.text = MINEABLE_TARGET_INTERACTION_TIP;
+    }
+    private void UpdateTargetInteractionTip(Item? itemTarget = null)
+    {
+        if (itemTarget == null)
+        {
+            _targetInteractionTipParent.gameObject.SetActive(false);
+            return;
+        }
+
+        _targetInteractionTipParent.gameObject.SetActive(true);
+        _targetInteractionTipKeyText.text = ITEM_TARGET_INTERACTION_KEY;
+        _targetInteractionTipText.text = ITEM_TARGET_INTERACTION_TIP;
+    }
+    private void UpdateTargetInteractionTip(Interactable? interactableTarget = null)
+    {
+        if (interactableTarget == null)
+        {
+            _targetInteractionTipParent.gameObject.SetActive(false);
+            return;
+        }
+
+        _targetInteractionTipParent.gameObject.SetActive(true);
+        _targetInteractionTipKeyText.text = INTERACTABLE_TARGET_INTERACTION_KEY;
+        _targetInteractionTipText.text = INTERACTABLE_TARGET_INTERACTION_TIP;
+    }
+
+    private void UpdateSwingTimeProgressBar()
+    {
+        _swingTimeProgressBar.fillAmount = _player.TimeToNextSwing;
+        _swingTimeProgressBar.enabled = _player.TimeToNextSwing < 1f;
+    }
+
+    private void UpdatePickaxeInfo()
+    {
+        _pickaxeDamage.text = $"Damage: {_player.Pickaxe.Damage}";
+        _pickaxeTier.text = $"Tier: {_player.Pickaxe.Tier}";
+        _pickaxeIcon.sprite = _player.Pickaxe.Icon;
     }
 
     private void SlidersSetup()
@@ -269,54 +363,5 @@ public class GameUI : MonoBehaviour
     {
         _staminaSlider.maxValue = _player.MaxStamina;
         _staminaSlider.value = _player.Stamina;
-    }
-
-    private void UpdateTargetHealthSlider()
-    {
-        VerticalLayoutGroup targetParent = _targetInteractionParent.GetComponent<VerticalLayoutGroup>();
-
-        if (_player.SelectedObject && _player.SelectedObject.TryGetComponent(out MineableObject mineableTarget))
-        {
-            _targetHealthSlider.maxValue = mineableTarget.MaxHealth;
-            _targetHealthSlider.value = mineableTarget.Health;
-            _targetHealthSlider.gameObject.SetActive(true);
-            targetParent.spacing = -5;
-        }
-        else
-        {
-            _targetHealthSlider.gameObject.SetActive(false);
-            targetParent.spacing = 0;
-        }
-    }
-
-    private void UpdateTargetInteractionTip()
-    {
-        if (_player.SelectedObject.TryGetComponent(out MineableObject mineableTarget))
-        {
-            _targetInteractionTipParent.gameObject.SetActive(true);
-            _targetInteractionTipKeyText.text = MINEABLE_TARGET_INTERACTION_KEY;
-            _targetInteractionTipText.text = MINEABLE_TARGET_INTERACTION_TIP;
-        }
-        else if (_player.SelectedObject.TryGetComponent(out Item itemTarget))
-        {
-            _targetInteractionTipParent.gameObject.SetActive(true);
-            _targetInteractionTipKeyText.text = ITEM_TARGET_INTERACTION_KEY;
-            _targetInteractionTipText.text = ITEM_TARGET_INTERACTION_TIP;
-        }
-        else
-            _targetInteractionTipParent.gameObject.SetActive(false);
-    }
-
-    private void UpdateSwingTimeProgressBar()
-    {
-        _swingTimeProgressBar.fillAmount = _player.TimeToNextSwing;
-        _swingTimeProgressBar.enabled = _player.TimeToNextSwing < 1f;
-    }
-
-    private void UpdatePickaxeInfo()
-    {
-        _pickaxeDamage.text = $"Damage: {_player.Pickaxe.Damage}";
-        _pickaxeTier.text = $"Tier: {_player.Pickaxe.Tier}";
-        _pickaxeIcon.sprite = _player.Pickaxe.Icon;
     }
 }

@@ -54,7 +54,7 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.8
-  m_Height: 3.6
+  m_Height: 3.5
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &3819177532396062735
@@ -384,10 +384,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73c09a4ba45cd724c9c7bcbea57b1130, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _tier: 0
-  _damage: 0
-  _icon: {fileID: 0}
-  _pickaxeSO: {fileID: 0}
+  _pickaxeSO: {fileID: 11400000, guid: 817821b04d009cc47b81716d3813f07b, type: 2}
+  _currentLevel: 1
+  _maxLevel: 3
+  _upgradeCosts:
+  - upgradeToLevel: 2
+    materialsCost:
+    - itemId: 1
+      amount: 5
+    goldCost: 5
+    anvilTier: 1
+  - upgradeToLevel: 3
+    materialsCost:
+    - itemId: 1
+      amount: 10
+    goldCost: 7
+    anvilTier: 1
+  _values:
+  - level: 1
+    tier: 1
+    damage: 5
+    sellValue: 0
+    buyValue: 0
+  - level: 2
+    tier: 1
+    damage: 10
+    sellValue: 0
+    buyValue: 0
+  - level: 3
+    tier: 2
+    damage: 10
+    sellValue: 0
+    buyValue: 0
   _swingAnimations:
   - {fileID: 7400000, guid: 7b962eeea04b9e34380aba23e979be40, type: 2}
   - {fileID: 7400000, guid: 96d1a3c3ef1d4d44bae901a4eb57eaeb, type: 2}
@@ -430,6 +458,7 @@ GameObject:
   - component: {fileID: 3819177532989640669}
   - component: {fileID: 3819177532989640670}
   - component: {fileID: 3819177532989640668}
+  - component: {fileID: 7896259392416179201}
   m_Layer: 3
   m_Name: Player
   m_TagString: Player
@@ -496,13 +525,17 @@ MonoBehaviour:
   SelectedObject: {fileID: 0}
   CanSwing: 1
   _playerPickaxe: {fileID: 3819177532986523831}
-  _startingPickaxe: {fileID: 0}
+  _startingPickaxe: {fileID: 11400000, guid: 817821b04d009cc47b81716d3813f07b, type: 2}
   _timeBetweenSwings: 2
   TimeToNextSwing: 2
   _timeBetweenSwingsModifier: 1
   _defaultStrength: 15
   _strength: 15
   _strengthModifier: 1
+  _baseCriticalDamageMultiplier: 2
+  _criticalDamageMultiplierModifier: 1
+  _baseCriticalDamageChance: 0.5
+  _criticalDamageChanceModifier: 1
   _defaultSwingSpeed: 2
   _swingSpeed: 2
   _swingSpeedModifier: 1
@@ -514,7 +547,7 @@ MonoBehaviour:
   _health: 100
   _healthModifier: 1
   _healthRegeneration: 5
-  _healthRegenerationModifier: 0
+  _healthRegenerationModifier: 1
   _maxStamina: 100
   _stamina: 100
   _staminaModifier: 1
@@ -533,6 +566,7 @@ MonoBehaviour:
   IsSprinting: 0
   IsGrounded: 0
   IsMoving: 0
+  IsSwinging: 0
   ChangingPositionInProgress: 0
   CanMove: 1
   CanSprint: 0
@@ -542,12 +576,17 @@ MonoBehaviour:
   _jumpForce: 9
   _jumpForceModifier: 1
   _jumpHorizontalForce: 5
+  _jumpHorizontalForceModifier: 1
   _defaultMovementSpeed: 6
   _movementSpeed: 6
   _movementSpeedModifier: 1
+  _movementAcceleration: 50
+  _movementAccelerationModifier: 1
+  _movementDeceleration: 100
+  _movementDecelerationModifier: 1
   _defaultSprintMultiplier: 1.5
   _sprintMultiplier: 1.5
-  _sprintSpeedModifier: 0
+  _sprintSpeedModifier: 1
   _defaultCrouchMultiplier: 0.5
   _crouchMultiplier: 0.5
   _crouchSpeedModifier: 1
@@ -563,6 +602,8 @@ MonoBehaviour:
   WalkableLayerMask:
     serializedVersion: 2
     m_Bits: 64
+  _carryingCapacity: 100
+  _carryingCapacityModifier: 1
 --- !u!114 &3819177532989640668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -575,15 +616,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1a85a8ba156c4141ad05e7a52984060, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _objectToHit: {fileID: 0}
+  _camera: {fileID: 3819177533716778748}
   _reachMineableHitPos: {x: 0, y: 0, z: 0}
   _body: {fileID: 3819177532251211081}
   _leftHand: {fileID: 3819177532550312568}
   _rightHand: {fileID: 3819177532986523829}
-  _head: {fileID: 3819177532396062735}
-  _sensitivity: 20
+--- !u!114 &7896259392416179201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3819177532989640656}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c608e3c6265c2748a347021c8b366f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  _body: {fileID: 3819177532251211081}
+  _sensitivity: 10
   _xRotation: 0
   _view: {fileID: 3819177533289764165}
   _camera: {fileID: 3819177533716778748}
+  _head: {fileID: 3819177532396062735}
 --- !u!1 &3819177533022174473
 GameObject:
   m_ObjectHideFlags: 0
@@ -735,9 +791,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3819177533478623075}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.8, z: 0.2}
-  m_LocalScale: {x: 0.8, y: 0.2, z: 0.8}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.8000001, z: 0.20000008}
+  m_LocalScale: {x: 0.80000013, y: 0.2, z: 0.80000013}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3819177533022174474}
